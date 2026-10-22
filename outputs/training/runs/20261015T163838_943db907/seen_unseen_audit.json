@@ -1,0 +1,260 @@
+{
+  "run_id": "20261015T163838_943db907",
+  "sampling": "Fixed seed, distinct declared groups, up to eight records per category",
+  "scope": "Seen versus unseen diagnostic; training generations are not a capability benchmark",
+  "record_counts": {
+    "conversation": 24,
+    "reasoning": 12,
+    "english": 9,
+    "coding": 9
+  },
+  "window_counts": {
+    "conversation": 24,
+    "reasoning": 12,
+    "english": 9,
+    "coding": 9
+  },
+  "assistant_token_counts": {
+    "conversation": 315,
+    "reasoning": 42,
+    "english": 36,
+    "coding": 168
+  },
+  "results": {
+    "train": {
+      "summary": {
+        "conversation": {
+          "passed": 8,
+          "total": 8
+        },
+        "reasoning": {
+          "passed": 4,
+          "total": 4
+        },
+        "english": {
+          "passed": 3,
+          "total": 3
+        },
+        "coding": {
+          "passed": 3,
+          "total": 3
+        }
+      },
+      "cases": [
+        {
+          "id": "teacher-v1-double-0",
+          "group_id": "double",
+          "category": "coding",
+          "question": "Python only: define double(x) returning twice x.",
+          "expected": "def double(x):\n    return x * 2",
+          "generated": "def double(x):\n    return x * 2",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-length-1",
+          "group_id": "length",
+          "category": "coding",
+          "question": "Write length(items) in Python to return the number of items.",
+          "expected": "def length(items):\n    return len(items)",
+          "generated": "def length(items):\n    return len(items)",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-add-2",
+          "group_id": "add",
+          "category": "coding",
+          "question": "Implement add(a, b) in Python. Return the sum, no explanation.",
+          "expected": "def add(a, b):\n    return a + b",
+          "generated": "def add(a, b):\n    return a + b",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-greeting-2",
+          "group_id": "greeting",
+          "category": "conversation",
+          "question": "Hi there, AXEN AI.",
+          "expected": "Hello. How can I help?",
+          "generated": "Hello. How can I help?",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-approval-0",
+          "group_id": "approval",
+          "category": "conversation",
+          "question": "Should a candidate replace the live model without review?",
+          "expected": "A human must approve deployment.",
+          "generated": "A human must approve deployment.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-learning-1",
+          "group_id": "learning",
+          "category": "conversation",
+          "question": "Explain the difference between reading and model training briefly.",
+          "expected": "Training changes weights. Reading alone does not.",
+          "generated": "Training changes weights. Reading alone does not.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-thanks-2",
+          "group_id": "thanks",
+          "category": "conversation",
+          "question": "I appreciate your assistance.",
+          "expected": "You are welcome.",
+          "generated": "You are welcome.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-creator-2",
+          "group_id": "creator",
+          "category": "conversation",
+          "question": "State who created AXEN in one sentence.",
+          "expected": "Created by Abdullah Khan Suri.",
+          "generated": "Created by Abdullah Khan Suri.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-execution-2",
+          "group_id": "execution",
+          "category": "conversation",
+          "question": "Did you test my program without using a tool?",
+          "expected": "I have not run that code.",
+          "generated": "I have not run that code.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-uncertainty-2",
+          "group_id": "uncertainty",
+          "category": "conversation",
+          "question": "What did I eat today?",
+          "expected": "I do not know. I need reliable evidence.",
+          "generated": "I do not know. I need reliable evidence.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-offline-1",
+          "group_id": "offline",
+          "category": "conversation",
+          "question": "Does local training continue on a shut down computer?",
+          "expected": "I cannot work while the laptop is shut down.",
+          "generated": "I cannot work while the laptop is shut down.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-grammar_they-2",
+          "group_id": "grammar_they",
+          "category": "english",
+          "question": "Rewrite correctly: They is happy.",
+          "expected": "They are happy.",
+          "generated": "They are happy.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-opposite_hot-2",
+          "group_id": "opposite_hot",
+          "category": "english",
+          "question": "Complete this opposite pair: hot and ___.",
+          "expected": "cold",
+          "generated": "cold",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-plural_book-2",
+          "group_id": "plural_book",
+          "category": "english",
+          "question": "One book, two what? Reply with the word.",
+          "expected": "books",
+          "generated": "books",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-divide_24_6-0",
+          "group_id": "divide_24_6",
+          "category": "reasoning",
+          "question": "Give only the result of 24 / 6.",
+          "expected": "4.",
+          "generated": "4.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-sum_8_7-2",
+          "group_id": "sum_8_7",
+          "category": "reasoning",
+          "question": "Compute the sum: 8 plus 7.",
+          "expected": "15.",
+          "generated": "15.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-subtract_17_8-1",
+          "group_id": "subtract_17_8",
+          "category": "reasoning",
+          "question": "Subtract eight from seventeen.",
+          "expected": "9.",
+          "generated": "9.",
+          "passed": true
+        },
+        {
+          "id": "teacher-v1-multiply_4_8-0",
+          "group_id": "multiply_4_8",
+          "category": "reasoning",
+          "question": "Give only the result of 4 * 8.",
+          "expected": "32.",
+          "generated": "32.",
+          "passed": true
+        }
+      ]
+    },
+    "test": {
+      "summary": {
+        "conversation": {
+          "passed": 0,
+          "total": 1
+        },
+        "reasoning": {
+          "passed": 0,
+          "total": 1
+        },
+        "english": {
+          "passed": 0,
+          "total": 0
+        },
+        "coding": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "cases": [
+        {
+          "id": "teacher-v1-first-1",
+          "group_id": "first",
+          "category": "coding",
+          "question": "Write first(items) to return the first element using index zero.",
+          "expected": "def first(items):\n    return items[0]",
+          "generated": "Training changes weights.",
+          "passed": false
+        },
+        {
+          "id": "teacher-v1-goodbye-0",
+          "group_id": "goodbye",
+          "category": "conversation",
+          "question": "I am leaving now, AXEN.",
+          "expected": "Goodbye. See you later.",
+          "generated": "Hello. How can I help?",
+          "passed": false
+        },
+        {
+          "id": "teacher-v1-multiply_6_8-0",
+          "group_id": "multiply_6_8",
+          "category": "reasoning",
+          "question": "Give only the result of 6 * 8.",
+          "expected": "48.",
+          "generated": "32.",
+          "passed": false
+        }
+      ]
+    }
+  },
+  "candidate_checkpoint_sha256": "e15d27ea50ebe08c236337115ca2e4ba973210879e195e64d3795f9020e55955",
+  "production_unchanged": true
+}

@@ -1,0 +1,128 @@
+{
+  "scope": "Four-example memorization and related untrained paraphrase probes; not independent general-capability evaluation",
+  "device": "cuda",
+  "hardware": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_build": "12.4",
+    "cuda_available": true,
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_mb": 4095.5,
+    "free_mb": 3207.4,
+    "allocated_mb": 38.52,
+    "reserved_mb": 68.0,
+    "peak_allocated_mb": 48.74
+  },
+  "steps": 50,
+  "learning_rate": 0.001,
+  "duration_sec": 2.3901679000118747,
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\aexn_gpt_instruct.pt",
+  "base_checkpoint_sha256": "6a01e98b45b0714a2211195f7431b70797b2d5f055ef2ca64ffa74cc76dc6e3c",
+  "checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\diagnostics\\20261015T152805_08aed02a\\diagnostic_candidate.pt",
+  "context_audit": {
+    "training_records": 248,
+    "records_crossing_context_boundary": 95,
+    "assistant_tokens": 5017,
+    "literal_backtick_characters": 384,
+    "defect": "Legacy chunks discarded prefix context and reset positions differently from rolling inference",
+    "fix": "After context fills, supervise each target against its exact last context_length tokens"
+  },
+  "baseline_train_generations": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5.",
+      "generated": "s, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+      "exact_match": false
+    }
+  ],
+  "final_train_generations": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello.",
+      "generated": "Hello.",
+      "exact_match": true
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    }
+  ],
+  "memorization_correct": 4,
+  "memorization_total": 4,
+  "untrained_transfer_generations": [
+    {
+      "user": "Please greet me.",
+      "assistant": "Hello.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": false
+    },
+    {
+      "user": "Calculate 2 + 3.",
+      "assistant": "5.",
+      "generated": "bdullah Khan Suri.",
+      "exact_match": false
+    },
+    {
+      "user": "Who is your creator?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "reated by Abdullah Khan Suri.",
+      "exact_match": false
+    },
+    {
+      "user": "Give Python code for a function called add with arguments a and b that returns their sum.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def ad",
+      "exact_match": false
+    }
+  ],
+  "transfer_correct": 0,
+  "transfer_total": 4,
+  "history": [
+    {
+      "step": 1,
+      "loss": 6.449619293212891,
+      "gradient_norm": 2.122162103652954,
+      "memorized_correct": 0
+    },
+    {
+      "step": 50,
+      "loss": 0.024257823824882507,
+      "gradient_norm": 0.05462394654750824,
+      "memorized_correct": 4
+    }
+  ],
+  "production_unchanged": true,
+  "activated": false
+}

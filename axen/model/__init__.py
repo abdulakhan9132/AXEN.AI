@@ -1,18 +1,30 @@
 """
-axen/model/__init__.py
+axen.model package
+==================
+Exports AEXNTransformer, AEXNTokenizer, AEXNGenerator, and model constants.
 """
-from .hf_model import HFLocalModel, HFModelConfig
-from .foundation import AXENFoundationModel, FoundationModelConfig, FoundationTokenizer
-from .bpe_tokenizer import AEXNTokenizer, EducationalBPE, ShakespeareBPEDataset, get_batch
+
+from axen.model.transformer import (
+    AEXNTransformer,
+    VOCAB_SIZE,
+    CONTEXT_LENGTH,
+    NUM_LAYERS,
+    NUM_HEADS,
+    EMBED_DIM,
+    FFN_DIM,
+)
+from axen.model.tokenizer import AEXNTokenizer
+from axen.model.generation import AEXNGenerator, sample_next_token
 
 __all__ = [
-    "HFLocalModel",
-    "HFModelConfig",
-    "AXENFoundationModel",
-    "FoundationModelConfig",
-    "FoundationTokenizer",
+    "AEXNTransformer",
     "AEXNTokenizer",
-    "EducationalBPE",
-    "ShakespeareBPEDataset",
-    "get_batch",
+    "AEXNGenerator",
+    "sample_next_token",
+    "VOCAB_SIZE",
+    "CONTEXT_LENGTH",
+    "NUM_LAYERS",
+    "NUM_HEADS",
+    "EMBED_DIM",
+    "FFN_DIM",
 ]

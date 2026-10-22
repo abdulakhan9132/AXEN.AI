@@ -1006,6 +1006,12 @@
           accumulatedAnswer += tok;
           row.dataset.rawContent = accumulatedAnswer;
           body.innerHTML = window.AxenMarkdown ? window.AxenMarkdown.parse(accumulatedAnswer) : escapeHtml(accumulatedAnswer);
+          // The response body is replaced on each chunk. Wait for the final
+          // render so a running output panel cannot disappear mid-generation.
+          body.querySelectorAll('.code-run-btn').forEach(button => {
+            button.disabled = true;
+            button.title = 'Available when the response finishes';
+          });
           if (window.AxenMath) window.AxenMath.render(body);
           scrollToBottom();
         },
@@ -1074,6 +1080,12 @@
       }
     } finally {
       clearInterval(timerId);
+      body.querySelectorAll('.code-run-btn').forEach(button => {
+        if (button.title === 'Available when the response finishes') {
+          button.disabled = false;
+          button.title = 'Run code and view output';
+        }
+      });
       isGenerating = false;
       setComposerLoadingState(false);
       activeRequestId = null;

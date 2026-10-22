@@ -1,4 +1,4 @@
-import json, re, random, zlib
+import json, math, re, random, zlib
 from pathlib import Path
 import torch
 import torch.nn as nn
@@ -49,57 +49,202 @@ class Net(nn.Module):
     def forward(self, x): return self.f(x)
 
 class AxenBrain:
-    def __init__(self, path="axen_brain.pt", threshold=0.55):
+    def __init__(self, path="axen_brain.pt", threshold=0.55, device="auto"):
         self.path, self.threshold = Path(path), threshold
         self.labels, self.net = [], None
+        if device == "auto":
+            self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        else:
+            self.device = torch.device(device)
+        self.history = {"train_loss": [], "val_loss": [], "val_acc": [], "lr": []}
         if self.path.exists():
             self.load()
 
-    # data: list of (text, intent)
-    def train(self, data, epochs=60, lr=2e-3):
+    # Complete training cycle: Input Data -> Forward Pass -> Calculate Loss -> Backprop -> Gradient Clipping -> AdamW Update
+    def train(
+        self,
+        data,
+        epochs=60,
+        lr=0.0003,
+        betas=(0.9, 0.999),
+        eps=1e-8,
+        weight_decay=0.01,
+        grad_clip=1.0,
+        warmup_epochs=5,
+        min_lr=0.00003,
+        batch_size=32,
+        device=None,
+        verbose=True,
+    ):
+        """
+        Train AxenBrain with PyTorch built-in AdamW:
+        - lr: 0.0003 (or custom)
+        - betas: (0.9, 0.999)
+        - eps: 1e-8
+        - weight_decay: 0.01 (decoupled)
+        - Gradient clipping to grad_clip
+        - Learning rate warmup & cosine scheduling
+        - Full loss & accuracy monitoring
+        """
+        if device is not None:
+            self.device = torch.device(device)
+
         self.labels = sorted({y for _, y in data})
         idx = {l: i for i, l in enumerate(self.labels)}
-        random.shuffle(data)
-        cut = max(1, int(len(data) * 0.85))
-        tr, va = data[:cut], data[cut:] or data[:cut]
-        X = torch.stack([featurize(t) for t, _ in tr]); Y = torch.tensor([idx[y] for _, y in tr])
-        Xv = torch.stack([featurize(t) for t, _ in va]); Yv = torch.tensor([idx[y] for _, y in va])
-        self.net = Net(len(self.labels))
-        opt = torch.optim.AdamW(self.net.parameters(), lr=lr, weight_decay=1e-3)
+        data_copy = list(data)
+        random.shuffle(data_copy)
+        cut = max(1, int(len(data_copy) * 0.85))
+        tr, va = data_copy[:cut], data_copy[cut:] or data_copy[:cut]
+
+        X = torch.stack([featurize(t) for t, _ in tr]).to(self.device)
+        Y = torch.tensor([idx[y] for _, y in tr], dtype=torch.long, device=self.device)
+        Xv = torch.stack([featurize(t) for t, _ in va]).to(self.device)
+        Yv = torch.tensor([idx[y] for _, y in va], dtype=torch.long, device=self.device)
+
+        self.net = Net(len(self.labels)).to(self.device)
+        # Built-in PyTorch AdamW optimizer
+        opt = torch.optim.AdamW(
+            self.net.parameters(),
+            lr=lr,
+            betas=betas,
+            eps=eps,
+            weight_decay=weight_decay,
+        )
+
+        # Learning rate schedule with warmup and cosine decay
+        def lr_lambda(ep: int) -> float:
+            if warmup_epochs > 0 and ep < warmup_epochs:
+                return float(ep + 1) / float(max(1, warmup_epochs))
+            decay_ratio = min(1.0, max(0.0, float(ep - warmup_epochs) / float(max(1, epochs - warmup_epochs))))
+            coeff = 0.5 * (1.0 + math.cos(math.pi * decay_ratio))
+            target_lr = min_lr + coeff * (lr - min_lr)
+            return target_lr / max(lr, 1e-12)
+
+        scheduler = torch.optim.lr_scheduler.LambdaLR(opt, lr_lambda)
         lossf = nn.CrossEntropyLoss(label_smoothing=0.05)
+
+        self.history = {"train_loss": [], "val_loss": [], "val_acc": [], "lr": []}
+
         for ep in range(epochs):
             self.net.train()
             perm = torch.randperm(len(X))
-            for i in range(0, len(X), 32):
-                b = perm[i:i + 32]
-                opt.zero_grad(); lossf(self.net(X[b]), Y[b]).backward(); opt.step()
+            epoch_loss = 0.0
+            batches = 0
+
+            for i in range(0, len(X), batch_size):
+                b = perm[i:i + batch_size]
+                # 1. Forward Pass
+                preds = self.net(X[b])
+                # 2. Calculate Loss
+                loss = lossf(preds, Y[b])
+                # 3. Backpropagation
+                opt.zero_grad(set_to_none=True)
+                loss.backward()
+                # 4. Gradient Clipping
+                if grad_clip > 0:
+                    torch.nn.utils.clip_grad_norm_(self.net.parameters(), grad_clip)
+                # 5. AdamW Weight Update
+                opt.step()
+                epoch_loss += loss.item()
+                batches += 1
+
+            # 6. Learning Rate Step
+            current_lr = opt.param_groups[0]["lr"]
+            scheduler.step()
+
+            avg_train_loss = epoch_loss / max(batches, 1)
+            self.history["train_loss"].append(round(avg_train_loss, 4))
+            self.history["lr"].append(current_lr)
+
+            # Periodic validation evaluation
             if ep % 10 == 9 or ep == epochs - 1:
                 self.net.eval()
                 with torch.no_grad():
-                    acc = (self.net(Xv).argmax(1) == Yv).float().mean().item()
-                print(f"epoch {ep+1}: val accuracy {acc:.2%}")
-        self.save()
+                    val_preds = self.net(Xv)
+                    v_loss = lossf(val_preds, Yv).item()
+                    acc = (val_preds.argmax(1) == Yv).float().mean().item()
+                self.history["val_loss"].append(round(v_loss, 4))
+                self.history["val_acc"].append(round(acc, 4))
+                if verbose:
+                    print(f"epoch {ep+1:3d}/{epochs:3d}: train loss {avg_train_loss:.4f} | val loss {v_loss:.4f} | val accuracy {acc:.2%} | lr {current_lr:.6f}")
+
+        self.save(optimizer=opt, scheduler=scheduler, step=epochs)
+        return self.history
 
     @torch.no_grad()
     def predict(self, text):
         if self.net is None:
             return {"intent": "unknown", "confidence": 0.0}
         self.net.eval()
-        p = torch.softmax(self.net(featurize(text).unsqueeze(0))[0], 0)
+        feat = featurize(text).to(self.device)
+        logits = self.net(feat.unsqueeze(0))[0]
+        p = torch.softmax(logits, 0)
         conf, i = p.max(0)
         intent = self.labels[i] if conf >= self.threshold else "unknown"
         return {"intent": intent, "confidence": round(conf.item(), 3)}
 
-    def save(self):
-        if self.net is not None:
-            torch.save({"labels": self.labels, "state": self.net.state_dict()}, self.path)
+    def evaluate(self, data):
+        """Evaluate validation loss and accuracy on arbitrary (text, intent) dataset."""
+        if self.net is None:
+            return {"accuracy": 0.0, "loss": 0.0}
+        self.net.eval()
+        idx = {l: i for i, l in enumerate(self.labels)}
+        known_data = [(t, y) for t, y in data if y in idx]
+        if not known_data:
+            return {"accuracy": 0.0, "loss": 0.0}
+        X = torch.stack([featurize(t) for t, _ in known_data]).to(self.device)
+        Y = torch.tensor([idx[y] for _, y in known_data], dtype=torch.long, device=self.device)
+        lossf = nn.CrossEntropyLoss()
+        with torch.no_grad():
+            preds = self.net(X)
+            loss = lossf(preds, Y).item()
+            acc = (preds.argmax(1) == Y).float().mean().item()
+        return {"accuracy": round(acc, 4), "loss": round(loss, 4), "samples": len(known_data)}
 
-    def load(self):
-        ck = torch.load(self.path, map_location="cpu")
+    def save(self, path=None, optimizer=None, scheduler=None, step=None):
+        """Save model checkpoint including AdamW optimizer state and metadata."""
+        if self.net is not None:
+            save_path = Path(path) if path else self.path
+            save_path.parent.mkdir(parents=True, exist_ok=True)
+            payload = {
+                "labels": self.labels,
+                "state": self.net.state_dict(),
+                "history": getattr(self, "history", {}),
+            }
+            if optimizer is not None:
+                payload["optimizer_state"] = optimizer.state_dict()
+            if scheduler is not None:
+                payload["scheduler_state"] = scheduler.state_dict()
+            if step is not None:
+                payload["step"] = step
+            torch.save(payload, save_path)
+
+    def load(self, path=None, optimizer=None, scheduler=None):
+        """Load model checkpoint with backward compatibility for legacy checkpoints and optional optimizer state."""
+        load_path = Path(path) if path else self.path
+        if not load_path.exists():
+            raise FileNotFoundError(f"Checkpoint not found: {load_path}")
+        ck = torch.load(load_path, map_location=self.device)
         self.labels = ck["labels"]
-        self.net = Net(len(self.labels))
+        self.net = Net(len(self.labels)).to(self.device)
         self.net.load_state_dict(ck["state"])
         self.net.eval()
+        if optimizer is not None and "optimizer_state" in ck and ck["optimizer_state"] is not None:
+            optimizer.load_state_dict(ck["optimizer_state"])
+        if scheduler is not None and "scheduler_state" in ck and ck["scheduler_state"] is not None:
+            scheduler.load_state_dict(ck["scheduler_state"])
+        if "history" in ck and isinstance(ck["history"], dict):
+            self.history = ck["history"]
+        return ck
+
+    def train_on_validated_dataset(self, jsonl_path="training/intents.jsonl", **kwargs):
+        """Train and self-improve on validated dataset file and report metrics."""
+        dataset = load_data(jsonl_path)
+        print(f"Loaded {len(dataset)} verified samples from {jsonl_path}. Starting AdamW training...")
+        history = self.train(dataset, **kwargs)
+        eval_metrics = self.evaluate(dataset)
+        print(f"Self-improvement complete. Final accuracy: {eval_metrics['accuracy']:.2%}")
+        return {"history": history, "evaluation": eval_metrics}
 
 def load_data(jsonl="training/intents.jsonl"):
     data = [(t, y) for y, ts in SEED.items() for t in ts]

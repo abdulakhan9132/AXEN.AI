@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "approved_by": "User requested training from Someshdiwan/How-Transformer-LLMs-Work",
+  "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\github_transformer_v1",
+  "hashes": {
+    "train": "2a45365ecbfc070dc9c2d5e475c5b2dd29ba80b7f8138b7d4c311a4bfc74dc11",
+    "validation": "2b93b0a2a03b9eb386eab5be44311cda4206a79491dac83d6e65a83441f6c526",
+    "test": "11b8840f35f599cb00b3b62aa90e24385e0bf93f91876bb5a1bcddfdf5013815"
+  },
+  "records": {
+    "train": 36,
+    "validation": 6,
+    "test": 6
+  }
+}

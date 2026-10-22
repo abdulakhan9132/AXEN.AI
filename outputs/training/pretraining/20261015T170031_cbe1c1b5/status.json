@@ -1,0 +1,8 @@
+{
+  "state": "pretraining_complete",
+  "step": 1000,
+  "target_updates": 1000,
+  "parameters": 3482624,
+  "elapsed_this_process_sec": 73.8055752000073,
+  "metrics": {}
+}

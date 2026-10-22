@@ -25,6 +25,10 @@ class TaskRouter:
         return "general"
 
     def route(self, text: str) -> dict[str, Any]:
+        from axen.identity import identity_response
+        identity = identity_response(text)
+        if identity is not None:
+            return {'status': 'answered', 'task_type': 'general', 'answer': identity}
         task_type = self.classify(text)
         if task_type == "mathematics":
             result = self.controller.solve(text, self.model_manager)
@@ -36,7 +40,11 @@ class TaskRouter:
         if not self.model_manager.health_check():
             return {"status": "llm_unavailable", "task_type": task_type, "reason": self.model_manager.unavailable_message()}
         try:
-            response = self.model_manager.get_model().generate(text, system="Answer as a local AXEN assistant. Do not execute tools or claim unavailable capabilities.")
+            from app.context.models import AssembledContext, ModelRequest
+            response = self.model_manager.get_model().generate(ModelRequest(AssembledContext(messages_for_model=[
+                {'role': 'system', 'content': 'Answer as AXEN. Do not claim unexecuted tools or unavailable capabilities.'},
+                {'role': 'user', 'content': text},
+            ]), {}, {}))
         except Exception as exc:
             return {"status": "llm_unavailable", "task_type": task_type, "reason": str(exc)}
         return {"status": "answered", "task_type": task_type, "answer": response}

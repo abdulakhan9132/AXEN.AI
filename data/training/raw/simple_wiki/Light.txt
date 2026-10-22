@@ -1,0 +1,34 @@
+Light is a form of electromagnetic radiation. It is natural agent that stimulates sight and makes things easier to see. Light is the opposite of darkness.
+Light has a wavelength. Some wavelengths can be seen by the human eye. Others cannot. Many animals can see light. They need it to find food, water, and other things.
+Light makes up a part of both the electromagnetic spectrum and radiation given  by stars, like the sun. The light that comes from the sun reaches the Earth and makes it bright. This is called daytime.
+Rainbows are a type of light and stars are a type of light too.
+The study of light is known as optics. When light hits an opaque object, it makes a shadow. When light hits a transparent object, it passes through it almost completely without making a significant shadow.
+Light is a form of electromagnetic radiation that shows properties of both waves and particles. It is a form of energy. Light also keeps the Earth warm. Light exists in tiny energy packets called photons.  Each wave has a wavelength or frequency. The human eye sees each wavelength as a different color. Rainbows show the entire spectrum of visible light. The separate colors, moving in from the outer edges, are  red, orange, yellow, green, blue, indigo and violet. Other colors can be seen only with special cameras or instruments: Wavelengths up the frequency of red are called infrared, and higher than of violet are called ultraviolet.
+The  main properties of light are intensity, polarization, phase and orbital angular momentum.
+In physics, the term light sometimes means electromagnetic radiation of any wavelength, whether it can be seen or not.
+
+
+== Physical properties of light ==
+
+In a vacuum, the speed of light is 299,792,458 meters per second, or about 186,282 miles per second. This means it takes about 8 minutes for light to reach Earth from the Sun. 
+Light moves in a straight line. The straight line path is often drawn as a ray that moves in one direction. Ray diagrams are used to illustrate light traveling from one place to another. A beam of light can be thought of as a set of light rays.
+Objects that block rays of light can create shadows. Opaque objects block all light rays and create a darker shadow. Translucent objects block some rays and scatter others. They create a lighter shadow. Transparent things will allow all light rays to pass straight through them. They have no or very little shadow. Light can easily move through transparent things. When light is not in a vacuum, it travels slower than the speed of light. The slowest speed of light ever recorded was 39 miles per hour.Opaque objects make shadows.
+Our eyes react to light. When we see something, we see the light it reflects, or the light it gives off. For example, a lamp gives off light. Everything else in the room the lamp is in reflects the lamp's light. As the viewer, one cannot directly determine where the ray of light came from prior to reflecting off an object. Humans can only see rays of light traveling directly into the eyes.
+Every "color" of light has a different wavelength. The shorter the wavelength, the more energy the light has.Red has the longest and purple has the shortest wavelength. The speed of light does not depend on its energy. Going through translucent objects can slow light down by a very small amount.
+White light is made up of all the many colors of light added together. When white light shines through a prism, it splits up into different colors, becoming a spectrum. The spectrum contains all of the wavelengths of light that we can see. Red light has the longest wavelength, and violet (purple) light has the shortest.
+Light with a wavelength shorter than violet is called ultraviolet light. X-rays and gamma rays are forms of light with even shorter wavelengths than ultraviolet. Light with a wavelength longer than red is called infrared light. Radio waves are a form of electromagnetic radiation with a wavelength longer than infrared light. The microwaves that are used to heat food in a microwave oven are also a form of electromagnetic radiation. Our eyes cannot see those kinds of energy, but there are some cameras that can see them. The various forms of light, both visible and invisible are the electromagnetic spectrum.
+
+When light is refracted in raindrops, a rainbow is made. The raindrop acts like a prism and refracts the light until we can see the colors of the spectrum.
+
+
+=== Colour ===
+Light and colour are forms of analogue information. However, electronic cameras and computer displays work with digital information. Electronic cameras or document scanners make a digital version of a colour image by separating out the full colour image into separate red, green, and blue images. Later, a digital display uses pixels of just those three colours. Computer screens use only these three colours in different brightness levels. The brain puts them together to see all of the other colours in the image.
+People think objects "have" a colour. The colour of objects is because the molecules that make up the object absorb certain light waves, leaving the other light waves to bounce off. The human eye sees the wavelengths of all of the light that was not absorbed. This gives the brain the impression that there is a colour.
+Light is very hot if it is centred in one direction (usually on focus). That is why if you point a magnifying glass at an ant, it burns that ant. Centred light can also burn metal due to it being so much overwhelmingly concentrated.
+
+
+== Other information ==
+In 2025, media said that researchers had created a "supersolid ... out of light". Supersolids can (sometimes) flow under certain conditions.
+
+
+== References ==

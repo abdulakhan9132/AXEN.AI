@@ -166,6 +166,10 @@ class AxenBackendService:
             history = history[:-1]
         previous = next((turn for turn in reversed(history) if turn.get('role') == 'assistant'), {})
         new_code_request = bool(re.search(r"\b(give|write|generate|create|build)\b.*\b(code|program|script|page|website|app|example)\b|\b(simple|new|another|different)\b.*\b(code|program|script|example|page)\b", message, re.I))
+        # Public web requests take precedence over language names in URLs/history.
+        from axen.agent.classifier import TaskClassifier
+        if kind in ('conversation', 'coding') and not new_code_request and TaskClassifier._WEB_RESEARCH_TASK.search(message):
+            kind = 'web'
         following_code = bool(not new_code_request and re.search(r"\b(change|update|add|remove|make|fix|use|replace)\b", message, re.I)
                               and '```' in previous.get('content', ''))
         if kind == 'conversation' and following_code:
@@ -178,12 +182,35 @@ class AxenBackendService:
                     for role, text in [('user', message), ('assistant', result['response'])]:
                         conv['messages'].append({'id': str(uuid.uuid4()), 'role': role, 'content': text,
                                                  'capability': result.get('capability') if role == 'assistant' else None,
+                                                 'metadata': result.get('metadata', {}) if role == 'assistant' else {},
                                                  'timestamp': datetime.now().isoformat()})
                     conv['updated_at'] = datetime.now().isoformat()
                     self._save_conversations_to_disk()
                 result['session_id'] = sid
             self._queue_answer_review(message, result)
             return result
+        from axen.identity import identity_response
+        identity = identity_response(message)
+        if identity is not None:
+            return finish({'response': identity, 'capability': 'identity', 'status': 'completed'})
+        if re.fullmatch(r'\s*(?:(?:show|check|what is)\s+)?(?:your\s+)?(?:current\s+)?model\s+status[?.! ]*', message, re.I):
+            from axen.evolution.access_status import model_status
+            return finish({'response': 'Current model status:\n```json\n' + json.dumps(model_status(manager), indent=2) + '\n```',
+                           'capability': 'model_status', 'status': 'completed'})
+        from app.ai.local_answers import recovery_response
+        local = None if following_code or new_code_request else recovery_response(message, attachments)
+        if local is not None:
+            return finish(local)
+        # Programming explanation questions also enter the coding branch. Share
+        # study evidence before that branch bypasses the ordinary chat adapter;
+        # code creation, edits and attachments retain their existing dispatch.
+        if (kind in ('conversation', 'coding') and not new_code_request and not following_code
+                and not attachments and re.match(r'^\s*(what|how|why|explain|describe)\b', message, re.I)):
+            study_adapter = ProviderChatAdapter(manager.get_model('router'), 'AEXN AI', study_library=True)
+            reference = study_adapter.study_reference_answer(message)
+            if reference:
+                return finish({'response': reference, 'capability': 'study_reference',
+                               'status': 'completed', 'metadata': study_adapter.last_response_metadata})
         if kind == "document" and not attachments:
             return finish({"response": "Attach the document you want me to analyze, then send your question.", "capability": "document"})
         if kind == "image":
@@ -225,7 +252,7 @@ class AxenBackendService:
             return finish({'response': answer, 'capability': 'coding_example'})
         return self.chat(message, session_id=session_id, project_id=project_id,
             attachments=attachments, think_mode=None, state_callback=state_callback,
-            inference_model=ProviderChatAdapter(manager.get_model("router"), "AEXN AI"),
+            inference_model=ProviderChatAdapter(manager.get_model("router"), "AEXN AI", study_library=True),
             persist_messages=persist_messages)
 
     def chat(
@@ -246,6 +273,13 @@ class AxenBackendService:
         Process a user message through AssistantController.
         Returns full structured response including tool/verification metadata.
         """
+        from app.ai.local_answers import recovery_response
+        from axen.identity import identity_response
+        # Recovery uses the same dispatcher and persistence for legacy and SSE chat.
+        if not (cancel_event and cancel_event.is_set()) and identity_response(message) is None and recovery_response(message, attachments) is not None:
+            from app.ai.model_manager import ModelManager
+            return self.unified_response(message, ModelManager(), session_id=session_id or self.active_session_id,
+                project_id=project_id, attachments=attachments, persist_messages=persist_messages)
         sid = session_id or self.active_session_id
         if sid not in self.conversations:
             sid = self.new_session(title=message[:30].strip(), project_id=project_id)
@@ -310,20 +344,31 @@ class AxenBackendService:
 
             # Execute through AssistantController
             previous_model = self.controller.model
+            used_model = inference_model if inference_model is not None else previous_model
             try:
                 if inference_model is not None:
                     self.controller.model = inference_model
                 start_time = time.perf_counter()
-                response_text = self.controller.respond(
-                    message,
-                    attachments=attachments,
-                    project_id=eff_project_id,
-                    state_callback=_combined_callback,
-                    cancel_event=cancel_event,
-                    request_id=request_id,
-                    session_id=sid,
-                    think_mode=think_mode,
-                )
+                from axen.identity import identity_response
+                canonical_identity = identity_response(message)
+                if canonical_identity is not None:
+                    response_text = canonical_identity
+                    self.controller.memory.add_user(message)
+                    self.controller.memory.add_assistant(response_text)
+                    self.controller.last_agent_state = None
+                    self.controller.last_debug_info = {'task_type': 'identity', 'tool_used': False}
+                    _combined_callback('COMPLETED', 'Completed', {})
+                else:
+                    response_text = self.controller.respond(
+                        message,
+                        attachments=attachments,
+                        project_id=eff_project_id,
+                        state_callback=_combined_callback,
+                        cancel_event=cancel_event,
+                        request_id=request_id,
+                        session_id=sid,
+                        think_mode=think_mode,
+                    )
                 elapsed_sec = time.perf_counter() - start_time
             finally:
                 self.controller.model = previous_model
@@ -373,8 +418,8 @@ class AxenBackendService:
                 "tool_status": tool_status,
                 "verification": verification,
                 "elapsed_sec": round(elapsed_sec, 2),
-                "model": getattr(self.controller.model, "model_name", "TinyLlama"),
-                "device": getattr(self.controller.model, "_device", "cpu"),
+                "model": getattr(used_model, "model_name", getattr(self.controller.model, "model_name", "AEXN GPT 1.0")),
+                "device": getattr(used_model, "_device", getattr(self.controller.model, "_device", "cpu")),
                 "think_mode": think_mode_used,
                 "think_metrics": think_metrics,
                 "claim_verification": claim_verification,
@@ -407,6 +452,8 @@ class AxenBackendService:
 
     def _queue_answer_review(self, message, result):
         """Persist a bounded review job; inference stays on the answer agent."""
+        if result.get('capability') in ('local_curated', 'local_clarification'):
+            return
         try:
             from axen.evolution.background_agent import get_background_agent
             get_background_agent().observe(message, result.get('response', ''), {
@@ -548,7 +595,7 @@ class AxenBackendService:
         st = self.controller.status()
         return {
             "status": "ready",
-            "model_name": self.config.name,
+              "model_name": st.get('model_name', 'AEXN GPT 1.0'),
             "model_loaded": self.controller.model_ready,
             "model_loading": self.model_loading,
             "model_error": self.model_load_error,

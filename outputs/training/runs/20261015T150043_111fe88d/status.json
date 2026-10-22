@@ -1,0 +1,6 @@
+{
+  "run_id": "20261015T150043_111fe88d",
+  "state": "failed",
+  "error": "RuntimeError: bad allocation",
+  "checkpoint_preserved": false
+}

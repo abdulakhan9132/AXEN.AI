@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "teacher": "Assisting ChatGPT/Codex LLM; exact backend identifier unavailable",
+  "method": "Offline supervised response imitation; no API calls, teacher logits or external-model downloads",
+  "approval_basis": "User instruction: okay train with LLM",
+  "split_counts": {
+    "train": 54,
+    "validation": 9,
+    "test": 9
+  },
+  "sha256": {
+    "train": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+    "validation": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+    "test": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6"
+  },
+  "checks": {
+    "arithmetic_answers_checked": 6,
+    "python_functions_parsed": 5,
+    "semantic_review": "Teacher self-review only; not independent human verification.",
+    "generated_code_executed": false
+  },
+  "limitations": "72 short examples; paraphrases share groups; not a general pretraining corpus. Teacher errors and cross-dataset semantic overlap remain possible."
+}

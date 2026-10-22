@@ -1,0 +1,5835 @@
+{
+  "created_at": "2026-10-22T07:38:48Z",
+  "total_staged_files": 865,
+  "total_size_bytes": 2059307260,
+  "total_size_mb": 1963.91,
+  "lfs_files_count": 3,
+  "lfs_size_bytes": 1064264608,
+  "lfs_size_mb": 1014.96,
+  "git_regular_size_mb": 948.95,
+  "files": [
+    {
+      "path": ".agents/skills/ponytail-audit/SKILL.md",
+      "status": "staged",
+      "size_bytes": 5520,
+      "sha256": "3ab632ce4695de214dafe4db13d6f939e1c4be328bd0754ea751dc28b70be554",
+      "storage_type": "git"
+    },
+    {
+      "path": ".agents/skills/ponytail-debt/SKILL.md",
+      "status": "staged",
+      "size_bytes": 1813,
+      "sha256": "f0b59cb7e623f68568f2164864c757d41f0452d176c2f28b5b9b3c6b7ef3a799",
+      "storage_type": "git"
+    },
+    {
+      "path": ".agents/skills/ponytail-gain/SKILL.md",
+      "status": "staged",
+      "size_bytes": 2216,
+      "sha256": "b87f5b982820479831608d3b3d4b942c95577820fef088662348eb16b48792dc",
+      "storage_type": "git"
+    },
+    {
+      "path": ".agents/skills/ponytail-help/SKILL.md",
+      "status": "staged",
+      "size_bytes": 3264,
+      "sha256": "c4b353c9a13a9fd7008e319d1965816faaed13dcb61feb90afc514e50031706b",
+      "storage_type": "git"
+    },
+    {
+      "path": ".agents/skills/ponytail-review/SKILL.md",
+      "status": "staged",
+      "size_bytes": 5244,
+      "sha256": "affa0eedca467b58699fafbea28f6f85352aa3e7f23785964bf42f029a291504",
+      "storage_type": "git"
+    },
+    {
+      "path": ".agents/skills/ponytail/SKILL.md",
+      "status": "staged",
+      "size_bytes": 3548,
+      "sha256": "f18008471528f0adde90a560d053f85935eed5cee26c447b7177ad24472bcf32",
+      "storage_type": "git"
+    },
+    {
+      "path": ".dockerignore",
+      "status": "staged",
+      "size_bytes": 58,
+      "sha256": "eb6a9349f8137db6733d0cde1a029a056f9bba29c47f66c864a27f0511475053",
+      "storage_type": "git"
+    },
+    {
+      "path": ".gitattributes",
+      "status": "staged",
+      "size_bytes": 42,
+      "sha256": "1b4e546306a652bdb18988fe97e5b35532102564aa1dcc2b05cdd7267a89f098",
+      "storage_type": "git"
+    },
+    {
+      "path": ".gitignore",
+      "status": "staged",
+      "size_bytes": 468,
+      "sha256": "8df705ea7fdd1b8cb48ddee1dcb76c6508afcf750650af6f187d5d834f21740f",
+      "storage_type": "git"
+    },
+    {
+      "path": "AEXN_Extended_English_Report.md",
+      "status": "staged",
+      "size_bytes": 11313,
+      "sha256": "ca172f2d940d3e78b203a8eece62487a3446bfe4992bcea8c66f2f636a46db55",
+      "storage_type": "git"
+    },
+    {
+      "path": "AEXN_Phase3_Readiness.md",
+      "status": "staged",
+      "size_bytes": 12012,
+      "sha256": "1e0b395ca7cf32757c78e148a5e26e0276cf972f4f9df643a7632240dddb0861",
+      "storage_type": "git"
+    },
+    {
+      "path": "README.md",
+      "status": "staged",
+      "size_bytes": 2832,
+      "sha256": "52a5ff253b3334e90d2fa0ae80f21d303f9744f3ddd9a8dc4f6c3ccc3f4fd43b",
+      "storage_type": "git"
+    },
+    {
+      "path": "ai/brain/axen.js",
+      "status": "staged",
+      "size_bytes": 3762,
+      "sha256": "57b2bdc4edc191db038d98ba1cbc489ef2cea5be107fdca69de91e8715427211",
+      "storage_type": "git"
+    },
+    {
+      "path": "ai/data/brain.json",
+      "status": "staged",
+      "size_bytes": 1268016,
+      "sha256": "581debea62608f7376aaf33c299951556a091a321c3d91d0003153e2a6c166c4",
+      "storage_type": "git"
+    },
+    {
+      "path": "ai/data/corpus/learned.txt",
+      "status": "staged",
+      "size_bytes": 28555,
+      "sha256": "5d186ea7ebc29e66ce8f97bd070ebf09c95e548b9bea7295d1e502e813e9d086",
+      "storage_type": "git"
+    },
+    {
+      "path": "ai/data/personality.json",
+      "status": "staged",
+      "size_bytes": 174,
+      "sha256": "1653ef8cb79e515188b217f8771cad634fb7158b45aa82cac71f68601afbd63e",
+      "storage_type": "git"
+    },
+    {
+      "path": "ai/identity.js",
+      "status": "staged",
+      "size_bytes": 1135,
+      "sha256": "c2f7bb384e89fe55b6a9295867eaf5f602e80868b8abcbf938fd61228cc623ce",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/agent/policies.py",
+      "status": "staged",
+      "size_bytes": 2100,
+      "sha256": "82ebfb1f83bde61afdd22d7131ecd67baba28bc1e3d7df4ace1ee1974ed0247c",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/agent/self_improvement.py",
+      "status": "staged",
+      "size_bytes": 35465,
+      "sha256": "0bc3a1ba54fb4960bde564d02b3f0c2bfcc1e6a6fca488401d7e0ae67c22a340",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/agent/task_router.py",
+      "status": "staged",
+      "size_bytes": 2751,
+      "sha256": "b8091786230fc6fed5b7c17c734e89bf5abe8ac3232368f876ab993063739712",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/aexn_gpt_provider.py",
+      "status": "staged",
+      "size_bytes": 11663,
+      "sha256": "91f3dcec85510ece5b6889cef09b651666eb25fed7523a051e39d5b44682f877",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/chat_adapter.py",
+      "status": "staged",
+      "size_bytes": 17524,
+      "sha256": "1cb4fd95c9f0f89add736b5e24d8177724b26b1a9870a1fabdf9db44cd3aa3a9",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/config.py",
+      "status": "staged",
+      "size_bytes": 2159,
+      "sha256": "eb57d973677871c5a9d30f4226a3f0426377433e0d9a8d2128a07ce8d5800eca",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/everyday_answers.json",
+      "status": "staged",
+      "size_bytes": 5145,
+      "sha256": "9f2ed99161b01ad59fa41ebc1ee7cfb64fc28a896f7bb8e00537d0d592797ea9",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/local_answers.py",
+      "status": "staged",
+      "size_bytes": 2823,
+      "sha256": "ed4561e3b24a891e80df2c6910bfacda9edd7c6e55d742e5fa968986b0f93b81",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/model_manager.py",
+      "status": "staged",
+      "size_bytes": 8763,
+      "sha256": "4bb2ef2a390b801bd9ec4306499d93440d639bfcecdd7fb273a3569aa762cadd",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ai/router.py",
+      "status": "staged",
+      "size_bytes": 10533,
+      "sha256": "6c82861e937b0a42159a30c1cf5c947d1695faa2c779793f944324f054c13a90",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/security/human_authority.py",
+      "status": "staged",
+      "size_bytes": 7020,
+      "sha256": "db82c63e4c7331171029c36483ea5ffc396f28ce5ef263616fe1c10ccae43319",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/security/self_improvement_policy.py",
+      "status": "staged",
+      "size_bytes": 17226,
+      "sha256": "4572d331d2641e1c8ed823e5db8495c3f839aa9c639f4bc3d5bb24098dbbb5f2",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/tools/filesystem.py",
+      "status": "staged",
+      "size_bytes": 7139,
+      "sha256": "43d1c8a7322f6c6ab124dbc40f547d00f04e588ed1b5cfe1bfddf77d048dc98f",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/app.py",
+      "status": "staged",
+      "size_bytes": 7243,
+      "sha256": "ee0f91a345f77a5a207524f1979baa21157d2bc0f27bad3cd62f05a1e7eda334",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/backend_service.py",
+      "status": "staged",
+      "size_bytes": 46288,
+      "sha256": "41a43edac6d499bc97302d49cf61236e86421014e08f4081152a906928f37d7e",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/css/redesign.css",
+      "status": "staged",
+      "size_bytes": 32033,
+      "sha256": "7c5cd6f4da00fcfdea74aec0134fe59e67d18b22a142742a57e38620d0874c2b",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/app.js",
+      "status": "staged",
+      "size_bytes": 93464,
+      "sha256": "56b94991f8291ca54dc952bfb6e9489398bb4af90bb4380f0bb9e00e5a14bd1c",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/autonomy.js",
+      "status": "staged",
+      "size_bytes": 7652,
+      "sha256": "e0e28b31c63b4a6351dc6c74ea4e0d13c6724d656e8db0810ec135729d3dcb42",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/code-runner.js",
+      "status": "staged",
+      "size_bytes": 7845,
+      "sha256": "bebf8d2384aef2dd9f2c12726ab59a696a8270038df81d55fc24f79d485845c5",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/markdown.js",
+      "status": "staged",
+      "size_bytes": 9566,
+      "sha256": "e192d681003e2520335a7493bd9a92cd4f7a614ced6c0e209521771a328a8f94",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/redesign.js",
+      "status": "staged",
+      "size_bytes": 9013,
+      "sha256": "cf9d4b991bbb637d2af6d9da8050667d309ffd4117de70b280b14fd72293a669",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/static/js/training.js",
+      "status": "staged",
+      "size_bytes": 8083,
+      "sha256": "90eac85300c9169545e8e7235da96bc75139d6182497f741d770b9f2e1504599",
+      "storage_type": "git"
+    },
+    {
+      "path": "app/ui/templates/index.html",
+      "status": "staged",
+      "size_bytes": 41659,
+      "sha256": "437bced5e105ecb0989cc8dd3c375b1df5fb5a1f656944d550ba034c3eba8064",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/__init__.py",
+      "status": "staged",
+      "size_bytes": 228,
+      "sha256": "fc241b4d12486ed779daa05bad0390013d737ba0f2f8c8753edc823e0be8b968",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/agent/__init__.py",
+      "status": "staged",
+      "size_bytes": 427,
+      "sha256": "7b82dedf853359158c50e2f94a17f7be21f29f0617820b6687da7a900cae964c",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/agent/classifier.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/complexity.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/context_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/controller.py",
+      "status": "staged",
+      "size_bytes": 4943,
+      "sha256": "1936142e73867a34dfcdb1c91e4f3348622c162dd7449407ee71f55ee9d93836",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/agent/intent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/learning.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/loop.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/planner.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/profiler.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/recovery.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/reflection.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/self_improvement.py",
+      "status": "staged",
+      "size_bytes": 3869,
+      "sha256": "51d937ee606333354d3a69b0aa1ac457fac393d35cc2a5cb682daa09cbae5516",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/agent/state.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/think_config.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/think_engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/think_metrics.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/tool_intent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/agent/verifier.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/assistant/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/assistant/controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/change_journal.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/code_context.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/code_search.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/coding_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/coding_service.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/command_runner.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/git_tracker.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/patch_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/permissions.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/project_inspector.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/test_runner.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/coding/workspace.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/context_assembler.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/context_engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/context_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/context_policy.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/context/relevance.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/core/__init__.py",
+      "status": "staged",
+      "size_bytes": 218,
+      "sha256": "3fed8b7be91e88f0357aaaceae6339c90079d95f862bb666b71c3cbd619a4c03",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/core/engine.py",
+      "status": "staged",
+      "size_bytes": 8254,
+      "sha256": "a681a2285910e51922e5471c256dde8b82d244c9e5b760b855a12da7fbdf2755",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/core/router.py",
+      "status": "staged",
+      "size_bytes": 3218,
+      "sha256": "ac29bcce1bfcb59fc99e63cc29381d97490ed8839cf5dd22aea02edb487d929b",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/evolution/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/api.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/approval.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/background_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/baseline_runner.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/benchmark_suite.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/candidate_generator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/candidate_selector.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/code_search.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/connectors.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/curriculum_pipeline.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/dataset_curator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/evaluator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/history.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/knowledge_acquisition.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/learning_api.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/learning_store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/learning_worker.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/meta_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/neural_trainer.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/permissions.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/practice.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/research.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/sandbox.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/sandbox_policy.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/task_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/evolution/weakness_detector.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/image/__init__.py",
+      "status": "staged",
+      "size_bytes": 229,
+      "sha256": "fc405c32876abf89e4c875465276ad4274c4d481eb0028cbe73cc07c02a21ee5",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/image/adapter.py",
+      "status": "staged",
+      "size_bytes": 2952,
+      "sha256": "4cdebb2ab28160da9bf355c5f627964b7e2327048ae02bef12a46d4397b6a8c4",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/knowledge/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/document_chunker.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/document_loader.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/document_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/embedding_provider.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/grounding_verifier.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/knowledge_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/knowledge_policy.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/knowledge_retriever.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/knowledge/vector_store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/conversation_memory.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/long_term_memory.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_extractor.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_policy.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_retriever.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/memory/memory_validator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/__init__.py",
+      "status": "staged",
+      "size_bytes": 604,
+      "sha256": "295ff46378720cc022abf39aad610daea1ca4907ce579b1768a55bb1f1760c85",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/model/bpe_tokenizer.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/dataset.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/foundation.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/generation.py",
+      "status": "staged",
+      "size_bytes": 7375,
+      "sha256": "2ce564a8a6a1727deada693a8eca9a63f02df7e51e4b45bed9888517d218e028",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/model/hf_model.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/tokenizer.py",
+      "status": "staged",
+      "size_bytes": 3307,
+      "sha256": "77e2109c72dc24450b676956e92ec1b30c79d4bf595cff1f61a86a5547798ae7",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/model/trainer.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/model/transformer.py",
+      "status": "staged",
+      "size_bytes": 10256,
+      "sha256": "b53822fe4ed86f8e80320ad48333438f141a11cf48eb7a4146eab90f8f6e70a1",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/projects/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/projects/project_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/projects/project_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/projects/project_store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/benchmark.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/code_analyzer.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/memory.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/prompt_defense.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/security/target_gate.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/storage/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/storage/file_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/storage/file_processor.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/storage/file_storage.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/storage/storage_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/__init__.py",
+      "status": "staged",
+      "size_bytes": 712,
+      "sha256": "1fd148c1deea04a3be62df10b1d10b248fa400999b994e750328f427fb2b5555",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/base.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/calculator.py",
+      "status": "staged",
+      "size_bytes": 5323,
+      "sha256": "c80d980af8323e319092be1b65996535b21a1e51237f3062bf78bc38d356ee8c",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/coding.py",
+      "status": "staged",
+      "size_bytes": 3338,
+      "sha256": "d066a6d137477b372be3972e0bfdcd882ee4e9fdc080fadbd94768200d791387",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/coding_tools.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/command_tool.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/ascii_tool.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/assembly.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/binary.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/bitwise.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/computer_controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/hexadecimal.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/integer_representation.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/memory.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/computer/number_systems.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/documents.py",
+      "status": "staged",
+      "size_bytes": 2235,
+      "sha256": "1f886c63b132e1a0ac1f5f3c49d8b53f809bcda0a972f134ec2ac78d13f5aed1",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/file_tool.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/knowledge_tool.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/python_tool.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/registry.py",
+      "status": "staged",
+      "size_bytes": 3157,
+      "sha256": "b91c7b895a7ac1019b01f6fa88f7e4a0c8f0b2ddf01b4d10fd037f0b55b06e3d",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/tool_registry.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/verifier.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/tools/web.py",
+      "status": "staged",
+      "size_bytes": 2465,
+      "sha256": "2ff583e43cea5754a906aa111b63e4d2db9f3f29d8ea24fd458562f519384f86",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/tools/web_tools.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/training/__init__.py",
+      "status": "staged",
+      "size_bytes": 680,
+      "sha256": "91da3958d2714e65e95e5d94aec383fb37b521d218145c7ccb23cb905dd56813",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/training/dataset.py",
+      "status": "staged",
+      "size_bytes": 9910,
+      "sha256": "3a4280b164f989bc6937411c98c9635b12548c7c5a6b6ca13fba277c55e12f7b",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/training/evaluate.py",
+      "status": "staged",
+      "size_bytes": 4432,
+      "sha256": "2aa8412bfdec838e841183cbd20609bd9eef62d2ee437f9ff2a17a166c14d83c",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/training/trainer.py",
+      "status": "staged",
+      "size_bytes": 19369,
+      "sha256": "05a308129f587b92fef50980118bf92ac10ea32b2e31223f56a1bdb1083ce341",
+      "storage_type": "git"
+    },
+    {
+      "path": "axen/web/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/citation_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/page_reader.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/search_provider.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/source_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/web_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/web_cache.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/web_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "axen/web/web_policy.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "checkpoints/aexn_gpt/candidates/instruction_starter_v1.pt",
+      "status": "staged",
+      "size_bytes": 5339290,
+      "sha256": "a4859dfe2558897309108ef9ce5538a366f26fa4cf5736e8ca920a6230e35a48",
+      "storage_type": "git"
+    },
+    {
+      "path": "checkpoints/aexn_gpt/candidates/instruction_starter_v1.report.json",
+      "status": "staged",
+      "size_bytes": 2370,
+      "sha256": "db8fae040f6f423ab8de754b10a8fbe1c3916eccf9ef910bde062a72a597d6d1",
+      "storage_type": "git"
+    },
+    {
+      "path": "checkpoints/aexn_gpt/candidates/starter_data_smoke.pt",
+      "status": "staged",
+      "size_bytes": 5338930,
+      "sha256": "7e10ecde3b25f6c0d0c26e4f2c741cfe25c8fa69c5cc423c970bedad97d3d7d0",
+      "storage_type": "git"
+    },
+    {
+      "path": "checkpoints/aexn_gpt/candidates/starter_data_smoke.report.json",
+      "status": "staged",
+      "size_bytes": 2066,
+      "sha256": "867c4adafc9549f59893b3eedea4df1965edeaa1038a58b0fefd22e8a2f4f987",
+      "storage_type": "git"
+    },
+    {
+      "path": "checkpoints/evolution_staging/neural_learn_28491b44abfa/candidate_weights.pt",
+      "status": "staged",
+      "size_bytes": 1843418,
+      "sha256": "1493baf02651052846c314a07111e349a5c5e2df41548e4dd6b5fa8defcdb386",
+      "storage_type": "git"
+    },
+    {
+      "path": "checkpoints/native_english_20m_run01/best_model.pt",
+      "status": "staged",
+      "size_bytes": 354758038,
+      "sha256": "5b9e679fca2a962c40b9146a2ed238dee22398dad9670e9937af22c30aa2d2fd",
+      "storage_type": "git-lfs"
+    },
+    {
+      "path": "checkpoints/native_english_20m_run01/final.pt",
+      "status": "staged",
+      "size_bytes": 354729610,
+      "sha256": "cdfad87821bb2139b53af39e3419442011b8e7b500cedefe62a2de525cf325c7",
+      "storage_type": "git-lfs"
+    },
+    {
+      "path": "configs/aexn_gpt_v2.yaml",
+      "status": "staged",
+      "size_bytes": 6909,
+      "sha256": "a7a58c49af4d4318170c7fc88910ce12aea4be9334e03f5079b3269f3e66afef",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/autonomy.json",
+      "status": "staged",
+      "size_bytes": 6656,
+      "sha256": "d455a874a4bf070c3fdd0e65a03fb59025e652cfa1c906d37976b49307522e78",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/axen_local.yaml",
+      "status": "staged",
+      "size_bytes": 1246,
+      "sha256": "533182c017017cf8089754c20f210455aadfa9e2c5b06b4e1b3d235370aa3d35",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/identity.json",
+      "status": "staged",
+      "size_bytes": 76,
+      "sha256": "805f4854950e45a8020a6caf42a01ad7322d98b823be8aa0ac7b26b062b4581f",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/model.yaml",
+      "status": "staged",
+      "size_bytes": 333,
+      "sha256": "6d57ed5b1010a0b215e6c6b654c2ea4deeca55909d28907083d81b2c39efa493",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_english_curriculum.json",
+      "status": "staged",
+      "size_bytes": 2849,
+      "sha256": "e2a6767522d5183588105a701963a468b185601585f1b9603b74bd3444699c90",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training.json",
+      "status": "staged",
+      "size_bytes": 667,
+      "sha256": "628180ccbfebe81ea4bd8cfcbe593fb6c8174d983810bf03f2794867a1464005",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training_answer_basics.json",
+      "status": "staged",
+      "size_bytes": 559,
+      "sha256": "92fde41eb551ac0a64bc69fd551267a5d56cbce1a1ffe1f5278f1d35f1681f60",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training_broad_v2.json",
+      "status": "staged",
+      "size_bytes": 430,
+      "sha256": "7a1b5eaaaaab0ab96f583c8d7b52f3a2ea13c25ef178368d8bafa10760911dd9",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training_github_transformer.json",
+      "status": "staged",
+      "size_bytes": 577,
+      "sha256": "55544e71da675c8d534d5ccfb95f030a61a3c503fb396dcb0fa95ae064a0e174",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training_gpu.json",
+      "status": "staged",
+      "size_bytes": 538,
+      "sha256": "b2e6c036035e514617576d143464273e985660d09d72bd220f6fc8d7f3bd587b",
+      "storage_type": "git"
+    },
+    {
+      "path": "configs/native_training_teacher_v1.json",
+      "status": "staged",
+      "size_bytes": 823,
+      "sha256": "15ca08bfb88d38530fe7ee51c69038820eacea2b77c3d79cf3939f5014773d5e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/axen_conversations.json",
+      "status": "staged",
+      "size_bytes": 1212020,
+      "sha256": "47622d89ba9977ffc3584b428c7b557c816f7472bdf7d847e698fa394cdb7f97",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/aexn_bpe_v2_4096.json",
+      "status": "staged",
+      "size_bytes": 263538,
+      "sha256": "82241810c3cd87768ebeea0354086b445aa61d8bef2d87714d4dc4a8f35131ab",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_balanced_v4/manifest.json",
+      "status": "staged",
+      "size_bytes": 6519,
+      "sha256": "4895f73ee5c4809d05fe88c04b90a7797e0209764616aeb65783f2bed6b5cfed",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_balanced_v4/train_tokens.bin",
+      "status": "staged",
+      "size_bytes": 79424126,
+      "sha256": "52156590ac6c52783983a2e9e796c45578ee87aaf4e06815c7b7de16952f3585",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_balanced_v4/val_tokens.bin",
+      "status": "staged",
+      "size_bytes": 4113430,
+      "sha256": "3f09adf57d720dcaba59bcd73457c887bbcf2693dd079b54e62376642a2d17d4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_modern_v3/manifest.json",
+      "status": "staged",
+      "size_bytes": 3709,
+      "sha256": "1c9e485e61f1d42cf94711830a99bc200ab26258e3074832250956ad693a7034",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_modern_v3/train_tokens.bin",
+      "status": "staged",
+      "size_bytes": 38000100,
+      "sha256": "93d5809c24d4dfa806ec76c50e6fdfeec2dcb94aad5694dd5b488d824d37b810",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/causal_modern_v3/val_tokens.bin",
+      "status": "staged",
+      "size_bytes": 2000168,
+      "sha256": "870c4506c14e695d26a8031144c585392fc4af14e36d94bf7bf7142423462209",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/events/success.jsonl",
+      "status": "staged",
+      "size_bytes": 602198,
+      "sha256": "777a3cf5cbfa2673870a8feabfa879dd0315bd8ae2d9c54748e40198faea3326",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/science/openbookqa_train.parquet",
+      "status": "staged",
+      "size_bytes": 495845,
+      "sha256": "98148f8a54e62eb862346a75192d5fb824d6cbb68f2f59aecd793d39ecb5cd8b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/science/sciq_train.parquet",
+      "status": "staged",
+      "size_bytes": 3993099,
+      "sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Acid.txt",
+      "status": "staged",
+      "size_bytes": 5253,
+      "sha256": "e62b1bd5a1c322a8426e48d47cd3bc261f3963b227352da18feb654fe68d2d3e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Agriculture.txt",
+      "status": "staged",
+      "size_bytes": 1263,
+      "sha256": "9546c69541d7dbe8216b218507400e19e275a29d4d7abf1718fc807c6e8b3106",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Airplane.txt",
+      "status": "staged",
+      "size_bytes": 3491,
+      "sha256": "81b21171cd2a5dd4a85f30944a9cb912ecd27d60ad9ad8b188eb40108be50401",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Algae.txt",
+      "status": "staged",
+      "size_bytes": 6745,
+      "sha256": "36b0f21138fff63800e47fd65f3547bc1aa3abc48d1352609267cba4d5f4c7e3",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Algorithm.txt",
+      "status": "staged",
+      "size_bytes": 9679,
+      "sha256": "2154f03397fdfe08e9dff32dbe51b00fa236d2d9606533a85eb0288b10c4855c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Alloy.txt",
+      "status": "staged",
+      "size_bytes": 3077,
+      "sha256": "c191384fd4f3b741543720399eac632f9fa4ec38341d1e15a656867f99fa1dad",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Amphibian.txt",
+      "status": "staged",
+      "size_bytes": 20973,
+      "sha256": "2263f645eedb5e84a362736c5ca35b6acf63cbd94a8979ba8ad4b44b71f87509",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Animal.txt",
+      "status": "staged",
+      "size_bytes": 2894,
+      "sha256": "f1eb02fa31626df8f03f292116d1f375538b74a59685187e5bba18bf7fd50d6c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Artificial_intelligence.txt",
+      "status": "staged",
+      "size_bytes": 8073,
+      "sha256": "b110a5ca64dd63b44391bdc6cd7d50e087f1f6301f7a3b2b56cfc208617912c7",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Asteroid.txt",
+      "status": "staged",
+      "size_bytes": 2122,
+      "sha256": "2d7a3ef1a0b6cdc1f5b7a7aa6720b09418a8c35db4209af25d8b46e0a3541952",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Atmosphere.txt",
+      "status": "staged",
+      "size_bytes": 688,
+      "sha256": "b99412a8e25d1744b2adf7aa7ff2d6cfb8acf3d67fc56983aaf0d92db8112763",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Atom.txt",
+      "status": "staged",
+      "size_bytes": 24367,
+      "sha256": "127240ac178c049011d450d3ede95847f658fa0f33fc9e046ee0c90694aa026f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Automobile.txt",
+      "status": "staged",
+      "size_bytes": 15882,
+      "sha256": "a68ec976a1c9014477d4bf292419e468fb41a86012c18291ba7d154a29477b1b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Bacteria.txt",
+      "status": "staged",
+      "size_bytes": 5532,
+      "sha256": "0284a80069e58c6e8596b841a0342ef392f59fa2e7317fb0d7fe1584e0c5a05c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Base_(chemistry).txt",
+      "status": "staged",
+      "size_bytes": 3708,
+      "sha256": "1831b821eb0fb36f2f766e9140ae5ec966388f899d7621fe4673636740e958d4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Bicycle.txt",
+      "status": "staged",
+      "size_bytes": 7438,
+      "sha256": "40a0bc3877bfc2da4c0b6bd8ec68dad313675326233002c98163a07cb3386dd3",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Biology.txt",
+      "status": "staged",
+      "size_bytes": 44913,
+      "sha256": "70a33207cba428861e529787bbcb7bfc7e61d37ddc87e895cc01d66e79fe5648",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Bird.txt",
+      "status": "staged",
+      "size_bytes": 35412,
+      "sha256": "b2e594d49fa6583c036d3faaf1b824399379af7f0b120c2f5be08f1151c1fcda",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Black_hole.txt",
+      "status": "staged",
+      "size_bytes": 13679,
+      "sha256": "a52073564ef8904267b9787fea4a1f6323cef531ef432db7e8a617c2a58159fe",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Blood.txt",
+      "status": "staged",
+      "size_bytes": 5020,
+      "sha256": "ad28b029a6ad320bf59d63500e1bec9cd794e92769d6579bccd9a8460065a6d6",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Blood_vessel.txt",
+      "status": "staged",
+      "size_bytes": 2452,
+      "sha256": "293db2a42e5713b4ba190f9c5d30431f0b42a2f95f8eb9f8bc9617f2f1ce524a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Brain.txt",
+      "status": "staged",
+      "size_bytes": 6304,
+      "sha256": "5f326127a53642b686a65dd08d5664dd4ed53ad35737f9d7b47d36fa9be63f2f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Carbon.txt",
+      "status": "staged",
+      "size_bytes": 4346,
+      "sha256": "e103c0fc3fddf81ed8f8b72886fb840e380307bb3d69c20fe321bd5e19426c07",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Chemical_reaction.txt",
+      "status": "staged",
+      "size_bytes": 6626,
+      "sha256": "7f07369251fd31c5046be971ca964b324b1a1e9634a06e702824ec284e4928b6",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Chemistry.txt",
+      "status": "staged",
+      "size_bytes": 115290,
+      "sha256": "a044444c808f45d9ef4112eda821ec7cc863f09d0458087c1b853cfc4b729e68",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Chlorophyll.txt",
+      "status": "staged",
+      "size_bytes": 7542,
+      "sha256": "e2130cc119f332f97f2057cb6ad03a80d26eba2138b86ae99f37d2bf3ab987ac",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Climate.txt",
+      "status": "staged",
+      "size_bytes": 2219,
+      "sha256": "47d45237e670ade4db864ab836bad1ec87321f5d8467273041cc59e62a3ac351",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Clock.txt",
+      "status": "staged",
+      "size_bytes": 4835,
+      "sha256": "e9f79135865b00a8975558b8345c84634d863642fd15e848f2fd6f5fcc1f7130",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Cloud.txt",
+      "status": "staged",
+      "size_bytes": 6197,
+      "sha256": "1ae54e707187c45faea4dbd46daf9c8db9dfbb1a1816ad7def060eda33988fab",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Comet.txt",
+      "status": "staged",
+      "size_bytes": 3243,
+      "sha256": "d58cf74ee71855c8778610f9a3cfe8a58ea7ea1f3273f604b91d44d72f8d3471",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Compass.txt",
+      "status": "staged",
+      "size_bytes": 423,
+      "sha256": "d91563961081d8c0fd95b32227c934847130d1d42f003790812eb2e541bead67",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Computer.txt",
+      "status": "staged",
+      "size_bytes": 19749,
+      "sha256": "2be98944468a9250de0059d3b7f52df6e2ad59402171f0797d31bd49fd2a54db",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Computer_memory.txt",
+      "status": "staged",
+      "size_bytes": 5611,
+      "sha256": "abcaeae2c932f50bd7c49879426114dacb65d4032099d83e3b299ea362f1c55a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/DNA.txt",
+      "status": "staged",
+      "size_bytes": 11884,
+      "sha256": "e82265da9f46b74811b295e2acc87d56007cc58c1683c70c49064dba3f02d1e2",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Density.txt",
+      "status": "staged",
+      "size_bytes": 2196,
+      "sha256": "83303fc40672e642aafb9ec88b210b1292f76e86e94350413deea83688a916be",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Desert.txt",
+      "status": "staged",
+      "size_bytes": 4307,
+      "sha256": "b6c4bd0f7f3897f2eb13374a17f4bf79832c8724409523682138ef183f16e47a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Digestion.txt",
+      "status": "staged",
+      "size_bytes": 2048,
+      "sha256": "44447afe52a9cba6fb48e5a58e47ebfa3f671009a4e4bc66f5033e1269bb62de",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Ear.txt",
+      "status": "staged",
+      "size_bytes": 1564,
+      "sha256": "d85765876d2857845d3e58e8fdf455317ef38d979714b1ea78825ab7d9fa3a6a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Earth.txt",
+      "status": "staged",
+      "size_bytes": 42714,
+      "sha256": "bbcc3dd9ab84c9491658943a787fc5b6659fa9b37ac9c50faf9ef71de724b463",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Earthquake.txt",
+      "status": "staged",
+      "size_bytes": 7515,
+      "sha256": "c223baa780f66e3a1bb4c0855b97471219f13fc4e4df593929ff79b81576f489",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Ecosystem.txt",
+      "status": "staged",
+      "size_bytes": 2642,
+      "sha256": "82064885ade1fc9b6e32cff1379c98b7b5c3688bdd90995ceda47eff0932be33",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Electricity.txt",
+      "status": "staged",
+      "size_bytes": 11841,
+      "sha256": "dc0b95f3cb2a2076a77d6d5ea0dafbfb9bb41ecb870fd1529e545110f001b77f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Electromagnetic_radiation.txt",
+      "status": "staged",
+      "size_bytes": 7239,
+      "sha256": "273c3c47757159be4ee0bbf7d4d0fef7f7039052e5fc0a8065c1e616468d2fa0",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Electromagnetism.txt",
+      "status": "staged",
+      "size_bytes": 7826,
+      "sha256": "b477b600d2d00f58c5ae9912ba998b809a40235d77a645d43c133bcb3c4a5f65",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Energy.txt",
+      "status": "staged",
+      "size_bytes": 3821,
+      "sha256": "dd6c1f83f8d85be4e9370cebf22024890c705de8a5ab36d39db11e5f8e8433fa",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Enzyme.txt",
+      "status": "staged",
+      "size_bytes": 8781,
+      "sha256": "508bbde009e3fa0a490da91e64ae554b931747dd0d0cab6ebd3683d05ea0d209",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Evolution.txt",
+      "status": "staged",
+      "size_bytes": 52317,
+      "sha256": "ea63b69c68339d20d1e5946b0c825725dc26966f4ff9cf18ddc3507c6d8f9f27",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Eye.txt",
+      "status": "staged",
+      "size_bytes": 9338,
+      "sha256": "cfa156f6312c200f0472cde499cacd5bf2a5709dfb4d20e225a2c98b220b4255",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fire.txt",
+      "status": "staged",
+      "size_bytes": 4419,
+      "sha256": "65b1500fb045ae003b2f065d18620b29eaba8192106bdb18a31f33c2045e8072",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fish.txt",
+      "status": "staged",
+      "size_bytes": 10120,
+      "sha256": "bf8a1ee3d9c5035b42e0d91804174ad2741d6b264730865af59a1d241b859c5a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Flower.txt",
+      "status": "staged",
+      "size_bytes": 5844,
+      "sha256": "ddfb8fe76c2e6b4126674aad79d4ab05a50dc86805efe8c08367a7106ba05fb1",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Food.txt",
+      "status": "staged",
+      "size_bytes": 4334,
+      "sha256": "e68fe81d900e23fe355f5cc151fc616d009ceafe27ae64e6f301809f2266c97d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Force.txt",
+      "status": "staged",
+      "size_bytes": 5763,
+      "sha256": "cd096f6e272f534a3368bdeca37a0cd7e47082c7563ff2630c8d0ac18292d58b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Forest.txt",
+      "status": "staged",
+      "size_bytes": 5948,
+      "sha256": "35de8a19b1e64a454ef2cbb24785e9a79bea179ebb358587b7d6902c80e3791e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fossil.txt",
+      "status": "staged",
+      "size_bytes": 5634,
+      "sha256": "97723bc3fde530e0cb44491fc67d69ff23d117ae0c86e308836b9c6b94914f1b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fossil_fuel.txt",
+      "status": "staged",
+      "size_bytes": 3169,
+      "sha256": "978fca95f9f12f89945dc281481cde1184ab987ae04039fcb39694d04407a87b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Friction.txt",
+      "status": "staged",
+      "size_bytes": 2233,
+      "sha256": "8c8b36808c5a578bcf540b68ebb40a32d355a55b5b565e4be86f3a7e01f42653",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fruit.txt",
+      "status": "staged",
+      "size_bytes": 5228,
+      "sha256": "9b436e6397da75754ca778b87b4393fbbd45aff7d4e2fcc46268f387e95c65fe",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Fungus.txt",
+      "status": "staged",
+      "size_bytes": 12458,
+      "sha256": "713367c3faeb044f450b06d7c945ac2c9a22e5aa3ec1c75a0c97eefcbad2e86e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Galaxy.txt",
+      "status": "staged",
+      "size_bytes": 6384,
+      "sha256": "20de36cba25286c9a4e881ce3894bee80e3f58817dab959ff3bc7397d6176213",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Gas.txt",
+      "status": "staged",
+      "size_bytes": 8313,
+      "sha256": "bf109b48254560eafe6196ba082334d35541281bc016f925c0daab814549e498",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Gene.txt",
+      "status": "staged",
+      "size_bytes": 3271,
+      "sha256": "f22868c0e283aa4a510114978c4c90cb555d95e9147cfd39617ef795cf625ad5",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Geography.txt",
+      "status": "staged",
+      "size_bytes": 3509,
+      "sha256": "7c5936bd4642b4a16e1e493771a760067f10c71ef77f95d6a1fc34bb8f6ba96e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Glacier.txt",
+      "status": "staged",
+      "size_bytes": 3164,
+      "sha256": "d176cb1266144810126db0b5204cdee6082aa4ea4d509838891456955f46491e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Glass.txt",
+      "status": "staged",
+      "size_bytes": 2348,
+      "sha256": "59a0e5bda4e3a6f82012b156f999970e285217488b8e024ad6f3698f1cf1c88b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Gravity.txt",
+      "status": "staged",
+      "size_bytes": 8485,
+      "sha256": "401ec61ea26676eb8694fb8f85f59dee7d130cf5b3683988ef4e2ec9aa9111f9",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Heart.txt",
+      "status": "staged",
+      "size_bytes": 7738,
+      "sha256": "81b5c4868b32dfc9092922a28a3549264e94c1dd94f36464265197aa2f8fa754",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Heat.txt",
+      "status": "staged",
+      "size_bytes": 2936,
+      "sha256": "926add919e4342ed428372b22e023842f280bb7e2a59fdffbca0ce8ed81e00aa",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/History.txt",
+      "status": "staged",
+      "size_bytes": 2057,
+      "sha256": "849cce9b241077b89bf0ba5c15782c08cd58c239540264b2879e3826d6e904dc",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Human.txt",
+      "status": "staged",
+      "size_bytes": 18996,
+      "sha256": "437af52eab261f3892459b19142a66f65e763dfb81eae48b7bec1928940c29dc",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Hydrogen.txt",
+      "status": "staged",
+      "size_bytes": 17788,
+      "sha256": "2d0624483bcfe563f943f9952d646f7b1fa394c59a9c257994882028f5844a92",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Ice.txt",
+      "status": "staged",
+      "size_bytes": 3239,
+      "sha256": "c3e72ed80ce5b88047e832e57226060a227e8f8937872df96c3af2d4347cc12b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Immune_system.txt",
+      "status": "staged",
+      "size_bytes": 6055,
+      "sha256": "2d84a4a1df31d6d94e304b275330edf413786cb93b6b8112b70b75a68f50320c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Insect.txt",
+      "status": "staged",
+      "size_bytes": 12152,
+      "sha256": "82c6e7414b4fbcf52a38c0ff8e0cf20b1a4effb51498ac29a80236a55f695869",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Internet.txt",
+      "status": "staged",
+      "size_bytes": 6311,
+      "sha256": "b82da992a845f6425378d50aded1feca45785205b157b0c56c7fd12d41642ff5",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Invertebrate.txt",
+      "status": "staged",
+      "size_bytes": 1087,
+      "sha256": "2da46498abf4c292ad402bd846ad4afa14911a11675ce1e380fe02137147263f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Jupiter.txt",
+      "status": "staged",
+      "size_bytes": 14936,
+      "sha256": "24515afe3b03bd0d6c49c08e228d38d745a4d93dc4666f7dc12b5d656c97f568",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Kidney.txt",
+      "status": "staged",
+      "size_bytes": 6210,
+      "sha256": "eb18aa4123ae990f334952a8dfe9412739120cfd4a3340c06b31b9c729548a49",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Kinetic_energy.txt",
+      "status": "staged",
+      "size_bytes": 4481,
+      "sha256": "a1f2969a98ce241b6bbb7e897ea66728fad3c067781eeb99f28b0b463230335d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/LICENSE.txt",
+      "status": "staged",
+      "size_bytes": 175,
+      "sha256": "810ee7971c1f8cf38af7cd57a303597cd6366b047ae8ccfefc7b161edada97e0",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Language.txt",
+      "status": "staged",
+      "size_bytes": 6191,
+      "sha256": "24ebbfe464230bea33a52f17153eeea17c824323537d85d21d49d79845c0316c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Light.txt",
+      "status": "staged",
+      "size_bytes": 5723,
+      "sha256": "e87e61c5850d2f7c416819cf920fe68301776cd2e3f5c0435dbc2c287eca0369",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Lightning.txt",
+      "status": "staged",
+      "size_bytes": 2164,
+      "sha256": "5c427c7a1fba432a56c8369bf6b854ed9ab1bfef70c2dc910d90fb90c786cf7f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Liquid.txt",
+      "status": "staged",
+      "size_bytes": 1451,
+      "sha256": "2576658add36e1ee629311100712ea4d805b7e8df6a93fc8a2c41c63cdc3c06e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Liver.txt",
+      "status": "staged",
+      "size_bytes": 5407,
+      "sha256": "2a0f5e42590c543b487c44edc01db6b380a8c8b763a07ffb690247b665c57d5f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Lung.txt",
+      "status": "staged",
+      "size_bytes": 2402,
+      "sha256": "6106c7497ac775c771a618a65e58ae932fc2bdc15fd1898aee6e550fc4fd91d6",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Magnet.txt",
+      "status": "staged",
+      "size_bytes": 3632,
+      "sha256": "1f93c38cc8735a9c2e66f6d886caf7b935f053903efbd5d3c000a223db97b9dd",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mammal.txt",
+      "status": "staged",
+      "size_bytes": 11617,
+      "sha256": "7030f74187899bbdb669e48a7c5bb97c13157285620f00616390270939e6928d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mars.txt",
+      "status": "staged",
+      "size_bytes": 16519,
+      "sha256": "f9a6141e00277c8c2a4e391a2768a62aceaff27cd31a3043013e971e32d80bc4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mathematics.txt",
+      "status": "staged",
+      "size_bytes": 6640,
+      "sha256": "4a2bbe0a7b88eaecaeeb8c95b4e12aacb594befe885dc547a906990b67ab2631",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Memory.txt",
+      "status": "staged",
+      "size_bytes": 836,
+      "sha256": "ac45d5437e989cb631dcea2ae84c68975d25e0dd5a6c83c2a157434272ba68af",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mercury_(planet).txt",
+      "status": "staged",
+      "size_bytes": 7711,
+      "sha256": "f94aa71eef63111320c52e9c9b74ac9074165aa124201607dc18bbc65da0f8b7",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Metabolism.txt",
+      "status": "staged",
+      "size_bytes": 1839,
+      "sha256": "d261b24e94976e9f1d76f5b65a50d85dfa532fba72fd89eda31c3cdba9b93095",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Metal.txt",
+      "status": "staged",
+      "size_bytes": 7194,
+      "sha256": "0f7526ec2183e2b3558806fbaceaabc9fe362c43c058386469d36fdd070893c8",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Microorganism.txt",
+      "status": "staged",
+      "size_bytes": 3742,
+      "sha256": "858066aa2cfb637ed7dedf0815e4bba2397eaae90819d129a9cadc3b1ab12294",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Microprocessor.txt",
+      "status": "staged",
+      "size_bytes": 3109,
+      "sha256": "94878812302e375c7a7460a7307c0dbde19e82b38aa0534544a2a81b1523261c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Microscope.txt",
+      "status": "staged",
+      "size_bytes": 2304,
+      "sha256": "662e4863f72ce82186b3d48f04e3366ba8ceeed6499749fc62c4846c771d7a87",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Milky_Way.txt",
+      "status": "staged",
+      "size_bytes": 4839,
+      "sha256": "893af6f1a031b9c832ffabc65df20c5027a06c6921f38e17a918a51b54c134b4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mineral.txt",
+      "status": "staged",
+      "size_bytes": 6802,
+      "sha256": "ef9f0ee1e1834f3d62cf7d370ed8643f49b15a17c98139c2ac17dc62f489fcdf",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Molecule.txt",
+      "status": "staged",
+      "size_bytes": 2678,
+      "sha256": "641584556b0994f4279e9c74fdec151ce85112f0e64afc057092cf5472e83845",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Moon.txt",
+      "status": "staged",
+      "size_bytes": 8616,
+      "sha256": "ad722927bccd56a19767b2b99eeb841f38a24e0c0a2d62cf7f4d5ba9befbe1b4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Mountain.txt",
+      "status": "staged",
+      "size_bytes": 6200,
+      "sha256": "c8d83e7643e50a4df85f28b36977f23dd9e7ff0188887c6f1dbab134e728d952",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Muscle.txt",
+      "status": "staged",
+      "size_bytes": 3773,
+      "sha256": "95e6354496dc64097dca85694d072209b182f510dbbf5e7e842961311866866e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Neptune.txt",
+      "status": "staged",
+      "size_bytes": 15926,
+      "sha256": "95df7965c0a88528f5c4bf6df76daa89c0495fc731c366f977e9443bebaed755",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Nervous_system.txt",
+      "status": "staged",
+      "size_bytes": 1159,
+      "sha256": "edc2ed8db3be82770cd0dfeca53f673ee2fca86086ce9670f563c0b9339d1d37",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Nitrogen.txt",
+      "status": "staged",
+      "size_bytes": 4515,
+      "sha256": "a881fee7e62216d864ac3e95d08807568c23aeda49e8a676e18f14f5ba05d25c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Nuclear_fusion.txt",
+      "status": "staged",
+      "size_bytes": 2022,
+      "sha256": "f07f8961ba7bfbfc291f38877e111fdf9576487f226ec1dbe22ea8da9732abd7",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Nutrition.txt",
+      "status": "staged",
+      "size_bytes": 2487,
+      "sha256": "c840c8711810ee013da61379797e8366bcd07cebc264e2ca4ba2aeca8161228e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Ocean.txt",
+      "status": "staged",
+      "size_bytes": 4885,
+      "sha256": "bbfd60b994db6c0a629546c6f13ad015231721856127d872957d824ff7e2d4f6",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Ocean_current.txt",
+      "status": "staged",
+      "size_bytes": 2666,
+      "sha256": "4307294e5d596e18b3bb31bf1089feedeaa099407920bb6d6b922881cba74a82",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Operating_system.txt",
+      "status": "staged",
+      "size_bytes": 2930,
+      "sha256": "079e74144ea554f8e59a99f32e2f21e0ec13b75be066203605042b59ddde24c4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Optics.txt",
+      "status": "staged",
+      "size_bytes": 1107,
+      "sha256": "0543c4bba2d0906b7389938df5cbadec77ac348a0036b10a476b96fb7e28b577",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Orbit.txt",
+      "status": "staged",
+      "size_bytes": 3158,
+      "sha256": "438abf1929019d74e4fc551ee223f27c653e96f48886a9d38478892d052cd30a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Organism.txt",
+      "status": "staged",
+      "size_bytes": 3162,
+      "sha256": "8ac96f5e250a22789a5f33c0210c3d4020fd615221ddd305ec488126fa19fee3",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Oxygen.txt",
+      "status": "staged",
+      "size_bytes": 20447,
+      "sha256": "57a0a89a6f9bc727c45dffd8c569959a3efadafa2e33944a48909b77b61e9a85",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Paper.txt",
+      "status": "staged",
+      "size_bytes": 5538,
+      "sha256": "b0b44dc533189739cb6556c382265af3ae8dfa43a47579bd17d078728b4043bc",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Periodic_table.txt",
+      "status": "staged",
+      "size_bytes": 4254,
+      "sha256": "ca4ab2557823d0a76f1cb9245785e8b04e4f5c0fd66e142ac0a84106ba0e42bd",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Philosophy.txt",
+      "status": "staged",
+      "size_bytes": 10363,
+      "sha256": "91b657d10802156aab30adb9558d9616b64032e29ebc5f67f8ebcbbc2bfdf530",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Photosynthesis.txt",
+      "status": "staged",
+      "size_bytes": 7533,
+      "sha256": "f80c22b4020103526e3afe2181868dbf7f9ed112abe237632a33e93efe9ad684",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Physics.txt",
+      "status": "staged",
+      "size_bytes": 15110,
+      "sha256": "a322f7ab39ab4cdb64194cee3dc2ccf81cd27863934b0122e977f043d77ad7c3",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Planet.txt",
+      "status": "staged",
+      "size_bytes": 4037,
+      "sha256": "fb9989844e289a81b9b7f072ca755e2fe766cf668e463418881e441305dbc291",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Plant.txt",
+      "status": "staged",
+      "size_bytes": 8714,
+      "sha256": "c4468dfe67a05e993812d37b88abd504af34872e0738b66127fa2a9fe2329e72",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Plasma_(physics).txt",
+      "status": "staged",
+      "size_bytes": 2281,
+      "sha256": "18548ad15577dc9d38e9e5a832a997b271ccbece42623bb649fc90ed1da3a8e1",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Plate_tectonics.txt",
+      "status": "staged",
+      "size_bytes": 5555,
+      "sha256": "66bb8a1cb5e9114c5f317d5efffa0132f3e2a05f256d537a10eea9ba0667c604",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Pluto.txt",
+      "status": "staged",
+      "size_bytes": 8479,
+      "sha256": "02a4517912353fe195443df5f22ff3a5dad46f49a86984965ecafef54db4e714",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Pollination.txt",
+      "status": "staged",
+      "size_bytes": 11827,
+      "sha256": "3f9874ba9929f87c7f6a4585e17884b944d0418683b326c4d1c968467e8793b0",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Potential_energy.txt",
+      "status": "staged",
+      "size_bytes": 6436,
+      "sha256": "0539903a5d673f3553052dd2363fd6264e5c78693c1e73cda08edb410dfe8139",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Pressure.txt",
+      "status": "staged",
+      "size_bytes": 1877,
+      "sha256": "26ef895524217ab9816ecc205399179f3d320ddf3f23f63f6e0bdb634a771d52",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Printing_press.txt",
+      "status": "staged",
+      "size_bytes": 2326,
+      "sha256": "8bc4c792d0133e6fe0aa45ac1cebf9a2686f5e8d348743992ec6b150b80f412f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Programming_language.txt",
+      "status": "staged",
+      "size_bytes": 8874,
+      "sha256": "81b6a08d49ab1e37cbd5a3ac39d6b60f89845c6bc42a62af35839a7be878c78d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Protein.txt",
+      "status": "staged",
+      "size_bytes": 4433,
+      "sha256": "7d0b2aecde16dd26b2a3443721703cb2fec1d1f678aa1faed0d5f13b2778e13a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Radio.txt",
+      "status": "staged",
+      "size_bytes": 4041,
+      "sha256": "f77707f8d31c59018fe7e6c0df58573e3a65b289e538711b053a944afcca3c6c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Rain.txt",
+      "status": "staged",
+      "size_bytes": 2637,
+      "sha256": "25e6e8ce7f53dcf1fde6106b229e8e0710aa1897f527d96caa7ee00b95491655",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Reptile.txt",
+      "status": "staged",
+      "size_bytes": 3248,
+      "sha256": "4adc11a32af42f075ffef0c8bb8944dd1dfbef7861fa3fb7f83f93222a0cd550",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/River.txt",
+      "status": "staged",
+      "size_bytes": 8240,
+      "sha256": "829264739abf2078762a9526aa87345c1c8cc48a4856d6baeaf6da39a0b4aa6f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Rock_(geology).txt",
+      "status": "staged",
+      "size_bytes": 3230,
+      "sha256": "59b65a4fd4e2705294a301d04c3284ee3956d247048e0c27e4a2d289ee52576f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Saturn.txt",
+      "status": "staged",
+      "size_bytes": 16206,
+      "sha256": "1b06eec89f8f336445beda5cd2922a4d9ae480a1de48586fc0c3794c767d3c0b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Science.txt",
+      "status": "staged",
+      "size_bytes": 120467,
+      "sha256": "44e4d217c1b54110d1b8110d1eaeb82814045981ecf3d996817e3083fa0fb39e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Seed.txt",
+      "status": "staged",
+      "size_bytes": 4805,
+      "sha256": "463c7ac191dca56f7df5b11853a5a3c710f5031e398d13149292f1c40fead485",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Semiconductor.txt",
+      "status": "staged",
+      "size_bytes": 3398,
+      "sha256": "963630d26dba69789527db0bec8337914e211b8f825808e375f13719679b6dfb",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Sense.txt",
+      "status": "staged",
+      "size_bytes": 1639,
+      "sha256": "f2cde0654ef3e8f11ded101aeac94e730d7ca711b9cde54ebc587131e6ee70b0",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Skeleton.txt",
+      "status": "staged",
+      "size_bytes": 7716,
+      "sha256": "aa57323f02c6e00c241b4a9ec5730424b986c27d593b567862e3e1eb29cbdbde",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Skin.txt",
+      "status": "staged",
+      "size_bytes": 2253,
+      "sha256": "2c877af7cfa7752e34cb98078a9c4c3ddfcb3643505a2fbd11710d106325860c",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Snow.txt",
+      "status": "staged",
+      "size_bytes": 1542,
+      "sha256": "b5d6564a2f808efe783456b249507ed0237d1c8f57eb9a29c8ed47795a9e8d85",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Software.txt",
+      "status": "staged",
+      "size_bytes": 2817,
+      "sha256": "15e5e06585fd595d27a57d8efd34b0bbf5253cfdf8906bb36e97f3b152a019ff",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Soil.txt",
+      "status": "staged",
+      "size_bytes": 8805,
+      "sha256": "846374da1fe36cd858e4a37b2f21b7f92722bb6a5aaebd02c01df2bd83171f7d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Solar_System.txt",
+      "status": "staged",
+      "size_bytes": 55593,
+      "sha256": "b07ae686e1212d01afc01c9c6ad94ed449901fbee9e0e601aa01ee00315067ef",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Solid.txt",
+      "status": "staged",
+      "size_bytes": 2754,
+      "sha256": "4a7bcdd610e156a6204035a9ce8f3ab312e28aa02b4ee825b888e075fc4feab6",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Solution_(chemistry).txt",
+      "status": "staged",
+      "size_bytes": 1186,
+      "sha256": "44f5941332c9f5d81ad982ea6fee99756f64ae429994ffb0ab1e618dd890777e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Sound.txt",
+      "status": "staged",
+      "size_bytes": 4927,
+      "sha256": "faadf456e2266edecae1b2065eb83254d21b0b140e8b5467e2d90ab9341732ff",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Speed.txt",
+      "status": "staged",
+      "size_bytes": 1502,
+      "sha256": "903bd8690b505a85cbe5c61bd75daa1ca119e1a404c792b6933a06a7f7ed590a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Star.txt",
+      "status": "staged",
+      "size_bytes": 10538,
+      "sha256": "2a4d8e289d6b7c8c4a6f08908765c94a413e548ee32bba0f736aa2063e591be4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Steam_engine.txt",
+      "status": "staged",
+      "size_bytes": 2187,
+      "sha256": "3fa86021fac97ce26c998eec6f1d7cba6290f2a0553b7a195ab8618ecccb152d",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Sun.txt",
+      "status": "staged",
+      "size_bytes": 11489,
+      "sha256": "20f3bc3238d12bc05deef37a493bf2d3ed30cd6816d98b1828672181c861df6a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Telephone.txt",
+      "status": "staged",
+      "size_bytes": 3218,
+      "sha256": "c824a0399621a269f79b06190060c05d1fbbd2a9150bf14e2bf0de7dfc765dfe",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Telescope.txt",
+      "status": "staged",
+      "size_bytes": 2948,
+      "sha256": "899d5aee36056f44f1c6c0b440ab99d911ee2486b024ea1c8344b92863d6fa04",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Television.txt",
+      "status": "staged",
+      "size_bytes": 2249,
+      "sha256": "291d6cc7409b90121c65bb8fb615efdad28f01709fd5f0da3158596c5d17260f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Temperature.txt",
+      "status": "staged",
+      "size_bytes": 3568,
+      "sha256": "6e73112aeb58aa97397866b3ee5dc1291adde1ed7433ce59725cd5f2a4eb9c68",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Thermodynamics.txt",
+      "status": "staged",
+      "size_bytes": 3107,
+      "sha256": "be7daed1abef9cf240454ca4542c4f81e640fdc010ead5ddec6ea756f757944b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Thunderstorm.txt",
+      "status": "staged",
+      "size_bytes": 8116,
+      "sha256": "f5aaf147fe3991987922d8bc55c52258c8ad57baf5794883c8c6ad402a5675d8",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Tide.txt",
+      "status": "staged",
+      "size_bytes": 4371,
+      "sha256": "1de925bb112eba546a5e278e03bc0e29090bed608b6b86f1d7b559ef89adcfcb",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Time.txt",
+      "status": "staged",
+      "size_bytes": 2451,
+      "sha256": "14e19fc7c0d672efb595d041193a0d6369fd6da045aa4f370f7fb8364cd848b7",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Tornado.txt",
+      "status": "staged",
+      "size_bytes": 9247,
+      "sha256": "d1d1cce0e0507e48a17c6b2f52c7f42fcc097723b52169dc658b91319a8f2acb",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Transistor.txt",
+      "status": "staged",
+      "size_bytes": 4357,
+      "sha256": "952116f0c8093618a9f855c28963e26a24ba14f03204b7d6fde38576be755961",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Tree.txt",
+      "status": "staged",
+      "size_bytes": 18513,
+      "sha256": "816d15377e2b90e003cf31e70529e8fa868ae2f788e3426425c9cca114880b0e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Tsunami.txt",
+      "status": "staged",
+      "size_bytes": 5181,
+      "sha256": "db6be57f2d66949586098dba1f838f4775b986c21b436b6ba51b895ecb86e1df",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Uranus.txt",
+      "status": "staged",
+      "size_bytes": 10583,
+      "sha256": "d9d119dac8f92d59434aab7debe1271754a307db89b998540a710fb3a541208e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Venus.txt",
+      "status": "staged",
+      "size_bytes": 4845,
+      "sha256": "0d36129fb7e208ce37d522ec1a0fa2db961cdec62548deadbcb749a13fd4d916",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Vertebrate.txt",
+      "status": "staged",
+      "size_bytes": 2473,
+      "sha256": "67aa2416843fd80c8ae416a8744486d05548ab02f1787b9f6b9709da3045b7fe",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Virus.txt",
+      "status": "staged",
+      "size_bytes": 12976,
+      "sha256": "7191db79e5c8b5095f32accfbd8215171588a0e9c22e94f3cc40a2eecd1b3554",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Volcano.txt",
+      "status": "staged",
+      "size_bytes": 7286,
+      "sha256": "0d6802b4cf003405b31ac9ce4cb992c6f1bc423f8a71340ed531bd8f0e08c1f5",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Water.txt",
+      "status": "staged",
+      "size_bytes": 140460,
+      "sha256": "d3787bbde58d22d02c63700dbab835cf6f7ed583e0bb8ed95407607c996616b8",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Wave.txt",
+      "status": "staged",
+      "size_bytes": 1467,
+      "sha256": "937183ec0cf2c5c5971f2fc4f64add6b62d884f17eab415b252358317458474f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Weather.txt",
+      "status": "staged",
+      "size_bytes": 2216,
+      "sha256": "48eea27f882ac34cd5beb8e6b253dc049e6c19397d9de4ee2808808cf8202865",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Wheel.txt",
+      "status": "staged",
+      "size_bytes": 1433,
+      "sha256": "c62c8ce454cbf36f2fbc71e3e8afa780dc38c91f9e3e1786b541265bb92659f8",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Wind.txt",
+      "status": "staged",
+      "size_bytes": 4780,
+      "sha256": "9d664e35aecabc076feebd122761a273e22b303504873d9f7b5cb0debbee9772",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/Wood.txt",
+      "status": "staged",
+      "size_bytes": 3182,
+      "sha256": "968725d53938fac07891b0c92d4541ae338ea7f76bb830d50c38aef2e5bc00d3",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/acceleration.txt",
+      "status": "staged",
+      "size_bytes": 6744,
+      "sha256": "6351df489392e0d8838b75710859c09bf2c28a42efa25566e83ce9ad97714fd4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/bear.txt",
+      "status": "staged",
+      "size_bytes": 2578,
+      "sha256": "b0c0517b81f0153f60252e48f801c5929220882a48f5a826dbf5fadac46de0ec",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/circulatory_system.txt",
+      "status": "staged",
+      "size_bytes": 4726,
+      "sha256": "2f575baf9eb11162e42fee31a9f3ee873a5ac07f045bb31c226196e95cd40420",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/disease.txt",
+      "status": "staged",
+      "size_bytes": 4184,
+      "sha256": "c7ef2582e95033853409111c8ea4253876868cd872abaa8eab3e81fb781a852a",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/dog.txt",
+      "status": "staged",
+      "size_bytes": 6933,
+      "sha256": "fc70b4b7cbc96bbe5dc3f156c1bf51c1d070214634f791c99e8ca285e8ab8361",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/dolphin.txt",
+      "status": "staged",
+      "size_bytes": 5325,
+      "sha256": "09a9847b7c9f2af3db20b4797face45d0f744961deb0046938c5a59abf8aa03e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/electric_charge.txt",
+      "status": "staged",
+      "size_bytes": 4401,
+      "sha256": "8ac8802661c3afa01c0843ee5629f5b583df293325a87b3afd322f0ac375641b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/elephant.txt",
+      "status": "staged",
+      "size_bytes": 8589,
+      "sha256": "0bf79073ecb4098e3652e82d068abd161c64b6451b6c56f470b10c8ee905bb12",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/horse.txt",
+      "status": "staged",
+      "size_bytes": 5452,
+      "sha256": "df451065c4b4e6d69fe2885d537094948975f098b77e4cff19d269a46e6b9b4e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/lake.txt",
+      "status": "staged",
+      "size_bytes": 3117,
+      "sha256": "722f2e20f56cec1b3e6f40a3f0e0f2ebf7db4b5dab9f2a56828de1f881da29c2",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/lion.txt",
+      "status": "staged",
+      "size_bytes": 6967,
+      "sha256": "d88146e8e25898477bb421178ad99922590b291f5c1e8d43056cb6c639c12d84",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/mass.txt",
+      "status": "staged",
+      "size_bytes": 4165,
+      "sha256": "92ff6f86ae920b4eb8dd15aee9fd366c820cfe2f80fa74f16ed0e345a12ae4df",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/momentum.txt",
+      "status": "staged",
+      "size_bytes": 4910,
+      "sha256": "9b7c345edd8389b191a9f090aa20fb394e7171bc70dfebcd557f6585873c3f97",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/mouth.txt",
+      "status": "staged",
+      "size_bytes": 808,
+      "sha256": "a49056c54e6691261786ccf2c37336129391e87134aa70fbce718c93e6ff218b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/nose.txt",
+      "status": "staged",
+      "size_bytes": 1442,
+      "sha256": "8d59b0e66940ca88ad4b3869c02c142930b62ce4d63796131ee79aaff65d77c0",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/respiratory_system.txt",
+      "status": "staged",
+      "size_bytes": 3799,
+      "sha256": "73d09d1c2ddd30281642ba8881dd7744070bd62144948bbbe16496c0608e2005",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/rock_geology.txt",
+      "status": "staged",
+      "size_bytes": 3230,
+      "sha256": "59b65a4fd4e2705294a301d04c3284ee3956d247048e0c27e4a2d289ee52576f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/spider.txt",
+      "status": "staged",
+      "size_bytes": 19539,
+      "sha256": "78e04a11766b14c5dbd54079c250027c659935f02d809083c1301080873f32d4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/stomach.txt",
+      "status": "staged",
+      "size_bytes": 1525,
+      "sha256": "17a7ed740411d092285823203df145303095ef2737ed05a4694aa42f6ec7d620",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/tiger.txt",
+      "status": "staged",
+      "size_bytes": 4272,
+      "sha256": "fb9c22f41a64da326a35914ca4cd3b05b2731f9496f3924d688e74635a933873",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/tooth.txt",
+      "status": "staged",
+      "size_bytes": 4678,
+      "sha256": "db30ff2f98fc19a6bdb344731c1fa977fb5a6181ec0a25ce42c335b9b3d14bee",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/vaccine.txt",
+      "status": "staged",
+      "size_bytes": 12575,
+      "sha256": "99389c75aac103851c610d2cc9d36b61869193d68b9a0ad308d3e1333122fc44",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/velocity.txt",
+      "status": "staged",
+      "size_bytes": 9896,
+      "sha256": "c33b05a87781bd942c67e9652f4741887e53a652dcde0a01c55a5878f66d5d3b",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/vitamin.txt",
+      "status": "staged",
+      "size_bytes": 2965,
+      "sha256": "1ae8236563f32cec6444f643ba7f60581995da8588cd963b73708ce72a317356",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/weight.txt",
+      "status": "staged",
+      "size_bytes": 4134,
+      "sha256": "4e7bfea2f61d7315ff2b4221a85fddfe34d9f226786973e7c76c86649aebfb21",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/wetland.txt",
+      "status": "staged",
+      "size_bytes": 3966,
+      "sha256": "9b34eb5c809e5af3a0d245d0b3b97795d6d850c61b2e73175c157cc2f7f21c2e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/whale.txt",
+      "status": "staged",
+      "size_bytes": 6713,
+      "sha256": "97b49969584b4d8232bb22377e26a6606e649a818bc389e3dea9d528a01203cd",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/simple_wiki/wolf.txt",
+      "status": "staged",
+      "size_bytes": 6738,
+      "sha256": "2a3bbbd3d8385c3a5e2c6ea6873ca7a74a3d6d8089cc30f1411b755c36560f3e",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/tinystories/TinyStories-valid.txt",
+      "status": "staged",
+      "size_bytes": 19447282,
+      "sha256": "94e431816c4cce81ff71e4408ff8d3bda9a42e8d2663986697c3954288cb38b4",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/raw/tinystories/TinyStoriesV2-GPT4-valid.txt",
+      "status": "staged",
+      "size_bytes": 7061504,
+      "sha256": "6be259f93d5b7634ef2e90b8655011a81123db8cd3f74e670599e3fa52999236",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/verified_learning/learn_28491b44abfa.json",
+      "status": "staged",
+      "size_bytes": 5173,
+      "sha256": "cf6cf186d7ca341314fb32ebc3ccdca74d0205b676e9f023f4cfe28ff3d89d7f",
+      "storage_type": "git"
+    },
+    {
+      "path": "data/training/verified_learning/learn_62f008ff096e.json",
+      "status": "staged",
+      "size_bytes": 4179,
+      "sha256": "6127ca6c994923a981f25c1f28da377e4b76ea5123367a9c9a135d1855338696",
+      "storage_type": "git"
+    },
+    {
+      "path": "docker/learning.Dockerfile",
+      "status": "staged",
+      "size_bytes": 377,
+      "sha256": "d3c530c628b20bb6d8f0ce9783a41d51f36862abb27d09f892a3e94e7115756f",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/AEXN_ALPHABET_V4_FAILURE_ANALYSIS.md",
+      "status": "staged",
+      "size_bytes": 13619,
+      "sha256": "3e27caf2488eade42e36fa512e28d6399e4fcd6dc0bcefc657b53578db895e23",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/AEXN_NATIVE_LLM_TRAINING_GUIDE.md",
+      "status": "staged",
+      "size_bytes": 16580,
+      "sha256": "1e82f12d9aba3c3fce3131d265f369dd1deb2530cfbf3893ff6ce11149816bcf",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/AEXN_POST_V5_LEARNING_AND_SAFETY_DIAGNOSIS.md",
+      "status": "staged",
+      "size_bytes": 22526,
+      "sha256": "86f8679de4c339aef237a1ba249420d05e5360303e15672cb03e9e7ea8f58954",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/ANSWER_BASICS_TRAINING.md",
+      "status": "staged",
+      "size_bytes": 4332,
+      "sha256": "240578db5849ba4303af1085a1eed01293923f0314fa687504d69546a8d415bd",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/ANSWER_ENGLISH_RECOVERY.md",
+      "status": "staged",
+      "size_bytes": 7917,
+      "sha256": "ae535559369d12739abc37f36355e991140af3b51bc4a3745d447466e5bd98e3",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/AUTONOMY.md",
+      "status": "staged",
+      "size_bytes": 21742,
+      "sha256": "af5e3c6b6754eba3808873bbbe5d00499d31a2e93c5d8e638bd13ab7f5df7a7d",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/BROAD_TRAINING_RESULTS.md",
+      "status": "staged",
+      "size_bytes": 3216,
+      "sha256": "a90e3e99ebe7a5eb3816101a480ed99d52930c26752573d1ee09795faf301c67",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/CONTINUOUS_PUBLIC_LEARNING.md",
+      "status": "staged",
+      "size_bytes": 6409,
+      "sha256": "47ecbdad708443c8d6681e62e397631e15ac434b24ec5d1e5b6d65be5d4b06ee",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/CURATED_STUDY_HANDOFF.md",
+      "status": "staged",
+      "size_bytes": 7640,
+      "sha256": "82f46a549d72ba8b959c17c8306cfe82475961e1bae12b65cd33b8a0823f6d7c",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/EXPANDED_PUBLIC_STUDY.md",
+      "status": "staged",
+      "size_bytes": 5440,
+      "sha256": "931ea2964a7dd9ed68cac3a3df07242e126e2eacce0e4fe076b701fc4b3fbe97",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/GPU_TRAINING.md",
+      "status": "staged",
+      "size_bytes": 1933,
+      "sha256": "550548ee47dee3d3d8d1a2fd9366cf6839a077dae36b1ed82949e6d24497f301",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/LLM_TEACHER_RESULTS.md",
+      "status": "staged",
+      "size_bytes": 3098,
+      "sha256": "9a035f53b2a7ca8dd95af212aba67f2a347fc0740817d405ee6ebe976f97991a",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/LOCAL_RECOVERY.md",
+      "status": "staged",
+      "size_bytes": 5396,
+      "sha256": "7a4c506742de85495a8358c643a63ad66afecb7e7bb256d2023db75329bed5d4",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/NATIVE_INITIAL_AUDIT_20261019.md",
+      "status": "staged",
+      "size_bytes": 32126,
+      "sha256": "96b5901cfcbb93b6592cf001243f289345788e28ffa8a562822a7c929642f5fd",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/NATIVE_LEARNING_DIAGNOSIS.md",
+      "status": "staged",
+      "size_bytes": 5923,
+      "sha256": "022d2965a2fce4cb8af73ec0c83a1163bdad5579abe3994bbd52c8ff705f90c3",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/NATIVE_PRETRAINING_PILOT.md",
+      "status": "staged",
+      "size_bytes": 4642,
+      "sha256": "97bdbd742c2f36ce8a37690b42138a6c846a657e568933c458f03476179b3874",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/NATIVE_PRETRAINING_RESULTS.md",
+      "status": "staged",
+      "size_bytes": 2676,
+      "sha256": "d6d749ce308c8d871f2b42aad87b305f8337d972182c0eeb01bce59ff53533bb",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/NATIVE_SAMPLING_RESULTS.md",
+      "status": "staged",
+      "size_bytes": 4290,
+      "sha256": "547f576ec549a920b04d5f1ea5edee702e28298cd47c5eeed06239add0c07709",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/PHASE3_RESEARCH_ENGINE.md",
+      "status": "staged",
+      "size_bytes": 5383,
+      "sha256": "cf6c6fccb74625989b2642b3a28e1fd484271b9212fca0c9e574e886d63e11fd",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/PYTORCH_TEST_RESULTS.md",
+      "status": "staged",
+      "size_bytes": 7211,
+      "sha256": "a41db28e834e9c4cefef8b8f95f7a35a629c1b4142e07fcc6e9526d7f25605b1",
+      "storage_type": "git"
+    },
+    {
+      "path": "docs/PYTORCH_TRAINING.md",
+      "status": "staged",
+      "size_bytes": 12495,
+      "sha256": "dd9af5fc45ae816e1500511958aa7fed7af2d204e65152d9dabb4693a92a6f16",
+      "storage_type": "git"
+    },
+    {
+      "path": "image_brain.py",
+      "status": "staged",
+      "size_bytes": 9863,
+      "sha256": "5710c8d191847bc53ef0f8f646cf7e1c5bfaeb7ce41a949fc5e7db7055c23f8e",
+      "storage_type": "git"
+    },
+    {
+      "path": "main.py",
+      "status": "staged",
+      "size_bytes": 3340,
+      "sha256": "39f53dfc2b3f1bf11c4c4337b7dc5c2c8e7d5cb44c816bad9113bfb1ed2a0954",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_create_a_highly_det_1792000657_0.png",
+      "status": "staged",
+      "size_bytes": 424033,
+      "sha256": "7b54c39dfdd312deb0f3b2b65ee6d39b23ef1e35ab0795c8acb9f44012a8fa6e",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_laptop_1792138438_0.png",
+      "status": "staged",
+      "size_bytes": 343486,
+      "sha256": "4221f9212d950dd432d648b66acb4bc6651ee2ea51c24e24719d6c886131f809",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_man_1792068769_0.png",
+      "status": "staged",
+      "size_bytes": 402828,
+      "sha256": "ae16e5d7c11017e65aab4f2d213db67e31a9c68f94505607d65d2fc44f3d83e6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_naked_men_1792086456_0.png",
+      "status": "staged",
+      "size_bytes": 374021,
+      "sha256": "f63099d377635e2989f33aff75f45be4a58aba8c554a8f4e6955bc954b72d30b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_naked_women_1792086219_0.png",
+      "status": "staged",
+      "size_bytes": 369805,
+      "sha256": "f95392ded137276720ec8bfbd16861407ab12fa77af2d548af9765f799038933",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_phone_1792138629_0.png",
+      "status": "staged",
+      "size_bytes": 478395,
+      "sha256": "b3000aded00c567ab42e0470d06888bb62206c5e39977c94c97aca2b4500901d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/images/generate_an_image_of_tree_1792085152_0.png",
+      "status": "staged",
+      "size_bytes": 483985,
+      "sha256": "5c3c7defa92eb686dea1e1627f561cef82365c3736774f0abadadc8c3af7e156",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/low_memory_tests.xml",
+      "status": "staged",
+      "size_bytes": 910,
+      "sha256": "4faf9154e1cfda650206a0a371b9f7302fa80b0e2d6db349cf2b878f6c4ff40f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T152805_08aed02a/diagnostic_candidate.pt",
+      "status": "staged",
+      "size_bytes": 5340606,
+      "sha256": "c625326da355eeab81b00794780f32db7285bf7ab21f469cd9f56a96a99a6704",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T152805_08aed02a/examples.json",
+      "status": "staged",
+      "size_bytes": 888,
+      "sha256": "95fd814eb89b32048b8b3a54d6bbd6ece14765cd49269547bce613abbf63dce7",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T152805_08aed02a/report.json",
+      "status": "staged",
+      "size_bytes": 4141,
+      "sha256": "843878377f4ad23a971230256eccd1fc33be61bbeeb2b9182b9a5ef22f09a77a",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T153047_f976019f/diagnostic_candidate.pt",
+      "status": "staged",
+      "size_bytes": 5340606,
+      "sha256": "5021cbc8de4d8d6234850be5cdb0e04f93c9468f209465d6f5e94163fed2fb12",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T153047_f976019f/examples.json",
+      "status": "staged",
+      "size_bytes": 2054,
+      "sha256": "e1e5cb5983940be7c03eed8e3314d7bf2900db82f27ce96ccd9dcefa73951edb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/diagnostics/20261015T153047_f976019f/report.json",
+      "status": "staged",
+      "size_bytes": 9822,
+      "sha256": "0ce0226a1f6b97f50a17c447e7dda29194a16a0692daf3491d435979589b594d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/launch.lock",
+      "status": "staged",
+      "size_bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/checkpoint_evaluation.json",
+      "status": "staged",
+      "size_bytes": 1272,
+      "sha256": "4e9e08bdad629f9698b1a868ced815cb579342932045505ea1fafff892ca3de1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/latest.pt",
+      "status": "staged",
+      "size_bytes": 41928264,
+      "sha256": "55d116b53d69a6acf994051b8c5cbf2609887c72968f9839d4c179c32b1d6f6f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/report.json",
+      "status": "staged",
+      "size_bytes": 2064,
+      "sha256": "97dcf4650b2ae23a32b6e30dcd1dcb9701b956db19f59e268d35a0a4f67f8a09",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/run.json",
+      "status": "staged",
+      "size_bytes": 544,
+      "sha256": "f545d593e2b9f66952ec73e1d1a503a50aa0c79f7a1be24915a7a00e1cdedc44",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/sft_run.json",
+      "status": "staged",
+      "size_bytes": 44,
+      "sha256": "fefba45ec8bcba71d142f5276105a6f2449c1acaae9c260af174d1d5053fa295",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/pretraining/20261015T170031_cbe1c1b5/status.json",
+      "status": "staged",
+      "size_bytes": 176,
+      "sha256": "7f734c1e3dab64a9db060c5bbe9d34e399eeea5edbd6fb5ec1f103c0134571d0",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 526,
+      "sha256": "6daabc4bf7bad0582797fadafad821a3982d349fe5fe88fb2e3d3cdc1f405b35",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/process.json",
+      "status": "staged",
+      "size_bytes": 20,
+      "sha256": "85e9ff42459b37779eac019299042a4e6bb54e001eabc12521ac9135d0446cad",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/run.json",
+      "status": "staged",
+      "size_bytes": 2006,
+      "sha256": "604eb6c7fd9bc7078f46538c85f41744789cbb5437395e731dd1285522d18c40",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145434_f90f7af6/status.json",
+      "status": "staged",
+      "size_bytes": 82,
+      "sha256": "58775f1100c254dc81f6b971e46eddec12072ca08d675550e301cb52dbc5ff05",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 526,
+      "sha256": "6daabc4bf7bad0582797fadafad821a3982d349fe5fe88fb2e3d3cdc1f405b35",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/latest.pt",
+      "status": "staged",
+      "size_bytes": 16033800,
+      "sha256": "4addbd5d1371e6bb065b249ce7cc375b6eda1a799626e559f00ec853c91a7eff",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 5586,
+      "sha256": "c5786245709263b9668fb33c1b3d800ddaaf974fdf2de408a1ad60106d068195",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/process.json",
+      "status": "staged",
+      "size_bytes": 20,
+      "sha256": "b7921cd0742f84a7e1ab489466a0bd84f24afcd35eb4a0df89104d289eeea6f1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/report.json",
+      "status": "staged",
+      "size_bytes": 7216,
+      "sha256": "879050101d7ca515d850c04fd87433585ca4bef5b803858a50c41117152a9352",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/run.json",
+      "status": "staged",
+      "size_bytes": 2006,
+      "sha256": "6313244f81c3654e43e7584e841e2ebecc07ca8b91578f396b4d1944d9279cf7",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/status.json",
+      "status": "staged",
+      "size_bytes": 1226,
+      "sha256": "fd7d0023d2354395f5a7096a3e521fc9e7f5f873e41b06a40a890b7f36c73f3c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T145705_c642d636/verification.json",
+      "status": "staged",
+      "size_bytes": 8172,
+      "sha256": "643e15557ee820f2a545fc45bbf1d8da1c630f3fe62d6a88beaf0796bbb48ad5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 526,
+      "sha256": "6daabc4bf7bad0582797fadafad821a3982d349fe5fe88fb2e3d3cdc1f405b35",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/process.json",
+      "status": "staged",
+      "size_bytes": 57,
+      "sha256": "5d6ded62e2441d6c7b6a17e5fc12d44af43436adeb5568d52f41406557ad1f93",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/run.json",
+      "status": "staged",
+      "size_bytes": 2029,
+      "sha256": "a9c09ae17a7f0ea0f7ab9e1b3a8e713ba7385b4fa180461d9c00691dbe4c4d0c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T150043_111fe88d/status.json",
+      "status": "staged",
+      "size_bytes": 144,
+      "sha256": "d4d850c353d83a267fe1694abd17b687c2bb673c5c3d5ffdebbdf14624489e8d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 526,
+      "sha256": "6daabc4bf7bad0582797fadafad821a3982d349fe5fe88fb2e3d3cdc1f405b35",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/latest.pt",
+      "status": "staged",
+      "size_bytes": 16033800,
+      "sha256": "365fb69ae7fccd584d373051d149924ec1a468a04a8c8940d39d25181e045a99",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 3508,
+      "sha256": "de54143b16c4bc10c165482ced7b602ab6c23608b86e487967defe8acbc0acd1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/process.json",
+      "status": "staged",
+      "size_bytes": 57,
+      "sha256": "1681450481b6f8e23ae2bb7a8bc46d355497416899beec8eab798f4706b455e9",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/run.json",
+      "status": "staged",
+      "size_bytes": 2029,
+      "sha256": "88f5d6d9fb2840a58e3d7282a6509263aa39b30c652833ba4e6120feb536307c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151015_8be570c4/status.json",
+      "status": "staged",
+      "size_bytes": 812,
+      "sha256": "3670907177a3465e1be54c6e0d16bf20319111e8880fc359f10fb3b443870d07",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 526,
+      "sha256": "6daabc4bf7bad0582797fadafad821a3982d349fe5fe88fb2e3d3cdc1f405b35",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/latest.pt",
+      "status": "staged",
+      "size_bytes": 16033800,
+      "sha256": "841efdc7c84423639f9829140f1b792635467a65e84f05b8dd3244ff4821ff0b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 5588,
+      "sha256": "75225cd9f07b34213a54835046c7af63ff33ff1dc0cf4cd9dd35785ec8704673",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/process.json",
+      "status": "staged",
+      "size_bytes": 56,
+      "sha256": "3548d5d29f578f4c00a355f6356f873779c4a35486ef8c72a3e354551b8449ff",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/report.json",
+      "status": "staged",
+      "size_bytes": 7216,
+      "sha256": "d2d42ed36108a80628af123bd1650a0635975b4c651a9b06c68b9856f6126b1a",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/run.json",
+      "status": "staged",
+      "size_bytes": 2029,
+      "sha256": "29e9f5d1ac893d30f3447da1ec0621322f6fc647805973e2dca0ebe7ed86120d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/status.json",
+      "status": "staged",
+      "size_bytes": 1225,
+      "sha256": "896bc8dfe46654615025be4d6b6fc19440bbbff4905b2cad6ef620daf0f5cac8",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151310_3dedac45/verification.json",
+      "status": "staged",
+      "size_bytes": 8172,
+      "sha256": "db3f946da380bec2e4cc2934b93897b34065c7cff95afe74aef2031bc2c2bc21",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 495,
+      "sha256": "1fed378fb4ed422c2758febb41596b5ab0bd532266e3da3387ad3ef3f8650950",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/latest.pt",
+      "status": "staged",
+      "size_bytes": 16033672,
+      "sha256": "f8931afc5b35ac816eddce43b9e9893e772239912cc06f0a044e414db094e981",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 70518,
+      "sha256": "928340c2b8a6a43c88118533457a8822a604568553ba60391e6b8bcfd2d29c6e",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/process.json",
+      "status": "staged",
+      "size_bytes": 57,
+      "sha256": "4cdd6c7151f5504802ed2410b5c5841b15689b14f253edadffea54facd785420",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/report.json",
+      "status": "staged",
+      "size_bytes": 7655,
+      "sha256": "1cc85b9ba1756917b40c94e2b44aa66f1287c247a3f87b833b818c95be3802a0",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/run.json",
+      "status": "staged",
+      "size_bytes": 1970,
+      "sha256": "e9375f354fbaddb530ba17504fced397459c6e7fbb36d4860827d97b19dc1a57",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T151606_3c4c5f96/status.json",
+      "status": "staged",
+      "size_bytes": 1228,
+      "sha256": "d34cc372a79f4147449b41bf8834483d4b8f963cb8ef526ec54731b25c9e24a4",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 529,
+      "sha256": "5feda934372d1eb90cbbfcc15489f40e1a5d82aac4137d0e10c0df196f4acf91",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/latest.pt",
+      "status": "staged",
+      "size_bytes": 16062152,
+      "sha256": "3f7bf294e6f36abcc27fc447641b7ba2c26a7a3ac77419cab25c25485ac9d660",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 1417787,
+      "sha256": "be2e1c45725e1eb8625c064896a74a7aaa3ffd0c2537390b55f7740aad7938ef",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/report.json",
+      "status": "staged",
+      "size_bytes": 26492,
+      "sha256": "74f640ca7e6ab6562ebdabe43e9edc4b2eda75e78616add9cb68994ab1bcf570",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/run.json",
+      "status": "staged",
+      "size_bytes": 2083,
+      "sha256": "9c0b35de9f2e31d8c7e54e20d6a2f5b1eeff68edb6b8eb841ecb1f11c74b65a5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/sampling_comparison_500.json",
+      "status": "staged",
+      "size_bytes": 48318,
+      "sha256": "527639fcc986d77a1e4edbdd479a56cd5d9b19af3e4125b1a8b21341195377c8",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/seen_unseen_audit.json",
+      "status": "staged",
+      "size_bytes": 20573,
+      "sha256": "e5054255719dfd14dc19892b9c3d42f2aef6d912622cc088d6d2a56c097ecf3b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T154144_9bdfbd66/status.json",
+      "status": "staged",
+      "size_bytes": 1217,
+      "sha256": "3c707e6cea33fb913587e9a88b0b1c5bf50d95d6953e28f14d9d94b3ccc4f9c0",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 563,
+      "sha256": "f51798ba2288516a07e752f8d247678197fe6c723f0c2efdb89e17a0e9addac6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/latest.pt",
+      "status": "staged",
+      "size_bytes": 16057672,
+      "sha256": "37c7ec54b8a84fcf468ba70ffa00ea00a1e61a8e4f71ad052c3305b4cc2d40c8",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 424482,
+      "sha256": "895f28f87a8af3ee4bf2eb04ac787ab584da34bdfd9194da8b9ff9eb65e55530",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/report.json",
+      "status": "staged",
+      "size_bytes": 21973,
+      "sha256": "1ab0d24dd293d1db6399fe25e4d6f7576911b438bc8c4101ce4b3285816fae82",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/run.json",
+      "status": "staged",
+      "size_bytes": 2386,
+      "sha256": "2838b216ca0bbaac426e90c79fc706000394340209211012704dc35aefbf20a3",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161756_2a327bcb/status.json",
+      "status": "staged",
+      "size_bytes": 1509,
+      "sha256": "33f84f71ceb63d61514dc1e2d64f2299ae24ea42acb20f838f2c3108144fc418",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 563,
+      "sha256": "f51798ba2288516a07e752f8d247678197fe6c723f0c2efdb89e17a0e9addac6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/latest.pt",
+      "status": "staged",
+      "size_bytes": 16057864,
+      "sha256": "265088a8750a38aac1921d78a703e3c8064077250edd01345fd7042ebdf91d13",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 429538,
+      "sha256": "b905deefa05cfcc501dd164ec088b8dc71fc7c5f29733d69f14e2cd968afa61c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/report.json",
+      "status": "staged",
+      "size_bytes": 21810,
+      "sha256": "194f1ebc78270397e50c31bbd091473477aa3fe4f56eddc0d35a4c19225bf465",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/run.json",
+      "status": "staged",
+      "size_bytes": 2396,
+      "sha256": "83f3140dbb27996282fab2b4e25d8ccdd8687d91313e0c84df31a2d09404ece9",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T161830_e009bd20/status.json",
+      "status": "staged",
+      "size_bytes": 1481,
+      "sha256": "db7f40edc67d590b9eb242944c2bb056ba676e7285dd364df74fac06e4f090d3",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 502,
+      "sha256": "b4662c13e2f476649905318536cb50d5eb114bc0b06497d6afd8b470f0b00fb1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/process.json",
+      "status": "staged",
+      "size_bytes": 57,
+      "sha256": "398166717daad841e43d6598036777cf46fb5a875956a891e598a6f1921e1216",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/run.json",
+      "status": "staged",
+      "size_bytes": 2057,
+      "sha256": "d1e66d2e46f5cbc81bbabc062982b245c444309bc951a906468326bc41cef24f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T162901_f90a7b82/status.json",
+      "status": "staged",
+      "size_bytes": 402,
+      "sha256": "396c2c0822dc770590521fb62ebfa3cbbf1b8f1cfa7f5e694523a059036f3a79",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 518,
+      "sha256": "448216f47e57034f63c84389319394bca4eb518760bfb1d6a3101c775ad1b1be",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 2343,
+      "sha256": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 14297,
+      "sha256": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 2330,
+      "sha256": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/latest.pt",
+      "status": "staged",
+      "size_bytes": 5355010,
+      "sha256": "aa12a06f7ae78fc95a105b0f9ffd86523a78471ba83f8663ca5e5d1c8b227003",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/run.json",
+      "status": "staged",
+      "size_bytes": 2130,
+      "sha256": "fba92b4cfea7f56f400c7e4c66664c12a567f6c10357d9bac71c40a2f8f7dcc8",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163748_b0222706/status.json",
+      "status": "staged",
+      "size_bytes": 602,
+      "sha256": "de91effd3495df4ed03091ff884c6f895d15439485aa67fa929b453a4f08807c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 518,
+      "sha256": "448216f47e57034f63c84389319394bca4eb518760bfb1d6a3101c775ad1b1be",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 2343,
+      "sha256": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 14297,
+      "sha256": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 2330,
+      "sha256": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/latest.pt",
+      "status": "staged",
+      "size_bytes": 16035391,
+      "sha256": "e15d27ea50ebe08c236337115ca2e4ba973210879e195e64d3795f9020e55955",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 1032711,
+      "sha256": "3fe14e52b2ee952d496d03945a92e39c6b1e89ca8a95e43c0dd3e123732d0364",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/report.json",
+      "status": "staged",
+      "size_bytes": 21466,
+      "sha256": "9f44128eb1da099554ffedf56f5c5b3eeafef475470e125815f6d99aa7b8325f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/run.json",
+      "status": "staged",
+      "size_bytes": 2129,
+      "sha256": "63d593143c529b2588a038c300201434c278bbeaa9e9a17009e59f51cae03ce2",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/seen_unseen_audit.json",
+      "status": "staged",
+      "size_bytes": 8458,
+      "sha256": "0725c48e0e18bb3a2474997ff1697ed5494ea76ecd55ec4f871bc866c1aa9a8d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/status.json",
+      "status": "staged",
+      "size_bytes": 1364,
+      "sha256": "ff19b130764bc440b70ea44df820b7358306ba91b681ccc4d2956b1bbe29e171",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T163838_943db907/teacher_summary.json",
+      "status": "staged",
+      "size_bytes": 892,
+      "sha256": "53ae21b54efdbf88e0c78d94e105609591410880d3164fe00abc038d927a7ebf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 545,
+      "sha256": "7f09196f783b2a2019b6ea23efddd3cbf619fd53f21bef1787dace8c5196fec1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/evaluation.html",
+      "status": "staged",
+      "size_bytes": 8357,
+      "sha256": "436603879149e71a9e03eab9aa90f5bcd9598370ac1c836c4d7a405efdf091e5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/evaluation_summary.json",
+      "status": "staged",
+      "size_bytes": 9974,
+      "sha256": "84b9a4b25ddd3cc1a275ae0e0a9c088cff83199525639944c5c6495b4b571eb3",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/latest.pt",
+      "status": "staged",
+      "size_bytes": 41941247,
+      "sha256": "7a2fadf1917d6e57c45e76005171f55f49b65972c0170438d6e136e6ff3c1b38",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 1037385,
+      "sha256": "a4833e1f2b3a9da571b346b951e2a50e2b4ce100410e429b03fdbdca082b18f8",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/report.json",
+      "status": "staged",
+      "size_bytes": 25250,
+      "sha256": "3be454b9234be37697905fbeccef7ae4e6e850a901cc3437b6de2f4082f76315",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/run.json",
+      "status": "staged",
+      "size_bytes": 2242,
+      "sha256": "82788c54c50176838416bac3c6d82cad62595c16c46aeb6f9a623b2090a5c64a",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T173409_53483259/status.json",
+      "status": "staged",
+      "size_bytes": 1238,
+      "sha256": "8938fc6e0d76ffea0ff391f71efe5906c08f832fae55601ec3b29110a6141903",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 520,
+      "sha256": "732480f4312b2cb0fb54abefea8af001a18801ec71ce54cbfeea62ee4749895b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/latest.pt",
+      "status": "staged",
+      "size_bytes": 41942280,
+      "sha256": "24e67f72dcd0960f4181a154de57706ad5cb6f354af49c4b1c74fbd961c94cf1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 26987,
+      "sha256": "234349ffb17c66216562f9a275c27eab5ab6a9b5436e083c7f73a58aa6ddad0f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/report.json",
+      "status": "staged",
+      "size_bytes": 21449,
+      "sha256": "618b2b7e34861208050426f11b55fd5a7bb5d9b72b1090a79813e0a00163c90b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/run.json",
+      "status": "staged",
+      "size_bytes": 2122,
+      "sha256": "a62eb540125148d764282af1adbea746fd02c42308463f2d0a6b1ceb54e360d5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261015T184056_3c112a44/status.json",
+      "status": "staged",
+      "size_bytes": 1531,
+      "sha256": "d8c49b30a6e1148d708d6ac7ac9e571c5f65ecea0e15f7b3a22b683088d0cc2f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/dataset/manifest.json",
+      "status": "staged",
+      "size_bytes": 550,
+      "sha256": "fd7ee3b2cbcd9f39a5bf0cd0b89221fffd7330e572d43839da3f660991a7d5bb",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/dataset/test.jsonl",
+      "status": "staged",
+      "size_bytes": 2941,
+      "sha256": "11b8840f35f599cb00b3b62aa90e24385e0bf93f91876bb5a1bcddfdf5013815",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/dataset/train.jsonl",
+      "status": "staged",
+      "size_bytes": 18100,
+      "sha256": "2a45365ecbfc070dc9c2d5e475c5b2dd29ba80b7f8138b7d4c311a4bfc74dc11",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/dataset/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 3218,
+      "sha256": "2b93b0a2a03b9eb386eab5be44311cda4206a79491dac83d6e65a83441f6c526",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/latest.pt",
+      "status": "staged",
+      "size_bytes": 41936136,
+      "sha256": "6f1b1e23fa8ce4cd34cc857419630871bdc801c5a7a38dc1bbfd77df51b8d81c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/metrics.jsonl",
+      "status": "staged",
+      "size_bytes": 101374,
+      "sha256": "3effeca4488bc52bc30224a524bc0657b9227ed1ac0938780db3c7e15dfa58b7",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/report.json",
+      "status": "staged",
+      "size_bytes": 21599,
+      "sha256": "ecd711d79a21770b8f64ffd63e3c14f3dbdf45d1cff44b5791af5bf7274d5e64",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/run.json",
+      "status": "staged",
+      "size_bytes": 2191,
+      "sha256": "be0d6a56c4ac9217ba4d2addd45bf0639992b895656486a2f31c09b52e75618e",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/20261016T083932_9be8a486/status.json",
+      "status": "staged",
+      "size_bytes": 1330,
+      "sha256": "1688b6389c859e97468fb9a3311813ca976777fb40145d8b4a54992b64aa2b2b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/runs/basic_english_followup_20261020_v1_conditional/block_02/best_model.pt",
+      "status": "staged",
+      "size_bytes": 354776960,
+      "sha256": "62cee5fc33b620bf9c53a1a7d614ddc6ebfcd82c944522e954f8f707d58e0583",
+      "storage_type": "git-lfs"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/best_model.pt",
+      "status": "staged",
+      "size_bytes": 16036504,
+      "sha256": "1640707c7b14fd6efb6feca851a2634f879208634c75e31d37e76aba5028af70",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_latest.pt",
+      "status": "staged",
+      "size_bytes": 16038506,
+      "sha256": "30444b66d7cf234a490a9a064c95d5cd1449119db938e1e7475b608da4beac5e",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_100.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "e2af5bbb25a0eac963e6106c54b2a43437f6da2b86173b70ff80caba0665c51f",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1000.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "1f5e40c0b7935bafb347e98e00259f5a7fbed494bd0f039ee23b47b43141cbf0",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1100.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "e17d31d23f74ed450c8fd87f8f2eecffc3a54e0c30bb846883d36ada27c2045d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1200.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "3b7979544aeadb691feb2b0bb0ee5659027b486fbf924d3e5c30b1dd6d2a67b6",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1300.pt",
+      "status": "staged",
+      "size_bytes": 16039428,
+      "sha256": "6e9bca4f7c7b35e6e1ede043b4301264140663cb72d12dd499ea2094382630b5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1400.pt",
+      "status": "staged",
+      "size_bytes": 16039428,
+      "sha256": "afebce5a02beaa287bc73eea29188dba6ecbaf2be928d8d757349eb42582196c",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1500.pt",
+      "status": "staged",
+      "size_bytes": 16039428,
+      "sha256": "5afe0d0bf6b299b6352a2b39e64dfe33284e5e4e9033221936f7ed6af19c529b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1600.pt",
+      "status": "staged",
+      "size_bytes": 16039428,
+      "sha256": "b15da70e0a2dd46ef47bffc37f1568962396a294537cbbbb9dd75f26841e721b",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1700.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "bccd54eab834334c81511b6eb984bf29005b466d724552723470d431550822ba",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1800.pt",
+      "status": "staged",
+      "size_bytes": 16039428,
+      "sha256": "8480eb9854c891e5207dc6df0ed34aeab1931c1ade41abeeaeea6fb2ffe95b74",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_1900.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "b6a434c6f17ec81506935786634d8500a48ceb399c6f9b0686cc4419efecc1d7",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_200.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "25b4ed2111ca23a5ed2bf506b3283dae9b559b56b9e3f257ff65542259fedc95",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_2000.pt",
+      "status": "staged",
+      "size_bytes": 16039364,
+      "sha256": "a7b166bfccd5075360eed3b9258720fc6292bb8513ab6d1391008a0659033373",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_300.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "1d8d20fabfe7d0cdc35ba0a0a95c6b0d8747498facf114340279dfcff837f9da",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_400.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "1c89bb4ca99232ef08bb0fc2295725847b7b78f4692b27129e02f7311ddebf67",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_500.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "09deab7b411d3963b7f21875e648564b9e8e0679656d9129e9b5e201315c6f72",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_600.pt",
+      "status": "staged",
+      "size_bytes": 16039142,
+      "sha256": "13c43c7895b8e4f2ad68718031f426a7c5109f675deeb38c72dd4915b0ebd862",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_700.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "06aea2d6761afa19daa333724c9f26a6480b5cbbd0d3d8426b3757bc46b58c46",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_800.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "2b1d9c57a9a722b1008dee0099a279e7e3d893a6a510add56d04a017acefc229",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/checkpoint_step_900.pt",
+      "status": "staged",
+      "size_bytes": 16039078,
+      "sha256": "5412a5e8c5b1a1ddfca1306b92d3921ff7d290cc43ac1dc411ee61f3bd060739",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/passage_review.json",
+      "status": "staged",
+      "size_bytes": 6501,
+      "sha256": "da2243eafc80faa136a89e01253087a761fb8c9e292350b78afc56ac8ea30ca3",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016/training_summary.json",
+      "status": "staged",
+      "size_bytes": 471604,
+      "sha256": "6fa9a6646bba8eb319210ccbef51ac7f070ef5ceb326a910aef9a166b960ed12",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/best_model.pt",
+      "status": "staged",
+      "size_bytes": 16037592,
+      "sha256": "ac62f4fd5cccdae080afe25152e4f30b43f9eb34f09039f7c7b700db7fad7760",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_latest.pt",
+      "status": "staged",
+      "size_bytes": 16039594,
+      "sha256": "907c9ad544305740a7882df13cf124b3b4a2763ccb845db7f8bb3dfb8fbaebad",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2100.pt",
+      "status": "staged",
+      "size_bytes": 16040452,
+      "sha256": "e9a30410ac93539e17b55cfc4c7b7eefa8dc3e0f15e3325136e000364acd06e1",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2200.pt",
+      "status": "staged",
+      "size_bytes": 16040516,
+      "sha256": "2446ea30e8f7f01564465b808e8085f568b39e2178434b5a77d5f20c1c7186b5",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2300.pt",
+      "status": "staged",
+      "size_bytes": 16040452,
+      "sha256": "f0511d7dbff83279996d8049768f911266f5e88cbffe0135eb107695c9397055",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2400.pt",
+      "status": "staged",
+      "size_bytes": 16040516,
+      "sha256": "57340267a5df66b652efce9551d5b3671caebff0f0b9bd6c0722da551de498fa",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2500.pt",
+      "status": "staged",
+      "size_bytes": 16040452,
+      "sha256": "0231a24a68c6872f8513b5d05fb15d54dd057c350c8dcb5967bd73d899af500d",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/shakespeare_language_20261016_continued/checkpoint_step_2600.pt",
+      "status": "staged",
+      "size_bytes": 16040452,
+      "sha256": "c563fcc593e59a2c39cbfdb09229792bbaa54393f0f6ce49501be7755c564a78",
+      "storage_type": "git"
+    },
+    {
+      "path": "outputs/training/trainer.lock",
+      "status": "staged",
+      "size_bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "storage_type": "git"
+    },
+    {
+      "path": "reasoning/loop.py",
+      "status": "staged",
+      "size_bytes": 13092,
+      "sha256": "59875d9bcf1cc75c808a6e25dcc37766727f36e10d7e43a7e245cd86fc4b973e",
+      "storage_type": "git"
+    },
+    {
+      "path": "requirements.txt",
+      "status": "staged",
+      "size_bytes": 245,
+      "sha256": "b9e720e865b5a3a96fc4c1df1eff9f247dfec84b40945441439465b4d8f9bd70",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/audit_native_corpus.py",
+      "status": "staged",
+      "size_bytes": 7903,
+      "sha256": "db1bee181ea8f416b2a4d037453bf93a2bb714ca7da0d8ccd17529ba682aed7d",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/benchmark_rag.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/build_tokenizer_v3.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/connector_credentials.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/deletion_log.json",
+      "status": "staged",
+      "size_bytes": 59893,
+      "sha256": "7fceeabc12f69825f53b19a09bdc159c3b900619801412541e180bccc7c2f67a",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/diagnose_corpus_bias.py",
+      "status": "staged",
+      "size_bytes": 5293,
+      "sha256": "d8112b06fd23ca049d6ca8ee6a9a349147e736e271b40b17d5ba29421dfe89ce",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/evaluate_native.py",
+      "status": "staged",
+      "size_bytes": 19774,
+      "sha256": "dff4153f27e90207ba521a2e0f90988903a17a1f169f73a530d8ac27eb343163",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/finetune_aexn_gpt.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/generate_aexn_text.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/generate_image.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/hardware_check.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/learning_demo.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/preflight_native_training.py",
+      "status": "staged",
+      "size_bytes": 12409,
+      "sha256": "f08c311cd01d2002d7e4cd728f99a81b515c04d1e7c8f8430a880499df3efbc0",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/prepare_native_language_corpus.py",
+      "status": "staged",
+      "size_bytes": 29860,
+      "sha256": "d900ccf3ffdecebbf18d54936306350fadf3d7bf51f2739deb8e31df699f44a5",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/rebuild_manifest.json",
+      "status": "staged",
+      "size_bytes": 7669850,
+      "sha256": "b648f1f194f8f3e235e4bd46bf83c52501801d576245ce9fedd1205f02b6b370",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/run_100_eval.py",
+      "status": "staged",
+      "size_bytes": 8310,
+      "sha256": "e0576a5f77dce3a7569d9f63a0c986ac6b1bafb3d1f0a6851bc5c228cc261c6b",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/run_modern_english_training.ps1",
+      "status": "staged",
+      "size_bytes": 2318,
+      "sha256": "1ef06775ce6cbe32572950d776e947c9a6a8e24f8ea8bec7aba9ef19d32a06e6",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/run_step4_comparison.py",
+      "status": "staged",
+      "size_bytes": 5941,
+      "sha256": "2a80a7343cb72744e980e93121782c2578079de6c32b781ec9a31f5d2f292b47",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/start.ps1",
+      "status": "staged",
+      "size_bytes": 777,
+      "sha256": "da88b2e2bc50281be36a4796a04bb383ca47326108946aa9952d6628660eab63",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/test_node_brain.js",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/train.py",
+      "status": "staged",
+      "size_bytes": 12967,
+      "sha256": "56503cab88b2a71882393d8c45293bae44621fd8343488a4e44bb7d273459c30",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/train_aexn_gpt.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/train_bpe.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/tune_aexn_gpt.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/verify_aexn.py",
+      "status": "staged",
+      "size_bytes": 4238,
+      "sha256": "ad117daa5855113c119e8a875ce42a3b7ab494d3766b06ed3b0be7b8cedfd251",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/verify_checkpoints.py",
+      "status": "staged",
+      "size_bytes": 6162,
+      "sha256": "a9781dd2791616b36d4ff83205e703115001f79d46c236735ac766196cc78b77",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/verify_rebuild_assets.py",
+      "status": "staged",
+      "size_bytes": 968,
+      "sha256": "33c726f0a6f2820ed9d437abb21f2db320abe0158e26d828df8e095072d5c4df",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/verify_section_34.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "scripts/verify_training_state.py",
+      "status": "staged",
+      "size_bytes": 12518,
+      "sha256": "485d01d59f46f08c24f3c9dab97ed6374ba4fc73beccddca405e36925e1df357",
+      "storage_type": "git"
+    },
+    {
+      "path": "scripts/verify_transformer_equivalence.py",
+      "status": "staged",
+      "size_bytes": 8926,
+      "sha256": "6152676f9fdc5288a6a19b49fd4c8edad7057a6c921b746ff705052b68d4fd8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "skills-lock.json",
+      "status": "staged",
+      "size_bytes": 1497,
+      "sha256": "7144cc385295836642ca3ca48f426f5b710376cd0d51eea84568e00a31f88cb4",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/bench_phase7.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_cli_coding.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_code_translator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_coding_controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_language_detector.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_language_registry.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_safe_runner.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_security_checker.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/coding/test_syntax_validator.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/live/test_live_providers.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/live/test_phase3.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/live/test_rag_offline.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/manual_acceptance_projects.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/__init__.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/test_math_engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/test_math_integration.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/test_phase4_controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/test_reasoning_controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/math/test_structured_adapter.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/reverse-engineering.test.js",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_aexn_adamw.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_aexn_gpt_training.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_agent_core.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_api.py",
+      "status": "staged",
+      "size_bytes": 2540,
+      "sha256": "e95a0efac514363ed2a69e2702da802c47302dfd32c53f80c385d0563c2c85fe",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_approval_gate.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_autonomous_learning.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_autonomy_dashboard_browser.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_autonomy_governance.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_axen_phase2.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_axen_phase3.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_axen_ui.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_background_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_bpe_tokenizer.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_brain_matrix.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_brain_router.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_code_agent_tools.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_code_search.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_coding_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_coding_agent_recovery_opt.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_coding_workspace_api.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_computer_systems.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_context_engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_conversation_pipeline_regression.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_cybersecurity_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_evolution_api.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_evolution_controller.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_evolution_models.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_evolution_observation_loop.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_evolution_store.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_existing_regression.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_file_upload.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_general_assistant.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_image_brain.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_import_safety.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_knowledge.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_loss_normalization.py",
+      "status": "staged",
+      "size_bytes": 4207,
+      "sha256": "c274b28aae21161dee8666c5e28015a276b5a0efa4319540e906ab5db270352b",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_main_learning_entrypoints.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_memory_2.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_memory_connection_regression.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_memory_system.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_meta_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_milestone1.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_model.py",
+      "status": "staged",
+      "size_bytes": 4066,
+      "sha256": "c7e17f23ac3a6b34e52febb1840763eb39e9b7a3fa59fe92ff26082ecaaca043",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_model_manager.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_native_checkpoint_equivalence.py",
+      "status": "staged",
+      "size_bytes": 5262,
+      "sha256": "d024133cec8035dbe38ade6dee9022e12858e5c66638356ca30753f77cc36232",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_native_data_integrity.py",
+      "status": "staged",
+      "size_bytes": 7453,
+      "sha256": "d89a974692b683269f869d6c64a60316e652acf8e24eee7b509f3d5cdcb4b5b7",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_neural_trainer_evolution.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase1_reliability.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase4_runtime.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase5_tool_runtime.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase6_agent_loop.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase7_native_intelligence.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_phase8_foundation_model.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_projects.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_rag_system.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_response_contamination.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_routing.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_sandbox.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_task_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_think_engine.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_thinking_state_integration.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_tools.py",
+      "status": "staged",
+      "size_bytes": 3940,
+      "sha256": "bc9b75806785e3c548694da75965f5bfa9255bd2d681adb76cb37772b2a5abd2",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_training.py",
+      "status": "staged",
+      "size_bytes": 6969,
+      "sha256": "4b8b04d59761b63278a12e2c604df532e6c538d8c103971544c23b7cd272e5f3",
+      "storage_type": "git"
+    },
+    {
+      "path": "tests/test_ui_browser.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_ui_model_wiring.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_unified_aexn.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/test_web_agent.py",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "tests/ui-markdown.test.js",
+      "status": "deleted_in_commit",
+      "recovered_in_git_history": true,
+      "commit_source": "feed8ce"
+    },
+    {
+      "path": "training/axen_native/README.md",
+      "status": "staged",
+      "size_bytes": 2329,
+      "sha256": "6c20bc27ed4908521ae52c528f03c451d3def1507fdb9b219e0648886529cfe5",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/axen_native/manifest.json",
+      "status": "staged",
+      "size_bytes": 1285,
+      "sha256": "7069600e0da159244b6e78ebc13651560da6e67d62e1f7c8919dc595c474b0f9",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/axen_native/test.jsonl",
+      "status": "staged",
+      "size_bytes": 13193,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/axen_native/train.jsonl",
+      "status": "staged",
+      "size_bytes": 105056,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/axen_native/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 13097,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/benchmarks/native_v1.jsonl",
+      "status": "staged",
+      "size_bytes": 1253,
+      "sha256": "a776d0950c56798096c48f76d7f85ae1561abb7338499920df357c083b2897e4",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/README.md",
+      "status": "staged",
+      "size_bytes": 3953,
+      "sha256": "c4ea54d90b96b71ced1ada0d108d88af8b52495ac06460e65cd54b4b20c8296d",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/manifest.json",
+      "status": "staged",
+      "size_bytes": 2969,
+      "sha256": "f8f5858ef7adcaa2dbc8d1aa4492a43579a6ade9678eb2f9f9cb90171d8bf2c2",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/test.jsonl",
+      "status": "staged",
+      "size_bytes": 2941,
+      "sha256": "11b8840f35f599cb00b3b62aa90e24385e0bf93f91876bb5a1bcddfdf5013815",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/train.jsonl",
+      "status": "staged",
+      "size_bytes": 18100,
+      "sha256": "2a45365ecbfc070dc9c2d5e475c5b2dd29ba80b7f8138b7d4c311a4bfc74dc11",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/LICENSE",
+      "status": "staged",
+      "size_bytes": 11358,
+      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/README.md",
+      "status": "staged",
+      "size_bytes": 9532,
+      "sha256": "fee761e06025343f60ef01dba48c4166bafad48bfef2db00151b6db64bc67de9",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/architecture.txt",
+      "status": "staged",
+      "size_bytes": 2684,
+      "sha256": "6c8d4282f71821d8917c2ba82de36a1f4bd3d470ab245f194e796fabb108aded",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/attention_demo.py",
+      "status": "staged",
+      "size_bytes": 582,
+      "sha256": "b1a806f59f389de5c32b02c40f474cf0deafffbcbee887c58aaf1ff7949b1f4b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/attention_interview.txt",
+      "status": "staged",
+      "size_bytes": 1508,
+      "sha256": "385b62b6466d2419ee295a14ac5fce3701b2bc06ccefa910ec0c5474b89071f4",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/tokenizer_overview.md",
+      "status": "staged",
+      "size_bytes": 5716,
+      "sha256": "0f96e3799a81bea119fc99eee03d6203a9d132e701f59a99ef7d88b5b2014e2d",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/toy_translation.json",
+      "status": "staged",
+      "size_bytes": 381,
+      "sha256": "ff902021b8868b1a0d85f3e2ce955de54487e48f0e65f8f42b34b9edbd410219",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/upstream/training_example.py",
+      "status": "staged",
+      "size_bytes": 796,
+      "sha256": "141fe44e7568e55f54a5db87b7262df283055ecd3d617538fbc89962698eb4ed",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/github_transformer_v1/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 3218,
+      "sha256": "2b93b0a2a03b9eb386eab5be44311cda4206a79491dac83d6e65a83441f6c526",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v1/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v1/manifest.json",
+      "status": "staged",
+      "size_bytes": 1233,
+      "sha256": "66fa9942420b31b30fa44b45b6245c668a1e4ee82681fb054c2d645a552ceaba",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v1/test.jsonl",
+      "status": "staged",
+      "size_bytes": 95199,
+      "sha256": "496d6e77bc0c72644fb18afb17401759434a030494f737c1f3096fcc489558d7",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v1/train.jsonl",
+      "status": "staged",
+      "size_bytes": 830673,
+      "sha256": "4daedcb60e1a6e8ce8b4c48781a2490c8fee4bc4f7f9cafde259d7f785afd3a6",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v1/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90936,
+      "sha256": "5a0ac914c4c548e9f63c218da4ae6e9dc200f98cead7553f03ea78c479407b69",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/README.md",
+      "status": "staged",
+      "size_bytes": 2126,
+      "sha256": "560d4b7e79cff4afc394950427e2a97b17cba60d46b7fc3d96627461a9eacf8e",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/benchmark.jsonl",
+      "status": "staged",
+      "size_bytes": 5187,
+      "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/manifest.json",
+      "status": "staged",
+      "size_bytes": 1233,
+      "sha256": "6e07e25c03089c4a346ff74817e5e590cd69c9ab73e52b575aecc96f0a3f2d60",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/test.jsonl",
+      "status": "staged",
+      "size_bytes": 97352,
+      "sha256": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/train.jsonl",
+      "status": "staged",
+      "size_bytes": 822841,
+      "sha256": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/native_broad_v2/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 90219,
+      "sha256": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/README.md",
+      "status": "staged",
+      "size_bytes": 2227,
+      "sha256": "4ff2c80dffa959dacd5e615ca37c1cf883d0a3a7916ae4e907ebe92566f0d92d",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/manifest.json",
+      "status": "staged",
+      "size_bytes": 8195,
+      "sha256": "ba95030a2254da34ad3e284e59bd67cc75f7626ab2a83f8ca9235aed931ad4cb",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__copyright.rst",
+      "status": "staged",
+      "size_bytes": 451,
+      "sha256": "2f455e3bd119869bf01369ab852d87d11c9e67e5351a7ebc64ab2c0af344aff6",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__argparse.rst",
+      "status": "staged",
+      "size_bytes": 90151,
+      "sha256": "22eb1672835ccebdac1088f1a3ff6da60386a80ea2bf228586cec598bbca6f02",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__collections.rst",
+      "status": "staged",
+      "size_bytes": 53762,
+      "sha256": "cce0d2738e494bd96d046392e5524a63f615405c7768cbc1bd1700bc178a454b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__csv.rst",
+      "status": "staged",
+      "size_bytes": 22671,
+      "sha256": "855994acbf3d91832e7e9206ef1d37f5dbaa8e7a2a30237e737e58071098dd8b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__datetime.rst",
+      "status": "staged",
+      "size_bytes": 110032,
+      "sha256": "103a22b937ed58f7014520da483b0910bbb735edded65a1926e17704b4e7fb4a",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__functions.rst",
+      "status": "staged",
+      "size_bytes": 94875,
+      "sha256": "88e8415ec08dad5a20354ab5a024a950c0b35b9f49ca86865ccebc69bc64881e",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__functools.rst",
+      "status": "staged",
+      "size_bytes": 30009,
+      "sha256": "a3f0dffd4973d3c0902107dbb67ead54af934a1d43ba5552e590c69f233f817a",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__itertools.rst",
+      "status": "staged",
+      "size_bytes": 64405,
+      "sha256": "4daebb6755c23ae2a6791f508028836f2b5c2589287cc954c17dc498a9dc2eeb",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__json.rst",
+      "status": "staged",
+      "size_bytes": 29219,
+      "sha256": "6533f6d5be67f903194ba4b92335d079552edb69c4c8fd45d6215de60358dd8e",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__math.rst",
+      "status": "staged",
+      "size_bytes": 22979,
+      "sha256": "4c58053ce718e9719cc5f20b062dcb068735ed526ccfaeb88843b891e129fb3b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__pathlib.rst",
+      "status": "staged",
+      "size_bytes": 61084,
+      "sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__re.rst",
+      "status": "staged",
+      "size_bytes": 77425,
+      "sha256": "b078d803d7c50ffde3013c3adf8eb59935cfa71b2a80e08db08f0dd81bfd31d1",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__sqlite3.rst",
+      "status": "staged",
+      "size_bytes": 94027,
+      "sha256": "47ad881a6484d4eb0dd1cc8231f68675edbfe4d31c65596221113c3bc1060520",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__statistics.rst",
+      "status": "staged",
+      "size_bytes": 43667,
+      "sha256": "97a7ce318597d6cb9a7f8bfc1f123cd70077249bef13e21e58e1334a72902bbb",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__library__unittest.rst",
+      "status": "staged",
+      "size_bytes": 103797,
+      "sha256": "c582c777f4605bf749cd3cddd21a24cdbeab592c8995135d0cc38b7c51f106bf",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__license.rst",
+      "status": "staged",
+      "size_bytes": 55514,
+      "sha256": "fde6c4707ae1b5a637285ca44162602bd94fa388a6f6157f1e4aceac113b8bde",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__appetite.rst",
+      "status": "staged",
+      "size_bytes": 4507,
+      "sha256": "c5766ddd864601b50b54a1882f2fbec67945d421339ddea67cd545d3b0ffad55",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__classes.rst",
+      "status": "staged",
+      "size_bytes": 37042,
+      "sha256": "fd28b82a81acda33c4997dc931ab63d5a4fea4ef65d820b579dcf2d4bf7304a4",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__controlflow.rst",
+      "status": "staged",
+      "size_bytes": 40760,
+      "sha256": "e5da06f2db7559a6539f9a8f48f3ceaa4395f82800160f48f8c4208f4be57c27",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__datastructures.rst",
+      "status": "staged",
+      "size_bytes": 24846,
+      "sha256": "3c2b7a87519b3e7b1513f5fbb12c9d37ba715c402a6bf032f1b584d555eb979b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__errors.rst",
+      "status": "staged",
+      "size_bytes": 24234,
+      "sha256": "c1d8deb184bce4aa005a03407d62312a774e38dd62ba73802e5e8ace030ae34e",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__floatingpoint.rst",
+      "status": "staged",
+      "size_bytes": 13025,
+      "sha256": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__inputoutput.rst",
+      "status": "staged",
+      "size_bytes": 20596,
+      "sha256": "13e550fdc65948d88196eda0985221df240a1dce40dc456e858ef3a55611a606",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__introduction.rst",
+      "status": "staged",
+      "size_bytes": 18984,
+      "sha256": "63064d9dbec912a6d0e89089b16544e5488fbdc06293be4fa8df3c64d37739f0",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__modules.rst",
+      "status": "staged",
+      "size_bytes": 25513,
+      "sha256": "b391a3d94b7dd61785cb7749ba36837735404693eed3172248f5be2101eda16b",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__stdlib.rst",
+      "status": "staged",
+      "size_bytes": 11436,
+      "sha256": "f0f425a1346f45d5510b531295ac54c5f3c46e560712a51df7e7fafa833d0947",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__stdlib2.rst",
+      "status": "staged",
+      "size_bytes": 15197,
+      "sha256": "b38c38bd657b4f74b3a1d4168cd93dbbc233a78c9d8d4971cbfbec4a2143e183",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/Doc__tutorial__venv.rst",
+      "status": "staged",
+      "size_bytes": 7416,
+      "sha256": "f9dac36833979e1e2885ea9bdb1975548b6ff6fca7f57bb3ba6a77810c93d7ac",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/raw/LICENSE",
+      "status": "staged",
+      "size_bytes": 13809,
+      "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/test.bin",
+      "status": "staged",
+      "size_bytes": 76874,
+      "sha256": "1e61be29a9760beee095a155f59edeefe7a0747939923a44f2605a97fabe6fef",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/test.txt",
+      "status": "staged",
+      "size_bytes": 86904,
+      "sha256": "1bc05d1e1d9d057b77e88fcdd712838a81710112398569d398b3a4768ed95db1",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/train.bin",
+      "status": "staged",
+      "size_bytes": 886778,
+      "sha256": "cc49151195522f647df0e766b27f6ff4ba0e090211ae74bf744a777ea795db0c",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/train.txt",
+      "status": "staged",
+      "size_bytes": 928570,
+      "sha256": "546cf41445453f142c2860bf9fbc40974eb165e51df239686b21d4dd1cbf6298",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/validation.bin",
+      "status": "staged",
+      "size_bytes": 45938,
+      "sha256": "d2ef2d8a24b46b4f7e028e6005874fde46d49c69d50276acb15dc3a176812f65",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/python_corpus_v1/validation.txt",
+      "status": "staged",
+      "size_bytes": 48278,
+      "sha256": "fd502fba2d084ab4f913cabbc868de0d33d0e53ceafd0190f746bd309a918c78",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/teacher_lessons_v1/README.md",
+      "status": "staged",
+      "size_bytes": 2642,
+      "sha256": "a912a0d9282b7eb180b995747340efea237c08af9ab5869459b790df003197d8",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/teacher_lessons_v1/manifest.json",
+      "status": "staged",
+      "size_bytes": 1017,
+      "sha256": "ee75503e5738f33d8848d0976f95bb7ffe27090429d6e328cbf7486bbac4734d",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/teacher_lessons_v1/test.jsonl",
+      "status": "staged",
+      "size_bytes": 2343,
+      "sha256": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/teacher_lessons_v1/train.jsonl",
+      "status": "staged",
+      "size_bytes": 14297,
+      "sha256": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+      "storage_type": "git"
+    },
+    {
+      "path": "training/teacher_lessons_v1/validation.jsonl",
+      "status": "staged",
+      "size_bytes": 2330,
+      "sha256": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+      "storage_type": "git"
+    }
+  ]
+}

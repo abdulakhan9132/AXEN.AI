@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "approved_by": "User instruction: okay train with LLM",
+  "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\teacher_lessons_v1",
+  "hashes": {
+    "train": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+    "validation": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+    "test": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6"
+  },
+  "records": {
+    "train": 54,
+    "validation": 9,
+    "test": 9
+  }
+}

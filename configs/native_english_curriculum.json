@@ -1,0 +1,85 @@
+{
+  "curriculum_name": "native_english_two_stage_v1",
+  "version": "1.0",
+  "description": "Two-stage modern-English language curriculum for native 29.5M-parameter AEXN Transformer",
+  "tokenizer_path": "data/training/aexn_bpe_v2_4096.json",
+  "context_length": 256,
+  "model": {
+    "name": "aexn_gpt_29m",
+    "vocab_size": 4096,
+    "context_length": 256,
+    "embedding_dim": 512,
+    "num_layers": 8,
+    "num_heads": 8,
+    "ffn_dim": 2048,
+    "bias": true
+  },
+  "stages": {
+    "stage_a": {
+      "name": "Stage A: Causal Language Pretraining",
+      "mode": "pretrain",
+      "description": "Next-token prediction on rights-cleared modern-English prose (OpenStax, Software Carpentry, Python tutorials, Simple Wikipedia)",
+      "starting_checkpoint": "outputs/training/runs/basic_english_followup_20261020_v1_conditional/block_02/best_model.pt",
+      "source_train_data": "data/training/causal_modern_v2/train_causal_chunks.jsonl",
+      "source_val_data": "data/training/causal_modern_v2/val_causal_chunks.jsonl",
+      "output_dir": "checkpoints/curriculum_stage_a_pretrain",
+      "learning_rate": 0.0003,
+      "min_lr_ratio": 0.1,
+      "lr_decay": "cosine",
+      "warmup_steps": 50,
+      "optimizer": {
+        "name": "AdamW",
+        "weight_decay": 0.01,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "eps": 1e-8
+      },
+      "batch_size": 4,
+      "grad_accum_steps": 4,
+      "effective_batch_size": 16,
+      "effective_tokens_per_step": 4096,
+      "max_steps": 1000,
+      "eval_interval": 50,
+      "save_interval": 100,
+      "early_stopping_patience": 10,
+      "mixed_precision": true,
+      "resource_limits": {
+        "max_vram_gb": 3.8,
+        "device": "cuda"
+      }
+    },
+    "stage_b": {
+      "name": "Stage B: Instruction Fine-Tuning",
+      "mode": "sft",
+      "description": "Conversational alignment with canonical USER/ASSISTANT formatting, assistant-only loss masking, and EOS supervision",
+      "starting_checkpoint": "checkpoints/curriculum_stage_a_pretrain/best_model.pt",
+      "source_train_data": "data/training/train.jsonl",
+      "source_val_data": "data/training/validation/val.jsonl",
+      "output_dir": "checkpoints/curriculum_stage_b_sft",
+      "learning_rate": 0.0001,
+      "min_lr_ratio": 0.1,
+      "lr_decay": "cosine",
+      "warmup_steps": 20,
+      "optimizer": {
+        "name": "AdamW",
+        "weight_decay": 0.01,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "eps": 1e-8
+      },
+      "batch_size": 4,
+      "grad_accum_steps": 4,
+      "effective_batch_size": 16,
+      "effective_tokens_per_step": 4096,
+      "max_steps": 300,
+      "eval_interval": 25,
+      "save_interval": 50,
+      "early_stopping_patience": 10,
+      "mixed_precision": true,
+      "resource_limits": {
+        "max_vram_gb": 3.8,
+        "device": "cuda"
+      }
+    }
+  }
+}

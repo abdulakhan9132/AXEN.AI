@@ -1,0 +1,19 @@
+{
+  "dataset_dir": "training/answer_basics_v1",
+  "base_checkpoint": "checkpoints/aexn_gpt/aexn_gpt_instruct.pt",
+  "benchmark": "training/native_broad_v2/benchmark.jsonl",
+  "approved_by": "User requested teaching the native model to answer questions clearly",
+  "epochs": 40,
+  "batch_size": 4,
+  "gradient_accumulation_steps": 2,
+  "learning_rate": 0.0003,
+  "warmup_steps": 40,
+  "max_steps": 800,
+  "checkpoint_every": 100,
+  "device": "cuda",
+  "precision": "fp16",
+  "context_length": 64,
+  "benchmark_tokens": 80,
+  "cpu_threads": 1,
+  "seed": 1337
+}

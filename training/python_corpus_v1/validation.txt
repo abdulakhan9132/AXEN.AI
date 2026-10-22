@@ -1,0 +1,1273 @@
+*********************
+Errors and Exceptions
+*********************
+
+Until now error messages haven't been more than mentioned, but if you have tried
+out the examples you have probably seen some.  There are (at least) two
+distinguishable kinds of errors: *syntax errors* and *exceptions*.
+
+Syntax Errors
+=============
+
+Syntax errors, also known as parsing errors, are perhaps the most common kind of
+complaint you get while you are still learning Python::
+
+   >>> while True print('Hello world')
+     File "<stdin>", line 1
+       while True print('Hello world')
+                  ^^^^^
+   SyntaxError: invalid syntax
+
+The parser repeats the offending line and displays little 'arrow's pointing
+at the token in the line where the error was detected.  The error may be
+caused by the absence of a token *before* the indicated token.  In the
+example, the error is detected at the function print, since a colon
+(``':'``) is missing before it.  File name and line number are printed so you
+know where to look in case the input came from a script.
+
+Exceptions
+==========
+
+Even if a statement or expression is syntactically correct, it may cause an
+error when an attempt is made to execute it. Errors detected during execution
+are called *exceptions* and are not unconditionally fatal: you will soon learn
+how to handle them in Python programs.  Most exceptions are not handled by
+programs, however, and result in error messages as shown here::
+
+   >>> 10 * (1/0)
+   Traceback (most recent call last):
+     File "<stdin>", line 1, in <module>
+       10 * (1/0)
+             ~^~
+   ZeroDivisionError: division by zero
+   >>> 4 + spam*3
+   Traceback (most recent call last):
+     File "<stdin>", line 1, in <module>
+       4 + spam*3
+           ^^^^
+   NameError: name 'spam' is not defined
+   >>> '2' + 2
+   Traceback (most recent call last):
+     File "<stdin>", line 1, in <module>
+       '2' + 2
+       ~~~~^~~
+   TypeError: can only concatenate str (not "int") to str
+
+The last line of the error message indicates what happened. Exceptions come in
+different types, and the type is printed as part of the message: the types in
+the example are ZeroDivisionError, NameError and TypeError.
+The string printed as the exception type is the name of the built-in exception
+that occurred.  This is true for all built-in exceptions, but need not be true
+for user-defined exceptions (although it is a useful convention). Standard
+exception names are built-in identifiers (not reserved keywords).
+
+The rest of the line provides detail based on the type of exception and what
+caused it.
+
+The preceding part of the error message shows the context where the exception
+occurred, in the form of a stack traceback. In general it contains a stack
+traceback listing source lines; however, it will not display lines read from
+standard input.
+
+bltin-exceptions lists the built-in exceptions and their meanings.
+
+Handling Exceptions
+===================
+
+It is possible to write programs that handle selected exceptions. Look at the
+following example, which asks the user for input until a valid integer has been
+entered, but allows the user to interrupt the program (using Control-C or
+whatever the operating system supports); note that a user-generated interruption
+is signalled by raising the KeyboardInterrupt exception. ::
+
+   >>> while True:
+   ...     try:
+   ...         x = int(input("Please enter a number: "))
+   ...         break
+   ...     except ValueError:
+   ...         print("Oops!  That was no valid number.  Try again...")
+   ...
+
+The try statement works as follows.
+
+* First, the *try clause* (the statement(s) between the try and
+  except keywords) is executed.
+
+* If no exception occurs, the *except clause* is skipped and execution of the
+  try statement is finished.
+
+* If an exception occurs during execution of the try clause, the rest of the
+  clause is skipped.  Then, if its type matches the exception named after the
+  except keyword, the *except clause* is executed, and then execution
+  continues after the try/except block.
+
+* If an exception occurs which does not match the exception named in the *except
+  clause*, it is passed on to outer try statements; if no handler is
+  found, it is an *unhandled exception* and execution stops with an error message.
+
+A try statement may have more than one *except clause*, to specify
+handlers for different exceptions.  At most one handler will be executed.
+Handlers only handle exceptions that occur in the corresponding *try clause*,
+not in other handlers of the same !try statement.  An *except clause*
+may name multiple exceptions as a parenthesized tuple, for example::
+
+   ... except (RuntimeError, TypeError, NameError):
+   ...     pass
+
+A class in an except clause matches exceptions which are instances of the
+class itself or one of its derived classes (but not the other way around --- an
+*except clause* listing a derived class does not match instances of its base classes).
+For example, the following code will print B, C, D in that order::
+
+   class B(Exception):
+       pass
+
+   class C(B):
+       pass
+
+   class D(C):
+       pass
+
+   for cls in [B, C, D]:
+       try:
+           raise cls()
+       except D:
+           print("D")
+       except C:
+           print("C")
+       except B:
+           print("B")
+
+Note that if the *except clauses* were reversed (with ``except B`` first), it
+would have printed B, B, B --- the first matching *except clause* is triggered.
+
+When an exception occurs, it may have associated values, also known as the
+exception's *arguments*. The presence and types of the arguments depend on the
+exception type.
+
+The *except clause* may specify a variable after the exception name.  The
+variable is bound to the exception instance which typically has an ``args``
+attribute that stores the arguments. For convenience, builtin exception
+types define ~object.__str__ to print all the arguments without explicitly
+accessing ``.args``.  ::
+
+   >>> try:
+   ...     raise Exception('spam', 'eggs')
+   ... except Exception as inst:
+   ...     print(type(inst))    # the exception type
+   ...     print(inst.args)     # arguments stored in .args
+   ...     print(inst)          # __str__ allows args to be printed directly,
+   ...                          # but may be overridden in exception subclasses
+   ...     x, y = inst.args     # unpack args
+   ...     print('x =', x)
+   ...     print('y =', y)
+   ...
+   <class 'Exception'>
+   ('spam', 'eggs')
+   ('spam', 'eggs')
+   x = spam
+   y = eggs
+
+The exception's ~object.__str__ output is printed as the last part ('detail')
+of the message for unhandled exceptions.
+
+BaseException is the common base class of all exceptions. One of its
+subclasses, Exception, is the base class of all the non-fatal exceptions.
+Exceptions which are not subclasses of Exception are not typically
+handled, because they are used to indicate that the program should terminate.
+They include SystemExit which is raised by sys.exit and
+KeyboardInterrupt which is raised when a user wishes to interrupt
+the program.
+
+Exception can be used as a wildcard that catches (almost) everything.
+However, it is good practice to be as specific as possible with the types
+of exceptions that we intend to handle, and to allow any unexpected
+exceptions to propagate on.
+
+The most common pattern for handling Exception is to print or log
+the exception and then re-raise it (allowing a caller to handle the
+exception as well)::
+
+   import sys
+
+   try:
+       f = open('myfile.txt')
+       s = f.readline()
+       i = int(s.strip())
+   except OSError as err:
+       print("OS error:", err)
+   except ValueError:
+       print("Could not convert data to an integer.")
+   except Exception as err:
+       print(f"Unexpected {err=}, {type(err)=}")
+       raise
+
+The try ... except statement has an optional *else
+clause*, which, when present, must follow all *except clauses*.  It is useful
+for code that must be executed if the *try clause* does not raise an exception.
+For example::
+
+   for arg in sys.argv[1:]:
+       try:
+           f = open(arg, 'r')
+       except OSError:
+           print('cannot open', arg)
+       else:
+           print(arg, 'has', len(f.readlines()), 'lines')
+           f.close()
+
+The use of the !else clause is better than adding additional code to
+the try clause because it avoids accidentally catching an exception
+that wasn't raised by the code being protected by the !try ...
+!except statement.
+
+Exception handlers do not handle only exceptions that occur immediately in the
+*try clause*, but also those that occur inside functions that are called (even
+indirectly) in the *try clause*. For example::
+
+   >>> def this_fails():
+   ...     x = 1/0
+   ...
+   >>> try:
+   ...     this_fails()
+   ... except ZeroDivisionError as err:
+   ...     print('Handling run-time error:', err)
+   ...
+   Handling run-time error: division by zero
+
+Raising Exceptions
+==================
+
+The raise statement allows the programmer to force a specified
+exception to occur. For example::
+
+   >>> raise NameError('HiThere')
+   Traceback (most recent call last):
+     File "<stdin>", line 1, in <module>
+       raise NameError('HiThere')
+   NameError: HiThere
+
+The sole argument to raise indicates the exception to be raised.
+This must be either an exception instance or an exception class (a class that
+derives from BaseException, such as Exception or one of its
+subclasses).  If an exception class is passed, it will be implicitly
+instantiated by calling its constructor with no arguments::
+
+   raise ValueError  # shorthand for 'raise ValueError()'
+
+If you need to determine whether an exception was raised but don't intend to
+handle it, a simpler form of the raise statement allows you to
+re-raise the exception::
+
+   >>> try:
+   ...     raise NameError('HiThere')
+   ... except NameError:
+   ...     print('An exception flew by!')
+   ...     raise
+   ...
+   An exception flew by!
+   Traceback (most recent call last):
+     File "<stdin>", line 2, in <module>
+       raise NameError('HiThere')
+   NameError: HiThere
+
+Exception Chaining
+==================
+
+If an unhandled exception occurs inside an except section, it will
+have the exception being handled attached to it and included in the error
+message::
+
+    >>> try:
+    ...     open("database.sqlite")
+    ... except OSError:
+    ...     raise RuntimeError("unable to handle error")
+    ...
+    Traceback (most recent call last):
+      File "<stdin>", line 2, in <module>
+        open("database.sqlite")
+        ~~~~^^^^^^^^^^^^^^^^^^^
+    FileNotFoundError: [Errno 2] No such file or directory: 'database.sqlite'
+    <BLANKLINE>
+    During handling of the above exception, another exception occurred:
+    <BLANKLINE>
+    Traceback (most recent call last):
+      File "<stdin>", line 4, in <module>
+        raise RuntimeError("unable to handle error")
+    RuntimeError: unable to handle error
+
+To indicate that an exception is a direct consequence of another, the
+raise statement allows an optional from<raise> clause::
+
+    # exc must be exception instance or None.
+    raise RuntimeError from exc
+
+This can be useful when you are transforming exceptions. For example::
+
+    >>> def func():
+    ...     raise ConnectionError
+    ...
+    >>> try:
+    ...     func()
+    ... except ConnectionError as exc:
+    ...     raise RuntimeError('Failed to open database') from exc
+    ...
+    Traceback (most recent call last):
+      File "<stdin>", line 2, in <module>
+        func()
+        ~~~~^^
+      File "<stdin>", line 2, in func
+    ConnectionError
+    <BLANKLINE>
+    The above exception was the direct cause of the following exception:
+    <BLANKLINE>
+    Traceback (most recent call last):
+      File "<stdin>", line 4, in <module>
+        raise RuntimeError('Failed to open database') from exc
+    RuntimeError: Failed to open database
+
+It also allows disabling automatic exception chaining using the ``from None``
+idiom::
+
+    >>> try:
+    ...     open('database.sqlite')
+    ... except OSError:
+    ...     raise RuntimeError from None
+    ...
+    Traceback (most recent call last):
+      File "<stdin>", line 4, in <module>
+        raise RuntimeError from None
+    RuntimeError
+
+For more information about chaining mechanics, see bltin-exceptions.
+
+User-defined Exceptions
+=======================
+
+Programs may name their own exceptions by creating a new exception class (see
+tut-classes for more about Python classes).  Exceptions should typically
+be derived from the Exception class, either directly or indirectly.
+
+Exception classes can be defined which do anything any other class can do, but
+are usually kept simple, often only offering a number of attributes that allow
+information about the error to be extracted by handlers for the exception.
+
+Most exceptions are defined with names that end in "Error", similar to the
+naming of the standard exceptions.
+
+Many standard modules define their own exceptions to report errors that may
+occur in functions they define.
+
+Defining Clean-up Actions
+=========================
+
+The try statement has another optional clause which is intended to
+define clean-up actions that must be executed under all circumstances.  For
+example::
+
+   >>> try:
+   ...     raise KeyboardInterrupt
+   ... finally:
+   ...     print('Goodbye, world!')
+   ...
+   Goodbye, world!
+   Traceback (most recent call last):
+     File "<stdin>", line 2, in <module>
+       raise KeyboardInterrupt
+   KeyboardInterrupt
+
+If a finally clause is present, the !finally
+clause will execute as the last task before the try
+statement completes. The !finally clause runs whether or
+not the !try statement produces an exception. The following
+points discuss more complex cases when an exception occurs:
+
+* If an exception occurs during execution of the !try
+  clause, the exception may be handled by an except
+  clause. If the exception is not handled by an !except
+  clause, the exception is re-raised after the !finally
+  clause has been executed.
+
+* An exception could occur during execution of an !except
+  or !else clause. Again, the exception is re-raised after
+  the !finally clause has been executed.
+
+* If the !finally clause executes a break,
+  continue or return statement, exceptions are not
+  re-raised.
+
+* If the !try statement reaches a break,
+  continue or return statement, the
+  !finally clause will execute just prior to the
+  !break, !continue or !return
+  statement's execution.
+
+* If a !finally clause includes a !return
+  statement, the returned value will be the one from the
+  !finally clause's !return statement, not the
+  value from the !try clause's !return
+  statement.
+
+For example::
+
+   >>> def bool_return():
+   ...     try:
+   ...         return True
+   ...     finally:
+   ...         return False
+   ...
+   >>> bool_return()
+   False
+
+A more complicated example::
+
+   >>> def divide(x, y):
+   ...     try:
+   ...         result = x / y
+   ...     except ZeroDivisionError:
+   ...         print("division by zero!")
+   ...     else:
+   ...         print("result is", result)
+   ...     finally:
+   ...         print("executing finally clause")
+   ...
+   >>> divide(2, 1)
+   result is 2.0
+   executing finally clause
+   >>> divide(2, 0)
+   division by zero!
+   executing finally clause
+   >>> divide("2", "1")
+   executing finally clause
+   Traceback (most recent call last):
+     File "<stdin>", line 1, in <module>
+       divide("2", "0")
+       ~~~~~~^^^^^^^^^^
+     File "<stdin>", line 3, in divide
+       result = x / y
+                ~~^~~
+   TypeError: unsupported operand type(s) for /: 'str' and 'str'
+
+As you can see, the finally clause is executed in any event.  The
+TypeError raised by dividing two strings is not handled by the
+except clause and therefore re-raised after the !finally
+clause has been executed.
+
+In real world applications, the finally clause is useful for
+releasing external resources (such as files or network connections), regardless
+of whether the use of the resource was successful.
+
+Predefined Clean-up Actions
+===========================
+
+Some objects define standard clean-up actions to be undertaken when the object
+is no longer needed, regardless of whether or not the operation using the object
+succeeded or failed. Look at the following example, which tries to open a file
+and print its contents to the screen. ::
+
+   for line in open("myfile.txt"):
+       print(line, end="")
+
+The problem with this code is that it leaves the file open for an indeterminate
+amount of time after this part of the code has finished executing.
+This is not an issue in simple scripts, but can be a problem for larger
+applications. The with statement allows objects like files to be
+used in a way that ensures they are always cleaned up promptly and correctly. ::
+
+   with open("myfile.txt") as f:
+       for line in f:
+           print(line, end="")
+
+After the statement is executed, the file *f* is always closed, even if a
+problem was encountered while processing the lines. Objects which, like files,
+provide predefined clean-up actions will indicate this in their documentation.
+
+Raising and Handling Multiple Unrelated Exceptions
+==================================================
+
+There are situations where it is necessary to report several exceptions that
+have occurred. This is often the case in concurrency frameworks, when several
+tasks may have failed in parallel, but there are also other use cases where
+it is desirable to continue execution and collect multiple errors rather than
+raise the first exception.
+
+The builtin ExceptionGroup wraps a list of exception instances so
+that they can be raised together. It is an exception itself, so it can be
+caught like any other exception. ::
+
+   >>> def f():
+   ...     excs = [OSError('error 1'), SystemError('error 2')]
+   ...     raise ExceptionGroup('there were problems', excs)
+   ...
+   >>> f()
+     + Exception Group Traceback (most recent call last):
+     |   File "<stdin>", line 1, in <module>
+     |     f()
+     |     ~^^
+     |   File "<stdin>", line 3, in f
+     |     raise ExceptionGroup('there were problems', excs)
+     | ExceptionGroup: there were problems (2 sub-exceptions)
+     +-+---------------- 1 ----------------
+       | OSError: error 1
+       +---------------- 2 ----------------
+       | SystemError: error 2
+       +------------------------------------
+   >>> try:
+   ...     f()
+   ... except Exception as e:
+   ...     print(f'caught {type(e)}: e')
+   ...
+   caught <class 'ExceptionGroup'>: e
+   >>>
+
+By using ``except*`` instead of ``except``, we can selectively
+handle only the exceptions in the group that match a certain
+type. In the following example, which shows a nested exception
+group, each ``except*`` clause extracts from the group exceptions
+of a certain type while letting all other exceptions propagate to
+other clauses and eventually to be reraised. ::
+
+   >>> def f():
+   ...     raise ExceptionGroup(
+   ...         "group1",
+   ...         [
+   ...             OSError(1),
+   ...             SystemError(2),
+   ...             ExceptionGroup(
+   ...                 "group2",
+   ...                 [
+   ...                     OSError(3),
+   ...                     RecursionError(4)
+   ...                 ]
+   ...             )
+   ...         ]
+   ...     )
+   ...
+   >>> try:
+   ...     f()
+   ... except* OSError as e:
+   ...     print("There were OSErrors")
+   ... except* SystemError as e:
+   ...     print("There were SystemErrors")
+   ...
+   There were OSErrors
+   There were SystemErrors
+     + Exception Group Traceback (most recent call last):
+     |   File "<stdin>", line 2, in <module>
+     |     f()
+     |     ~^^
+     |   File "<stdin>", line 2, in f
+     |     raise ExceptionGroup(
+     |     ...<12 lines>...
+     |     )
+     | ExceptionGroup: group1 (1 sub-exception)
+     +-+---------------- 1 ----------------
+       | ExceptionGroup: group2 (1 sub-exception)
+       +-+---------------- 1 ----------------
+         | RecursionError: 4
+         +------------------------------------
+   >>>
+
+Note that the exceptions nested in an exception group must be instances,
+not types. This is because in practice the exceptions would typically
+be ones that have already been raised and caught by the program, along
+the following pattern::
+
+   >>> excs = []
+   ... for test in tests:
+   ...     try:
+   ...         test.run()
+   ...     except Exception as e:
+   ...         excs.append(e)
+   ...
+   >>> if excs:
+   ...    raise ExceptionGroup("Test Failures", excs)
+   ...
+
+Enriching Exceptions with Notes
+===============================
+
+When an exception is created in order to be raised, it is usually initialized
+with information that describes the error that has occurred. There are cases
+where it is useful to add information after the exception was caught. For this
+purpose, exceptions have a method ``add_note(note)`` that accepts a string and
+adds it to the exception's notes list. The standard traceback rendering
+includes all notes, in the order they were added, after the exception. ::
+
+   >>> try:
+   ...     raise TypeError('bad type')
+   ... except Exception as e:
+   ...     e.add_note('Add some information')
+   ...     e.add_note('Add some more information')
+   ...     raise
+   ...
+   Traceback (most recent call last):
+     File "<stdin>", line 2, in <module>
+       raise TypeError('bad type')
+   TypeError: bad type
+   Add some information
+   Add some more information
+   >>>
+
+For example, when collecting exceptions into an exception group, we may want
+to add context information for the individual errors. In the following each
+exception in the group has a note indicating when this error has occurred. ::
+
+   >>> def f():
+   ...     raise OSError('operation failed')
+   ...
+   >>> excs = []
+   >>> for i in range(3):
+   ...     try:
+   ...         f()
+   ...     except Exception as e:
+   ...         e.add_note(f'Happened in Iteration {i+1}')
+   ...         excs.append(e)
+   ...
+   >>> raise ExceptionGroup('We have some problems', excs)
+     + Exception Group Traceback (most recent call last):
+     |   File "<stdin>", line 1, in <module>
+     |     raise ExceptionGroup('We have some problems', excs)
+     | ExceptionGroup: We have some problems (3 sub-exceptions)
+     +-+---------------- 1 ----------------
+       | Traceback (most recent call last):
+       |   File "<stdin>", line 3, in <module>
+       |     f()
+       |     ~^^
+       |   File "<stdin>", line 2, in f
+       |     raise OSError('operation failed')
+       | OSError: operation failed
+       | Happened in Iteration 1
+       +---------------- 2 ----------------
+       | Traceback (most recent call last):
+       |   File "<stdin>", line 3, in <module>
+       |     f()
+       |     ~^^
+       |   File "<stdin>", line 2, in f
+       |     raise OSError('operation failed')
+       | OSError: operation failed
+       | Happened in Iteration 2
+       +---------------- 3 ----------------
+       | Traceback (most recent call last):
+       |   File "<stdin>", line 3, in <module>
+       |     f()
+       |     ~^^
+       |   File "<stdin>", line 2, in f
+       |     raise OSError('operation failed')
+       | OSError: operation failed
+       | Happened in Iteration 3
+       +------------------------------------
+   >>>
+
+!json --- JSON encoder and decoder
+=========================================
+
+   :synopsis: Encode and decode the JSON format.
+
+**Source code:** Lib/json/__init__.py
+
+--------------
+
+`JSON (JavaScript Object Notation) <https://json.org>`_, specified by
+7159 (which obsoletes 4627) and by
+`ECMA-404 <https://ecma-international.org/publications-and-standards/standards/ecma-404/>`_,
+is a lightweight data interchange format inspired by
+`JavaScript <https://en.wikipedia.org/wiki/JavaScript>`_ object literal syntax
+(although it is not a strict subset of JavaScript [#rfc-errata]_ ).
+
+   Be cautious when parsing JSON data from untrusted sources. A malicious
+   JSON string may cause the decoder to consume considerable CPU and memory
+   resources. Limiting the size of data to be parsed is recommended.
+
+json exposes an API familiar to users of the standard library
+marshal and pickle modules.
+
+Encoding basic Python object hierarchies::
+
+    >>> import json
+    >>> json.dumps(['foo', {'bar': ('baz', None, 1.0, 2)}])
+    '["foo", {"bar": ["baz", null, 1.0, 2]}]'
+    >>> print(json.dumps("\"foo\bar"))
+    "\"foo\bar"
+    >>> print(json.dumps('\u1234'))
+    "\u1234"
+    >>> print(json.dumps('\\'))
+    "\\"
+    >>> print(json.dumps({"c": 0, "b": 0, "a": 0}, sort_keys=True))
+    {"a": 0, "b": 0, "c": 0}
+    >>> from io import StringIO
+    >>> io = StringIO()
+    >>> json.dump(['streaming API'], io)
+    >>> io.getvalue()
+    '["streaming API"]'
+
+Compact encoding::
+
+    >>> import json
+    >>> json.dumps([1, 2, 3, {'4': 5, '6': 7}], separators=(',', ':'))
+    '[1,2,3,{"4":5,"6":7}]'
+
+Pretty printing::
+
+    >>> import json
+    >>> print(json.dumps({'6': 7, '4': 5}, sort_keys=True, indent=4))
+    {
+        "4": 5,
+        "6": 7
+    }
+
+Specializing JSON object encoding::
+
+   >>> import json
+   >>> def custom_json(obj):
+   ...     if isinstance(obj, complex):
+   ...         return {'__complex__': True, 'real': obj.real, 'imag': obj.imag}
+   ...     raise TypeError(f'Cannot serialize object of {type(obj)}')
+   ...
+   >>> json.dumps(1 + 2j, default=custom_json)
+   '{"__complex__": true, "real": 1.0, "imag": 2.0}'
+
+Decoding JSON::
+
+    >>> import json
+    >>> json.loads('["foo", {"bar":["baz", null, 1.0, 2]}]')
+    ['foo', {'bar': ['baz', None, 1.0, 2]}]
+    >>> json.loads('"\\"foo\\bar"')
+    '"foo\x08ar'
+    >>> from io import StringIO
+    >>> io = StringIO('["streaming API"]')
+    >>> json.load(io)
+    ['streaming API']
+
+Specializing JSON object decoding::
+
+    >>> import json
+    >>> def as_complex(dct):
+    ...     if '__complex__' in dct:
+    ...         return complex(dct['real'], dct['imag'])
+    ...     return dct
+    ...
+    >>> json.loads('{"__complex__": true, "real": 1, "imag": 2}',
+    ...     object_hook=as_complex)
+    (1+2j)
+    >>> import decimal
+    >>> json.loads('1.1', parse_float=decimal.Decimal)
+    Decimal('1.1')
+
+Extending JSONEncoder::
+
+    >>> import json
+    >>> class ComplexEncoder(json.JSONEncoder):
+    ...     def default(self, obj):
+    ...         if isinstance(obj, complex):
+    ...             return [obj.real, obj.imag]
+    ...         # Let the base class default method raise the TypeError
+    ...         return super().default(obj)
+    ...
+    >>> json.dumps(2 + 1j, cls=ComplexEncoder)
+    '[2.0, 1.0]'
+    >>> ComplexEncoder().encode(2 + 1j)
+    '[2.0, 1.0]'
+    >>> list(ComplexEncoder().iterencode(2 + 1j))
+    ['[2.0', ', 1.0', ']']
+
+Using json.tool from the shell to validate and pretty-print:
+
+    $ echo '{"json":"obj"}' | python -m json.tool
+    {
+        "json": "obj"
+    }
+    $ echo '{1.2:3.4}' | python -m json.tool
+    Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+See json-commandline for detailed documentation.
+
+   JSON is a subset of `YAML <https://yaml.org/>`_ 1.2.  The JSON produced by
+   this module's default settings (in particular, the default *separators*
+   value) is also a subset of YAML 1.0 and 1.1.  This module can thus also be
+   used as a YAML serializer.
+
+   This module's encoders and decoders preserve input and output order by
+   default.  Order is only lost if the underlying containers are unordered.
+
+Basic Usage
+-----------
+
+                   check_circular=True, allow_nan=True, cls=None, \
+                   indent=None, separators=None, default=None, \
+                   sort_keys=False, **kw)
+
+   Serialize *obj* as a JSON formatted stream to *fp* (a ``.write()``-supporting
+   file-like object) using this conversion table
+   <py-to-json-table>.
+
+   If *skipkeys* is true (default: ``False``), then dict keys that are not
+   of a basic type (str, int, float, bool,
+   ``None``) will be skipped instead of raising a TypeError.
+
+   The json module always produces str objects, not
+   bytes objects. Therefore, ``fp.write()`` must support str
+   input.
+
+   If *ensure_ascii* is true (the default), the output is guaranteed to
+   have all incoming non-ASCII characters escaped.  If *ensure_ascii* is
+   false, these characters will be output as-is.
+
+   If *check_circular* is false (default: ``True``), then the circular
+   reference check for container types will be skipped and a circular reference
+   will result in a RecursionError (or worse).
+
+   If *allow_nan* is false (default: ``True``), then it will be a
+   ValueError to serialize out of range float values (``nan``,
+   ``inf``, ``-inf``) in strict compliance of the JSON specification.
+   If *allow_nan* is true, their JavaScript equivalents (``NaN``,
+   ``Infinity``, ``-Infinity``) will be used.
+
+   If *indent* is a non-negative integer or string, then JSON array elements and
+   object members will be pretty-printed with that indent level.  An indent level
+   of 0, negative, or ``""`` will only insert newlines.  ``None`` (the default)
+   selects the most compact representation. Using a positive integer indent
+   indents that many spaces per level.  If *indent* is a string (such as ``"\t"``),
+   that string is used to indent each level.
+
+      Allow strings for *indent* in addition to integers.
+
+   If specified, *separators* should be an ``(item_separator, key_separator)``
+   tuple.  The default is ``(', ', ': ')`` if *indent* is ``None`` and
+   ``(',', ': ')`` otherwise.  To get the most compact JSON representation,
+   you should specify ``(',', ':')`` to eliminate whitespace.
+
+      Use ``(',', ': ')`` as default if *indent* is not ``None``.
+
+   If specified, *default* should be a function that gets called for objects that
+   can't otherwise be serialized.  It should return a JSON encodable version of
+   the object or raise a TypeError.  If not specified, TypeError
+   is raised.
+
+   If *sort_keys* is true (default: ``False``), then the output of
+   dictionaries will be sorted by key.
+
+   To use a custom JSONEncoder subclass (e.g. one that overrides the
+   ~JSONEncoder.default method to serialize additional types), specify it with the
+   *cls* kwarg; otherwise JSONEncoder is used.
+
+      All optional parameters are now keyword-only <keyword-only_parameter>.
+
+      Unlike pickle and marshal, JSON is not a framed protocol,
+      so trying to serialize multiple objects with repeated calls to
+      dump using the same *fp* will result in an invalid JSON file.
+
+   Serialize *obj* to a JSON formatted str using this conversion
+   table <py-to-json-table>.  The arguments have the same meaning as in
+   dump.
+
+      Keys in key/value pairs of JSON are always of the type str. When
+      a dictionary is converted into JSON, all the keys of the dictionary are
+      coerced to strings. As a result of this, if a dictionary is converted
+      into JSON and then back into a dictionary, the dictionary may not equal
+      the original one. That is, ``loads(dumps(x)) != x`` if x has non-string
+      keys.
+
+   Deserialize *fp* (a ``.read()``-supporting text file or
+   binary file containing a JSON document) to a Python object using
+   this conversion table <json-to-py-table>.
+
+   *object_hook* is an optional function that will be called with the result of
+   any object literal decoded (a dict).  The return value of
+   *object_hook* will be used instead of the dict.  This feature can
+   be used to implement custom decoders (e.g. `JSON-RPC
+   <https://www.jsonrpc.org>`_ class hinting).
+
+   *object_pairs_hook* is an optional function that will be called with the
+   result of any object literal decoded with an ordered list of pairs.  The
+   return value of *object_pairs_hook* will be used instead of the
+   dict.  This feature can be used to implement custom decoders.  If
+   *object_hook* is also defined, the *object_pairs_hook* takes priority.
+
+      Added support for *object_pairs_hook*.
+
+   *parse_float* is an optional function that will be called with the string of
+   every JSON float to be decoded.  By default, this is equivalent to
+   ``float(num_str)``.  This can be used to use another datatype or parser for
+   JSON floats (e.g. decimal.Decimal).
+
+   *parse_int* is an optional function that will be called with the string of
+   every JSON int to be decoded.  By default, this is equivalent to
+   ``int(num_str)``.  This can be used to use another datatype or parser for
+   JSON integers (e.g. float).
+
+      The default *parse_int* of int now limits the maximum length of
+      the integer string via the interpreter's integer string
+      conversion length limitation <int_max_str_digits> to help avoid denial
+      of service attacks.
+
+   *parse_constant* is an optional function that will be called with one of the
+   following strings: ``'-Infinity'``, ``'Infinity'``, ``'NaN'``.  This can be
+   used to raise an exception if invalid JSON numbers are encountered.
+
+      *parse_constant* doesn't get called on 'null', 'true', 'false' anymore.
+
+   To use a custom JSONDecoder subclass, specify it with the ``cls``
+   kwarg; otherwise JSONDecoder is used.  Additional keyword arguments
+   will be passed to the constructor of the class.
+
+   If the data being deserialized is not a valid JSON document, a
+   JSONDecodeError will be raised.
+
+      All optional parameters are now keyword-only <keyword-only_parameter>.
+
+      *fp* can now be a binary file. The input encoding should be
+      UTF-8, UTF-16 or UTF-32.
+
+   Deserialize *s* (a str, bytes or bytearray
+   instance containing a JSON document) to a Python object using this
+   conversion table <json-to-py-table>.
+
+   The other arguments have the same meaning as in load.
+
+      *s* can now be of type bytes or bytearray. The
+      input encoding should be UTF-8, UTF-16 or UTF-32.
+
+      The keyword argument *encoding* has been removed.
+
+Encoders and Decoders
+---------------------
+
+   Simple JSON decoder.
+
+   Performs the following translations in decoding by default:
+
+   +---------------+-------------------+
+   | JSON          | Python            |
+   +===============+===================+
+   | object        | dict              |
+   +---------------+-------------------+
+   | array         | list              |
+   +---------------+-------------------+
+   | string        | str               |
+   +---------------+-------------------+
+   | number (int)  | int               |
+   +---------------+-------------------+
+   | number (real) | float             |
+   +---------------+-------------------+
+   | true          | True              |
+   +---------------+-------------------+
+   | false         | False             |
+   +---------------+-------------------+
+   | null          | None              |
+   +---------------+-------------------+
+
+   It also understands ``NaN``, ``Infinity``, and ``-Infinity`` as their
+   corresponding ``float`` values, which is outside the JSON spec.
+
+   *object_hook* is an optional function that will be called with the result of
+   every JSON object decoded and its return value will be used in place of the
+   given dict.  This can be used to provide custom deserializations
+   (e.g. to support `JSON-RPC <https://www.jsonrpc.org>`_ class hinting).
+
+   *object_pairs_hook* is an optional function that will be called with the
+   result of every JSON object decoded with an ordered list of pairs.  The
+   return value of *object_pairs_hook* will be used instead of the
+   dict.  This feature can be used to implement custom decoders.  If
+   *object_hook* is also defined, the *object_pairs_hook* takes priority.
+
+      Added support for *object_pairs_hook*.
+
+   If *strict* is false (``True`` is the default), then control characters
+   will be allowed inside strings.  Control characters in this context are
+   those with character codes in the 0--31 range, including ``'\t'`` (tab),
+   ``'\n'``, ``'\r'`` and ``'\0'``.
+
+      All parameters are now keyword-only <keyword-only_parameter>.
+
+      Return the Python representation of *s* (a str instance
+      containing a JSON document).
+
+      JSONDecodeError will be raised if the given JSON document is not
+      valid.
+
+      Decode a JSON document from *s* (a str beginning with a
+      JSON document) and return a 2-tuple of the Python representation
+      and the index in *s* where the document ended.
+
+      This can be used to decode a JSON document from a string that may have
+      extraneous data at the end.
+
+   Extensible JSON encoder for Python data structures.
+
+   Supports the following objects and types by default:
+
+   +----------------------------------------+---------------+
+   | Python                                 | JSON          |
+   +========================================+===============+
+   | dict                                   | object        |
+   +----------------------------------------+---------------+
+   | list, tuple                            | array         |
+   +----------------------------------------+---------------+
+   | str                                    | string        |
+   +----------------------------------------+---------------+
+   | int, float, int- & float-derived Enums | number        |
+   +----------------------------------------+---------------+
+   | True                                   | true          |
+   +----------------------------------------+---------------+
+   | False                                  | false         |
+   +----------------------------------------+---------------+
+   | None                                   | null          |
+   +----------------------------------------+---------------+
+
+      Added support for int- and float-derived Enum classes.
+
+   To extend this to recognize other objects, subclass and implement a
+   ~JSONEncoder.default method with another method that returns a serializable object
+   for ``o`` if possible, otherwise it should call the superclass implementation
+   (to raise TypeError).
+
+   If *skipkeys* is false (the default), a TypeError will be raised when
+   trying to encode keys that are not str, int, float
+   or ``None``.  If *skipkeys* is true, such items are simply skipped.
+
+   If *check_circular* is true (the default), then lists, dicts, and custom
+   encoded objects will be checked for circular references during encoding to
+   prevent an infinite recursion (which would cause a RecursionError).
+   Otherwise, no such check takes place.
+
+   If *allow_nan* is true (the default), then ``NaN``, ``Infinity``, and
+   ``-Infinity`` will be encoded as such.  This behavior is not JSON
+   specification compliant, but is consistent with most JavaScript based
+   encoders and decoders.  Otherwise, it will be a ValueError to encode
+   such floats.
+
+   If *sort_keys* is true (default: ``False``), then the output of dictionaries
+   will be sorted by key; this is useful for regression tests to ensure that
+   JSON serializations can be compared on a day-to-day basis.
+
+      Allow strings for *indent* in addition to integers.
+
+      Use ``(',', ': ')`` as default if *indent* is not ``None``.
+
+      All parameters are now keyword-only <keyword-only_parameter>.
+
+      Implement this method in a subclass such that it returns a serializable
+      object for *o*, or calls the base implementation (to raise a
+      TypeError).
+
+      For example, to support arbitrary iterators, you could implement
+      ~JSONEncoder.default like this::
+
+         def default(self, o):
+            try:
+                iterable = iter(o)
+            except TypeError:
+                pass
+            else:
+                return list(iterable)
+            # Let the base class default method raise the TypeError
+            return super().default(o)
+
+      Return a JSON string representation of a Python data structure, *o*.  For
+      example::
+
+        >>> json.JSONEncoder().encode({"foo": ["bar", "baz"]})
+        '{"foo": ["bar", "baz"]}'
+
+      Encode the given object, *o*, and yield each string representation as
+      available.  For example::
+
+            for chunk in json.JSONEncoder().iterencode(bigobject):
+                mysocket.write(chunk)
+
+Exceptions
+----------
+
+   Subclass of ValueError with the following additional attributes:
+
+      The unformatted error message.
+
+      The JSON document being parsed.
+
+      The start index of *doc* where parsing failed.
+
+      The line corresponding to *pos*.
+
+      The column corresponding to *pos*.
+
+Standard Compliance and Interoperability
+----------------------------------------
+
+The JSON format is specified by 7159 and by
+`ECMA-404 <https://ecma-international.org/publications-and-standards/standards/ecma-404/>`_.
+This section details this module's level of compliance with the RFC.
+For simplicity, JSONEncoder and JSONDecoder subclasses, and
+parameters other than those explicitly mentioned, are not considered.
+
+This module does not comply with the RFC in a strict fashion, implementing some
+extensions that are valid JavaScript but not valid JSON.  In particular:
+
+- Infinite and NaN number values are accepted and output;
+- Repeated names within an object are accepted, and only the value of the last
+  name-value pair is used.
+
+Since the RFC permits RFC-compliant parsers to accept input texts that are not
+RFC-compliant, this module's deserializer is technically RFC-compliant under
+default settings.
+
+Character Encodings
+^^^^^^^^^^^^^^^^^^^
+
+The RFC requires that JSON be represented using either UTF-8, UTF-16, or
+UTF-32, with UTF-8 being the recommended default for maximum interoperability.
+
+As permitted, though not required, by the RFC, this module's serializer sets
+*ensure_ascii=True* by default, thus escaping the output so that the resulting
+strings only contain ASCII characters.
+
+Other than the *ensure_ascii* parameter, this module is defined strictly in
+terms of conversion between Python objects and
+Unicode strings <str>, and thus does not otherwise directly address
+the issue of character encodings.
+
+The RFC prohibits adding a byte order mark (BOM) to the start of a JSON text,
+and this module's serializer does not add a BOM to its output.
+The RFC permits, but does not require, JSON deserializers to ignore an initial
+BOM in their input.  This module's deserializer raises a ValueError
+when an initial BOM is present.
+
+The RFC does not explicitly forbid JSON strings which contain byte sequences
+that don't correspond to valid Unicode characters (e.g. unpaired UTF-16
+surrogates), but it does note that they may cause interoperability problems.
+By default, this module accepts and outputs (when present in the original
+str) code points for such sequences.
+
+Infinite and NaN Number Values
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The RFC does not permit the representation of infinite or NaN number values.
+Despite that, by default, this module accepts and outputs ``Infinity``,
+``-Infinity``, and ``NaN`` as if they were valid JSON number literal values::
+
+   >>> # Neither of these calls raises an exception, but the results are not valid JSON
+   >>> json.dumps(float('-inf'))
+   '-Infinity'
+   >>> json.dumps(float('nan'))
+   'NaN'
+   >>> # Same when deserializing
+   >>> json.loads('-Infinity')
+   -inf
+   >>> json.loads('NaN')
+   nan
+
+In the serializer, the *allow_nan* parameter can be used to alter this
+behavior.  In the deserializer, the *parse_constant* parameter can be used to
+alter this behavior.
+
+Repeated Names Within an Object
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The RFC specifies that the names within a JSON object should be unique, but
+does not mandate how repeated names in JSON objects should be handled.  By
+default, this module does not raise an exception; instead, it ignores all but
+the last name-value pair for a given name::
+
+   >>> weird_json = '{"x": 1, "x": 2, "x": 3}'
+   >>> json.loads(weird_json)
+   {'x': 3}
+
+The *object_pairs_hook* parameter can be used to alter this behavior.
+
+Top-level Non-Object, Non-Array Values
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The old version of JSON specified by the obsolete 4627 required that
+the top-level value of a JSON text must be either a JSON object or array
+(Python dict or list), and could not be a JSON null,
+boolean, number, or string value.  7159 removed that restriction, and
+this module does not and has never implemented that restriction in either its
+serializer or its deserializer.
+
+Regardless, for maximum interoperability, you may wish to voluntarily adhere
+to the restriction yourself.
+
+Implementation Limitations
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some JSON deserializer implementations may set limits on:
+
+* the size of accepted JSON texts
+* the maximum level of nesting of JSON objects and arrays
+* the range and precision of JSON numbers
+* the content and maximum length of JSON strings
+
+This module does not impose any such limits beyond those of the relevant
+Python datatypes themselves or the Python interpreter itself.
+
+When serializing to JSON, beware any such limitations in applications that may
+consume your JSON.  In particular, it is common for JSON numbers to be
+deserialized into IEEE 754 double precision numbers and thus subject to that
+representation's range and precision limitations.  This is especially relevant
+when serializing Python int values of extremely large magnitude, or
+when serializing instances of "exotic" numerical types such as
+decimal.Decimal.
+
+Command Line Interface
+----------------------
+
+    :synopsis: A command line to validate and pretty-print JSON.
+
+**Source code:** Lib/json/tool.py
+
+--------------
+
+The json.tool module provides a simple command line interface to validate
+and pretty-print JSON objects.
+
+If the optional ``infile`` and ``outfile`` arguments are not
+specified, sys.stdin and sys.stdout will be used respectively:
+
+    $ echo '{"json": "obj"}' | python -m json.tool
+    {
+        "json": "obj"
+    }
+    $ echo '{1.2:3.4}' | python -m json.tool
+    Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+   The output is now in the same order as the input. Use the
+   --sort-keys option to sort the output of dictionaries
+   alphabetically by key.
+
+Command line options
+^^^^^^^^^^^^^^^^^^^^
+
+   The JSON file to be validated or pretty-printed:
+
+      $ python -m json.tool mp_films.json
+      [
+          {
+              "title": "And Now for Something Completely Different",
+              "year": 1971
+          },
+          {
+              "title": "Monty Python and the Holy Grail",
+              "year": 1975
+          }
+      ]
+
+   If *infile* is not specified, read from sys.stdin.
+
+   Write the output of the *infile* to the given *outfile*. Otherwise, write it
+   to sys.stdout.
+
+   Sort the output of dictionaries alphabetically by key.
+
+   Disable escaping of non-ascii characters, see json.dumps for more information.
+
+   Parse every input line as separate JSON object.
+
+   Mutually exclusive options for whitespace control.
+
+   Show the help message.
+
+.. [#rfc-errata] As noted in `the errata for RFC 7159
+   <https://www.rfc-editor.org/errata_search.php?rfc=7159>`_,
+   JSON permits literal U+2028 (LINE SEPARATOR) and
+   U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
+   (as of ECMAScript Edition 5.1) does not.

@@ -1,28 +1,206 @@
 {
-  "authorized_skills": ["Python debugging"],
-  "session_seconds": 1800,
-  "max_goals": 1,
+  "authorized_skills": [
+    "Python debugging",
+    "Public study",
+    "Self development"
+  ],
+  "session_seconds": 3600,
+  "max_goals": 10,
   "max_sources": 5,
   "max_videos": 2,
   "max_experiments": 3,
   "max_training_jobs": 1,
   "request_interval_seconds": 2,
-  "max_requests": 15,
+  "max_requests": 25,
   "memory_busy_percent": 85,
   "minimum_available_mb": 128,
   "cpu_busy_percent": 85,
   "autostart": false,
   "background_agent": {
-    "enabled": true,
-    "auto_apply_tested_changes": true,
-    "cycle_interval_seconds": 3600
+    "enabled": false,
+    "auto_apply_tested_changes": false,
+    "cycle_interval_seconds": 300
   },
   "offline_demo": false,
   "code_targets": [],
-  "video_learning": {"enabled": false, "licensed_transcripts": {}},
-  "neural_training": {"enabled": false, "checkpoint": null, "dataset": null, "activation_target": null, "max_steps": 15},
-  "domains": ["docs.python.org"],
+  "public_learning": {
+    "enabled": true,
+    "allow_public_internet": true,
+    "topics": [
+      "Neural networks backpropagation generalization and language understanding",
+      "English grammar sentence structure vocabulary and clear explanations",
+      "Hindi language grammar vocabulary and Devanagari",
+      "Spanish language grammar vocabulary and sentence formation",
+      "French language grammar vocabulary and sentence formation",
+      "German language grammar vocabulary and sentence formation",
+      "Japanese language grammar vocabulary and writing systems",
+      "Mandarin Chinese grammar vocabulary and writing systems",
+      "Arabic language grammar vocabulary and writing systems",
+      "Multilingual language models tokenization and evaluation"
+    ],
+    "live_discovery": true,
+    "schedule_interval_seconds": 3600,
+    "source_mode": "web_and_github",
+    "research_only": true,
+    "study_plan": [
+      {
+        "topic": "Python language tutorial and clear programming explanations",
+        "urls": [
+          "https://docs.python.org/3/tutorial/"
+        ]
+      },
+      {
+        "topic": "Language models transformers and their limitations",
+        "urls": [
+          "https://huggingface.co/learn/llm-course/chapter1/1"
+        ]
+      },
+      {
+        "topic": "PyTorch tensors model training and evaluation basics",
+        "urls": [
+          "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+        ]
+      },
+      {
+        "topic": "Transformer self-attention tokenization and generation",
+        "urls": [
+          "https://github.com/Someshdiwan/How-Transformer-LLMs-Work"
+        ]
+      },
+      {
+        "topic": "Neural networks backpropagation and generalization",
+        "urls": [
+          "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html"
+        ]
+      },
+      {
+        "topic": "English grammar sentence formation and clear writing",
+        "urls": [
+          "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference",
+          "https://en.wikibooks.org/wiki/English_Grammar"
+        ]
+      },
+      {
+        "topic": "Hindi grammar vocabulary and Devanagari",
+        "urls": [
+          "https://en.wikibooks.org/wiki/Hindi"
+        ]
+      },
+      {
+        "topic": "Spanish French and German language grammar and vocabulary",
+        "urls": [
+          "https://en.wikibooks.org/wiki/Spanish",
+          "https://en.wikibooks.org/wiki/French",
+          "https://en.wikibooks.org/wiki/German"
+        ]
+      },
+      {
+        "topic": "Japanese Mandarin Chinese and Arabic grammar and writing",
+        "urls": [
+          "https://en.wikibooks.org/wiki/Japanese",
+          "https://en.wikibooks.org/wiki/Chinese_(Mandarin)",
+          "https://en.wikibooks.org/wiki/Arabic"
+        ]
+      }
+    ]
+  },
+  "github_learning": {
+    "enabled": true,
+    "access": "anonymous_public_read"
+  },
+  "self_development": {
+    "enabled": true,
+    "tests": [
+      "tests/test_phase5_tool_runtime.py"
+    ],
+    "held_out_tests": [
+      "tests/test_application_identity.py"
+    ],
+    "test_timeout_seconds": 90
+  },
+  "video_learning": {
+    "enabled": true,
+    "auto_authorize_metadata": true,
+    "licensed_transcripts": {},
+    "videos": []
+  },
+  "neural_training": {
+    "enabled": true,
+    "checkpoint": "checkpoints/foundation/brain_v004_best.pt",
+    "dataset": "verified_learning",
+    "activation_target": "checkpoints/foundation/brain_v004_best.pt",
+    "max_steps": 15
+  },
+  "domains": [
+    "docs.python.org",
+    "huggingface.co",
+    "docs.pytorch.org",
+    "developer.mozilla.org",
+    "docs.github.com",
+    "api.github.com",
+    "github.com",
+    "raw.githubusercontent.com",
+    "d2l.ai",
+    "learnenglish.britishcouncil.org",
+    "en.wikibooks.org"
+  ],
   "sources": [
-    {"topic": "Python debugging range boundaries", "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function"}
-  ]
+    {
+      "topic": "Python debugging range boundaries",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function"
+    },
+    {
+      "topic": "JavaScript programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    },
+    {
+      "topic": "language model evaluation Python programming",
+      "url": "https://docs.python.org/3/library/unittest.html"
+    },
+    {
+      "topic": "English grammar sentence formation and clear writing",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference"
+    },
+    {
+      "topic": "Hindi grammar vocabulary and Devanagari",
+      "url": "https://en.wikibooks.org/wiki/Hindi"
+    },
+    {
+      "topic": "Spanish French and German language grammar and vocabulary",
+      "url": "https://en.wikibooks.org/wiki/Spanish"
+    },
+    {
+      "topic": "Spanish French and German language grammar and vocabulary",
+      "url": "https://en.wikibooks.org/wiki/French"
+    },
+    {
+      "topic": "Spanish French and German language grammar and vocabulary",
+      "url": "https://en.wikibooks.org/wiki/German"
+    },
+    {
+      "topic": "Japanese Mandarin Chinese and Arabic grammar and writing",
+      "url": "https://en.wikibooks.org/wiki/Japanese"
+    },
+    {
+      "topic": "Japanese Mandarin Chinese and Arabic grammar and writing",
+      "url": "https://en.wikibooks.org/wiki/Chinese_(Mandarin)"
+    },
+    {
+      "topic": "Japanese Mandarin Chinese and Arabic grammar and writing",
+      "url": "https://en.wikibooks.org/wiki/Arabic"
+    },
+    {
+      "topic": "Neural networks backpropagation and generalization",
+      "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html"
+    },
+    {
+      "topic": "English grammar sentence formation and clear writing",
+      "url": "https://en.wikibooks.org/wiki/English_Grammar"
+    }
+  ],
+  "low_memory_research": {
+    "enabled": true,
+    "memory_busy_percent": 98,
+    "minimum_available_mb": 256
+  }
 }

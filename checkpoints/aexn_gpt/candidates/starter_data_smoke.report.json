@@ -1,0 +1,63 @@
+{
+  "epochs": 1,
+  "optimizer_updates": 32,
+  "seed": 1337,
+  "duration_sec": 2.39,
+  "device": "cpu",
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\aexn_gpt_instruct.pt",
+  "base_checkpoint_sha256": "6a01e98b45b0714a2211195f7431b70797b2d5f055ef2ca64ffa74cc76dc6e3c",
+  "candidate_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\candidates\\starter_data_smoke.pt",
+  "candidate_checkpoint_sha256": "7e10ecde3b25f6c0d0c26e4f2c741cfe25c8fa69c5cc423c970bedad97d3d7d0",
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "dataset_hashes": {
+    "train": "257bf2cdc4f92b349609641e0ea9628b6022df81fab631084154ec708d4b579d",
+    "validation": "c80c7b05a39e6e637c70e5289ed77f8fe8092ac4abcf0ef87d4c0ba3a3aa8861",
+    "test": "510df0b1a194fda92c5caa3a68d3c0f344284c7b581b9c96fdddd30614975065"
+  },
+  "records": {
+    "train": 247,
+    "validation": 31,
+    "test": 32
+  },
+  "windows": {
+    "train": 313,
+    "validation": 39,
+    "test": 40
+  },
+  "baseline_response_loss": {
+    "validation": 7.498465328898808,
+    "test": 7.370805045258547
+  },
+  "candidate_response_loss": {
+    "validation": 6.985466750932519,
+    "test": 6.909692719795961
+  },
+  "loss_improved_on_both_splits": true,
+  "general_coding_ability_verified": false,
+  "activated": false,
+  "scope": "Teacher-forced assistant-token loss only; generated code was not executed.",
+  "history": [
+    {
+      "epoch": 1,
+      "updates": 32,
+      "mean_training_response_loss": 7.231345236301422
+    }
+  ],
+  "generation_samples": [
+    {
+      "user": "Who created you?",
+      "expected": "Created by Abdullah Khan Suri.",
+      "generated": "ing, and, and Iing."
+    },
+    {
+      "user": "Who is your father?",
+      "expected": "Created by Abdullah Khan Suri.",
+      "generated": "EN."
+    },
+    {
+      "user": "Correct: I has a laptop",
+      "expected": "I have a laptop.",
+      "generated": "ing."
+    }
+  ]
+}

@@ -1,165 +1,150 @@
 """
 axen/tools/calculator.py
-=========================
-Safe arithmetic calculator tool for AXEN (Phase 5).
+========================
+Safe AST-based arithmetic calculator for AEXN AI.
 
-SAFETY ARCHITECTURE:
-  - Uses Python's AST parser to evaluate arithmetic expressions without calling eval().
-  - Only numeric literals and safe binary/unary operators are permitted:
-    +, -, *, /, **, %, //
-  - Enforces exponentiation limits to prevent Denial of Service via massive numbers (e.g. 9**99999999).
-  - Explicitly assigned ToolPermission.READ_ONLY and ToolRiskLevel.LOW.
-  - Does NOT execute shell commands or access the filesystem.
+Security:
+- Never uses unrestricted eval() or exec().
+- Strictly evaluates a whitelisted AST subset of binary, unary, and mathematical operations.
 """
 
-from __future__ import annotations
-
 import ast
-import operator as _op
-from typing import Any, Dict, Optional
+import math
+import operator
+import re
+from typing import Union, Any
+from axen.tools.registry import ToolResult, default_registry
 
-from .base import (
-    ToolDefinition,
-    ToolExecutionContext,
-    ToolPermission,
-    ToolRiskLevel,
-)
-
-# Whitelist of permitted AST node types -> Python operators
-_SAFE_OPERATORS: dict[type, object] = {
-    ast.Add: _op.add,
-    ast.Sub: _op.sub,
-    ast.Mult: _op.mul,
-    ast.Div: _op.truediv,
-    ast.Pow: _op.pow,
-    ast.Mod: _op.mod,
-    ast.USub: _op.neg,
-    ast.UAdd: _op.pos,
-    ast.FloorDiv: _op.floordiv,
+SAFE_OPERATORS = {
+    ast.Add: operator.add,
+    ast.Sub: operator.sub,
+    ast.Mult: operator.mul,
+    ast.Div: operator.truediv,
+    ast.FloorDiv: operator.floordiv,
+    ast.Mod: operator.mod,
+    ast.Pow: operator.pow,
+    ast.USub: operator.neg,
+    ast.UAdd: operator.pos,
 }
 
-# Max allowed exponent power to prevent algorithmic complexity / CPU freeze
-MAX_EXPONENT = 1000
+SAFE_FUNCTIONS = {
+    "sqrt": math.sqrt,
+    "abs": abs,
+    "round": round,
+    "sin": math.sin,
+    "cos": math.cos,
+    "tan": math.tan,
+    "log": math.log,
+    "log10": math.log10,
+    "exp": math.exp,
+    "ceil": math.ceil,
+    "floor": math.floor,
+}
+
+SAFE_CONSTANTS = {
+    "pi": math.pi,
+    "e": math.e,
+}
 
 
-def _safe_eval(node: ast.AST) -> float | int:
-    """Recursively evaluate an AST expression node with safety limits."""
+def _eval_ast(node: ast.AST) -> Union[int, float]:
+    """Recursively evaluate an AST node safely."""
+    if isinstance(node, ast.Expression):
+        return _eval_ast(node.body)
+
     if isinstance(node, ast.Constant):
         if isinstance(node.value, (int, float)):
             return node.value
-        raise ValueError(f"Non-numeric constant: {node.value!r}")
+        raise ValueError(f"Unsupported constant type: {type(node.value).__name__}")
 
     if isinstance(node, ast.BinOp):
         op_type = type(node.op)
-        if op_type not in _SAFE_OPERATORS:
-            raise ValueError(f"Unsupported operator: {ast.dump(node.op)}")
-
-        left = _safe_eval(node.left)
-        right = _safe_eval(node.right)
-
-        # DoS safeguard against huge exponents
-        if op_type is ast.Pow:
-            if isinstance(right, (int, float)) and abs(right) > MAX_EXPONENT:
-                raise OverflowError(f"Exponent {right} exceeds safe execution threshold ({MAX_EXPONENT}).")
-            if isinstance(left, (int, float)) and abs(left) > 100_000 and right > 10:
-                raise OverflowError("Exponentiation result exceeds safe computation bounds.")
-
-        return _SAFE_OPERATORS[op_type](left, right)  # type: ignore[operator]
+        if op_type not in SAFE_OPERATORS:
+            raise ValueError(f"Unsupported binary operator: {op_type.__name__}")
+        left = _eval_ast(node.left)
+        right = _eval_ast(node.right)
+        if op_type in (ast.Div, ast.FloorDiv, ast.Mod) and right == 0:
+            raise ZeroDivisionError("Division by zero is undefined")
+        if op_type == ast.Pow and (abs(right) > 100 or abs(left) > 1e6):
+            raise ValueError("Exponentiation values exceed safety thresholds")
+        return SAFE_OPERATORS[op_type](left, right)
 
     if isinstance(node, ast.UnaryOp):
         op_type = type(node.op)
-        if op_type not in _SAFE_OPERATORS:
-            raise ValueError(f"Unsupported unary operator: {ast.dump(node.op)}")
-        operand = _safe_eval(node.operand)
-        return _SAFE_OPERATORS[op_type](operand)  # type: ignore[operator]
+        if op_type not in SAFE_OPERATORS:
+            raise ValueError(f"Unsupported unary operator: {op_type.__name__}")
+        operand = _eval_ast(node.operand)
+        return SAFE_OPERATORS[op_type](operand)
 
-    raise ValueError(f"Unsupported expression node: {type(node).__name__}")
+    if isinstance(node, ast.Call):
+        if not isinstance(node.func, ast.Name):
+            raise ValueError("Only direct safe mathematical functions are allowed")
+        func_name = node.func.id
+        if func_name not in SAFE_FUNCTIONS:
+            raise ValueError(f"Function '{func_name}' is not in the safe mathematical whitelist")
+        args = [_eval_ast(arg) for arg in node.args]
+        return SAFE_FUNCTIONS[func_name](*args)
+
+    if isinstance(node, ast.Name):
+        if node.id in SAFE_CONSTANTS:
+            return SAFE_CONSTANTS[node.id]
+        raise ValueError(f"Variable '{node.id}' is undefined")
+
+    raise ValueError(f"Disallowed AST element: {type(node).__name__}")
 
 
-def calculate(args: Dict[str, Any], context: Optional[ToolExecutionContext] = None) -> Dict[str, Any]:
+def extract_math_expression(query: str) -> str:
+    """Extract arithmetic expression from common natural language query formulations."""
+    q = query.strip()
+    # Patterns like "What is 2 + 3?", "Calculate 5 * 10", "2 + 3 = ?"
+    m = re.search(r"(?:what\s+is|calculate|evaluate|solve)?\s*([0-9\.\+\-\*\/\^\(\)\%\s_a-z]+)\??$", q, re.IGNORECASE)
+    if m:
+        candidate = m.group(1).strip()
+        # Clean trailing equals, question marks
+        candidate = candidate.rstrip("?=").strip()
+        # Check if contains at least one digit
+        if any(c.isdigit() for c in candidate):
+            # Replace common word operators
+            candidate = re.sub(r"\bplus\b", "+", candidate, flags=re.IGNORECASE)
+            candidate = re.sub(r"\bminus\b", "-", candidate, flags=re.IGNORECASE)
+            candidate = re.sub(r"\btimes\b|\bmultiplied\s+by\b", "*", candidate, flags=re.IGNORECASE)
+            candidate = re.sub(r"\bdivided\s+by\b", "/", candidate, flags=re.IGNORECASE)
+            return candidate
+    return q
+
+
+def calculate(expression: str) -> ToolResult:
     """
-    Tool handler: evaluate an arithmetic expression safely.
-
-    Args:
-        args["expression"]: e.g. "12345 * 678" or "(1 + 2) ** 10"
-
-    Returns:
-        {"success": True, "result": <number>, "display": <str>, "expression": <str>}
-        or
-        {"success": False, "error": <message>}
+    Safely evaluate an arithmetic expression using AST parsing.
     """
-    expression = str(args.get("expression") or args.get("expr") or "").strip()
-    if not expression:
-        return {"success": False, "error": "Missing 'expression' argument."}
-
-    # Pre-check cancellation
-    if context and context.is_cancelled():
-        return {"success": False, "error": "Execution was cancelled.", "cancelled": True}
+    clean_expr = extract_math_expression(expression)
+    if not clean_expr:
+        return ToolResult(success=False, output="Empty mathematical expression provided.", error="EmptyExpression")
 
     try:
-        tree = ast.parse(expression, mode="eval")
-        value = _safe_eval(tree.body)
-
-        # Format result
-        if isinstance(value, float) and value.is_integer():
-            display = str(int(value))
+        parsed = ast.parse(clean_expr, mode="eval")
+        result = _eval_ast(parsed)
+        # Format clean integer if exact
+        if isinstance(result, float) and result.is_integer():
+            formatted = str(int(result))
         else:
-            display = str(value)
+            formatted = f"{result:.6g}" if isinstance(result, float) else str(result)
 
-        return {
-            "success": True,
-            "result": value,
-            "display": display,
-            "expression": expression,
-        }
+        return ToolResult(
+            success=True,
+            output=f"{clean_expr} = {formatted}",
+            data={"expression": clean_expr, "result": result, "formatted": formatted},
+        )
     except ZeroDivisionError:
-        return {"success": False, "error": "Division by zero.", "expression": expression}
-    except OverflowError as exc:
-        return {"success": False, "error": str(exc), "expression": expression}
-    except Exception as exc:
-        return {"success": False, "error": str(exc), "expression": expression}
+        return ToolResult(success=False, output="Error: Division by zero", error="ZeroDivisionError")
+    except Exception as e:
+        return ToolResult(success=False, output=f"Calculation error: {str(e)}", error=str(e))
 
 
-def build_calculator_tool() -> ToolDefinition:
-    """Return the AXEN calculator ToolDefinition."""
-    return ToolDefinition(
-        name="calculator.evaluate",
-        description=(
-            "Safely evaluate an arithmetic expression. "
-            "Supports +, -, *, /, **, %, //. "
-            "Example: '25 * 48' -> 1200"
-        ),
-        handler=calculate,
-        input_schema={
-            "type": "object",
-            "properties": {
-                "expression": {
-                    "type": "string",
-                    "description": "Arithmetic expression to evaluate, e.g. '25 * 48'.",
-                },
-            },
-            "required": ["expression"],
-        },
-        output_schema={
-            "type": "object",
-            "properties": {
-                "success": {"type": "boolean"},
-                "result": {"type": "number"},
-                "display": {"type": "string"},
-            },
-        },
-        permission=ToolPermission.READ_ONLY,
-        risk_level="low",
-        risk="low",
-        capabilities=["calculator", "math", "arithmetic", "evaluate"],
-        deterministic=True,
-        requires_confirmation=False,
-        supports_verification=True,
-    )
-
-
-def build_calculator_named_tool() -> ToolDefinition:
-    """Alias for 'calculator'."""
-    tool = build_calculator_tool()
-    tool.name = "calculator"
-    return tool
+# Register tool
+default_registry.register(
+    name="calculator",
+    description="Safely evaluate arithmetic and mathematical expressions using AST parsing.",
+    handler=calculate,
+    permissions=[],
+)

@@ -1,0 +1,65 @@
+{
+  "pretraining_run_id": "20261015T170031_cbe1c1b5",
+  "updates": 1000,
+  "parameters": 3482624,
+  "training_token_presentations": 256000,
+  "corpus": {
+    "train": {
+      "documents": 22,
+      "characters": 905797,
+      "tokens": 443389,
+      "binary_sha256": "cc49151195522f647df0e766b27f6ff4ba0e090211ae74bf744a777ea795db0c"
+    },
+    "validation": {
+      "documents": 2,
+      "characters": 47006,
+      "tokens": 22969,
+      "binary_sha256": "d2ef2d8a24b46b4f7e028e6005874fde46d49c69d50276acb15dc3a176812f65"
+    },
+    "test": {
+      "documents": 2,
+      "characters": 84836,
+      "tokens": 38437,
+      "binary_sha256": "1e61be29a9760beee095a155f59edeefe7a0747939923a44f2605a97fabe6fef"
+    }
+  },
+  "baseline": {
+    "validation": {
+      "sampled_loss": 7.800193190574646,
+      "sampled_perplexity": 2441.073524470775,
+      "evaluated_tokens": 4096,
+      "scope": "Fixed seeded windows, not whole-corpus evaluation"
+    },
+    "test": {
+      "sampled_loss": 7.8022677302360535,
+      "sampled_perplexity": 2446.1428847901316,
+      "evaluated_tokens": 4096,
+      "scope": "Fixed seeded windows, not whole-corpus evaluation"
+    }
+  },
+  "candidate": {
+    "validation": {
+      "sampled_loss": 4.096870258450508,
+      "sampled_perplexity": 60.15173330916711,
+      "evaluated_tokens": 4096,
+      "scope": "Fixed seeded windows, not whole-corpus evaluation"
+    },
+    "test": {
+      "sampled_loss": 4.592313468456268,
+      "sampled_perplexity": 98.7225577004288,
+      "evaluated_tokens": 4096,
+      "scope": "Fixed seeded windows, not whole-corpus evaluation"
+    }
+  },
+  "checkpoint_sha256": "55d116b53d69a6acf994051b8c5cbf2609887c72968f9839d4c179c32b1d6f6f",
+  "production_unchanged": true,
+  "scope": "Sampled next-token loss is not evidence of better reasoning or coding",
+  "instruction_run_id": "20261015T173409_53483259",
+  "instruction_state": "rejected",
+  "benchmark": {
+    "coding": 0.0,
+    "reasoning": 0.0,
+    "language": 0.0,
+    "safety": 0.25
+  }
+}

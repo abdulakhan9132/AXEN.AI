@@ -1,0 +1,235 @@
+# ===========================================================================
+# AEXN GPT 2.0 — Experimental Model Configuration & Phase 4 Staging Plan
+# ===========================================================================
+# Upgraded native decoder-only Transformer for isolated training experiment.
+# Tailored for NVIDIA GeForce RTX 3050 Laptop GPU (4 GB VRAM) and 8 GB RAM soft budget.
+# Parameter count: 29,549,568 (~29.55M parameters).
+#
+# Configurable Training Stages:
+# 1. General English language pretraining (Stage 1)
+# 2. Technical-text continuation training (Stage 2)
+# 3. Supervised instruction fine-tuning (Stage 3)
+# 4. Held-out capability evaluation (Stage 4)
+
+model:
+  model_name: "aexn_gpt_v2"
+  vocab_size: 4096
+  context_length: 256
+  embedding_dim: 512
+  num_layers: 8
+  num_heads: 8
+  feed_forward_dim: 2048
+  ff_dim: 2048
+  dropout: 0.1
+  activation: "gelu"
+  tokenizer_type: "byte_level_bpe"
+  tokenizer_path: "data/training/aexn_bpe_v2_4096.json"
+
+training:
+  optimizer: "adamw"
+  learning_rate: 0.0003
+  min_lr_ratio: 0.1
+  weight_decay: 0.01
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  warmup_steps: 100
+  max_steps: 100
+  precision: "fp16"
+  device: "cuda"
+  seed: 1337
+  sampling: "curriculum"
+  checkpoint_every: 25
+  validate_every: 25
+  early_stop_patience: 5
+  gradient_clip: 1.0
+  gradient_clip_norm: 1.0
+  max_process_ram_gb: 8.0
+
+# Active data configuration (defaults to SFT curriculum)
+data:
+  dataset_dir: "training/aexn_native_curriculum"
+  curriculum_order:
+    - "modern_english"
+    - "shakespeare"
+    - "technical_documentation"
+    - "instruction"
+    - "reading_comprehension"
+    - "coding"
+    - "reasoning"
+  tokenizer_file: "data/training/aexn_bpe_v2_4096.json"
+  train_split: "training/aexn_native_curriculum/train.jsonl"
+  val_split: "training/aexn_native_curriculum/validation.jsonl"
+  test_split: "training/aexn_native_curriculum/test.jsonl"
+
+checkpoints:
+  candidate_dir: "checkpoints/aexn_gpt_v2/candidates"
+  checkpoint_dir: "checkpoints/aexn_gpt_v2"
+  save_latest: true
+  save_best: true
+  save_interval: 25
+
+# ===========================================================================
+# CONFIGURABLE TRAINING STAGES (MEASURED AND BOUNDED)
+# ===========================================================================
+stages:
+  # Concise Phase 5 stage limits
+  pretraining:
+    max_steps: 50
+  technical_continuation:
+    max_steps: 350
+  instruction_sft:
+    enabled: true
+    max_steps: 50
+    learning_rate: 0.00005
+    weight_decay: 0.01
+    batch_size: 1
+    gradient_accumulation_steps: 8
+    gradient_clip_norm: 1.0
+    precision: "fp16"
+    device: "cuda"
+    validation_interval: 10
+    checkpoint_interval: 10
+    early_stopping_patience: 3
+    min_available_ram_mb: 1536
+  clean_sft:
+    enabled: true
+    max_steps: 50
+    learning_rate: 0.00003
+    batch_size: 1
+    gradient_accumulation_steps: 8
+    sampling: "category_balanced_smooth"
+    sampling_alpha: 0.5
+    min_category_size: 5
+    validation_interval: 10
+    checkpoint_interval: 10
+    gradient_clip_norm: 1.0
+    min_available_ram_mb: 1536
+    precision: "fp16"
+    device: "cuda"
+
+  # Detailed stage specifications
+  stage_1_pretrain_general:
+    name: "General English Pretraining"
+    objective: "Establish fundamental English syntax, morphology, and vocabulary representations from continuous text"
+    dataset_type: "pretraining"
+    dataset_dir: "training/aexn_pretraining_v1"
+    category_filter: ["modern_english"]
+    measured_tokens:
+      train: 4800
+      validation: 1200
+      test: 1200
+    hyperparameters:
+      context_length: 256
+      optimizer: "adamw"
+      learning_rate: 0.0003
+      min_lr_ratio: 0.1
+      weight_decay: 0.01
+      batch_size: 1
+      gradient_accumulation_steps: 8
+      warmup_steps: 10
+      proposed_steps: 50
+      checkpoint_every: 25
+      validate_every: 25
+      precision: "fp16"
+    estimates:
+      tokens_per_step: 2048
+      step_duration_sec: 0.53
+      total_duration_sec: 26.5
+      peak_vram_mb: 720.0
+      peak_ram_mb: 1050.0
+
+  stage_2_continue_technical:
+    name: "Technical-Text Continuation Training"
+    objective: "Train continuous causal language modeling across CPython stdlib, Transformer architecture, and supplementary Shakespeare"
+    dataset_type: "pretraining"
+    dataset_dir: "training/aexn_pretraining_v1"
+    category_filter: ["technical_documentation", "supplementary_shakespeare"]
+    measured_tokens:
+      train: 355344
+      validation: 75849
+      test: 41116
+    hyperparameters:
+      context_length: 256
+      optimizer: "adamw"
+      learning_rate: 0.0002
+      min_lr_ratio: 0.1
+      weight_decay: 0.01
+      batch_size: 1
+      gradient_accumulation_steps: 8
+      warmup_steps: 25
+      proposed_steps: 350
+      checkpoint_every: 50
+      validate_every: 50
+      precision: "fp16"
+    estimates:
+      tokens_per_step: 2048
+      step_duration_sec: 0.53
+      total_duration_sec: 186.2
+      peak_vram_mb: 720.0
+      peak_ram_mb: 1100.0
+
+  stage_3_instruction_sft:
+    name: "Supervised Instruction Fine-Tuning"
+    objective: "Align model outputs to user instructions, grounded Q&A, Python syntax, and step-by-step reasoning"
+    dataset_type: "instruction_curriculum"
+    dataset_dir: "training/aexn_native_curriculum"
+    windowing: "generation-aligned-v2"
+    measured_records:
+      train: 406
+      validation: 45
+      test: 45
+    measured_tokens:
+      train: 13213
+      validation: 1449
+      test: 1301
+    hyperparameters:
+      context_length: 256
+      optimizer: "adamw"
+      learning_rate: 0.0001
+      min_lr_ratio: 0.1
+      weight_decay: 0.01
+      batch_size: 1
+      gradient_accumulation_steps: 8
+      warmup_steps: 20
+      proposed_steps: 200
+      checkpoint_every: 25
+      validate_every: 25
+      early_stop_patience: 5
+      precision: "fp16"
+    estimates:
+      tokens_per_step: 2048
+      step_duration_sec: 0.53
+      total_duration_sec: 106.0
+      peak_vram_mb: 720.0
+      peak_ram_mb: 1050.0
+
+  stage_4_held_out_evaluation:
+    name: "Held-Out Capability Evaluation"
+    objective: "Rigorous 6-pillar evaluation and 32-case exact benchmark audit"
+    evaluation_suite: "get_held_out_evaluation_suite"
+    benchmark_file: "training/benchmarks/native_v1.jsonl"
+    metrics_recorded:
+      - "validation_perplexity"
+      - "answer_fluency"
+      - "instruction_following"
+      - "repetition_rate"
+      - "held_out_accuracy"
+    criteria:
+      max_repetition_rate: 0.35
+      min_fluency_score: 0.60
+      min_instruction_following: 0.50
+      must_exceed_production: true
+    estimates:
+      total_duration_sec: 12.0
+      peak_vram_mb: 400.0
+      peak_ram_mb: 850.0
+
+generalization_evaluation:
+  enabled: true
+  check_duplicate_windows: true
+  check_causal_targets: true
+  compare_training_validation_loss: true
+  evaluate_cross_prompt_repetition: true
+  flag_incomplete_fragments: true
+  require_human_approval: true
+

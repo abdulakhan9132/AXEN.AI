@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "approved_by": "Abdullah Khan Suri",
+  "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\axen_native",
+  "hashes": {
+    "train": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+    "validation": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+    "test": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f"
+  },
+  "records": {
+    "train": 248,
+    "validation": 31,
+    "test": 31
+  }
+}

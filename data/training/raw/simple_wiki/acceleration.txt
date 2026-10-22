@@ -1,0 +1,310 @@
+Acceleration is a measure of how fast velocity changes. Acceleration is the change of velocity divided by the change of time. Acceleration is a vector, and therefore includes both a size and a direction. Acceleration is also a change in speed and direction. There is:
+Speed (a scalar quantity) (uses no direction)
+
+Distance is how far you traveled.
+Time is how long it took you to travel.
+Speed is how fast you are moving - Speed = Distance / Time
+Velocity (a vector quantity) (uses a direction)
+
+Displacement is how much your position has changed in what direction.
+Velocity is how quickly your position is changing and in what direction.
+Velocity = Displacement / Time
+The measurement of how fast acceleration changes is called jerk. 
+
+
+== Examples ==
+An object was moving north at 10 meters per second. The object speeds up and is now moving north at 17 meters per second. The object has accelerated.
+An apple is falling. It starts falling at 0 meters per second. At the end of the first second, the apple is moving at 9.8 meters per second. The apple has accelerated. At the end of the second second, the apple is moving down at 19.6 meters per second. The apple has accelerated again.
+Jane is walking east at 3 kilometers per hour. Jane's velocity does not change. Jane's acceleration is zero.
+Tom was walking east at 3 kilometers per hour. Tom turns and walks south at 3 kilometers per hour. Tom has had a nonzero acceleration.
+Sally was walking east at 3 kilometers per hour. Sally slows down. After, Sally walks east at 1.5 kilometers per hour. Sally has had a nonzero acceleration.
+Acceleration due to gravity
+
+
+== Finding acceleration ==
+Acceleration is the rate of change of the velocity of an object. Acceleration 
+  
+    
+      
+        
+          a
+        
+      
+    
+    {\displaystyle \mathbf {a} }
+  
+ can be found by using:
+
+  
+    
+      
+        
+          a
+        
+        =
+        
+          
+            
+              
+                
+                  v
+                  
+                    1
+                  
+                
+              
+              −
+              
+                
+                  v
+                  
+                    0
+                  
+                
+              
+            
+            
+              
+                t
+                
+                  1
+                
+              
+              −
+              
+                t
+                
+                  0
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle \mathbf {a} ={\mathbf {v_{1}} -\mathbf {v_{0}}  \over {t_{1}-t_{0}}}}
+  
+
+where
+
+  
+    
+      
+        
+          
+            v
+            
+              0
+            
+          
+        
+      
+    
+    {\displaystyle \mathbf {v_{0}} }
+  
+ Is the velocity at the start
+
+  
+    
+      
+        
+          
+            v
+            
+              1
+            
+          
+        
+      
+    
+    {\displaystyle \mathbf {v_{1}} }
+  
+ Is the velocity at the end
+
+  
+    
+      
+        
+          t
+          
+            0
+          
+        
+      
+    
+    {\displaystyle t_{0}}
+  
+ Is the time at the start
+
+  
+    
+      
+        
+          t
+          
+            1
+          
+        
+      
+    
+    {\displaystyle t_{1}}
+  
+ Is the time at the end
+Sometimes the change in velocity 
+  
+    
+      
+        
+          
+            v
+            
+              1
+            
+          
+        
+        −
+        
+          
+            v
+            
+              0
+            
+          
+        
+      
+    
+    {\displaystyle \mathbf {v_{1}} -\mathbf {v_{0}} }
+  
+ is written as Δ
+  
+    
+      
+        
+          v
+        
+      
+    
+    {\displaystyle \mathbf {v} }
+  
+. Sometimes the change in time 
+  
+    
+      
+        
+          
+            t
+            
+              1
+            
+          
+          −
+          
+            t
+            
+              0
+            
+          
+        
+      
+    
+    {\displaystyle {t_{1}-t_{0}}}
+  
+ is written as Δt.
+In difficult situations, the acceleration can be calculated using mathematics: in calculus, acceleration is the derivative of the velocity (concerning time),
+  
+    
+      
+        
+          a
+        
+        =
+        
+          
+            
+              
+                d
+              
+              
+                v
+              
+            
+            
+              
+                d
+              
+              t
+            
+          
+        
+      
+    
+    {\displaystyle \mathbf {a} ={\frac {\mathrm {d} \mathbf {v} }{\mathrm {d} t}}}
+  
+.
+
+
+=== Units of measurement ===
+Acceleration has its  units of measurement. For example, if velocity is measured in meters per second, and if time is measured in seconds, then acceleration is measured in meters per second squared  (m/s2).
+
+
+=== Other words ===
+Acceleration can be positive or negative. When the acceleration is negative (but the velocity does not change direction), it is sometimes called deceleration. For example, when a car brakes it decelerates. Physicists usually only use the word "acceleration".
+
+
+== Newton's second law of motion ==
+Newton's laws of motion are rules for how things move. These rules are called "laws of motion". Isaac Newton is the scientist who first wrote down the main laws of motion.
+According to Newton's Second Law of Motion, the force something needs to accelerate an object depends on the object's mass (the amount of "stuff" the object is made from or how "heavy" it is).
+The formula of Newton's Second Law of Motion is 
+  
+    
+      
+        
+          F
+        
+        =
+        m
+        
+          a
+        
+      
+    
+    {\displaystyle \mathbf {F} =m\mathbf {a} }
+  
+,
+where 
+  
+    
+      
+        
+          a
+        
+      
+    
+    {\displaystyle \mathbf {a} }
+  
+ is the acceleration, 
+  
+    
+      
+        
+          F
+        
+      
+    
+    {\displaystyle \mathbf {F} }
+  
+ is the force, and 
+  
+    
+      
+        m
+      
+    
+    {\displaystyle m}
+  
+ the mass. 
+This formula is very well-known, and it is very important in physics. Newton's Second Law of Motion, in short "Newton's Second Law", is often one of the first things that physics students learn.
+
+
+== Deceleration ==
+Deceleration is negative or backwards acceleration. This means that something slows down instead of speeding up. For example, when a car brakes, it is decelerating.

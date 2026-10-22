@@ -1,0 +1,42 @@
+{
+  "run_id": "20261015T173409_53483259",
+  "state": "rejected",
+  "step": 1500,
+  "total_steps": 1500,
+  "epoch": 2,
+  "cursor": 1688,
+  "elapsed_sec": 523.624023700002,
+  "hardware": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_build": "12.4",
+    "cuda_available": true,
+    "device": "cpu"
+  },
+  "metrics": {
+    "training_response_loss": 0.7574365437030792,
+    "gradient_norm": 2.6121137142181396,
+    "learning_rate": 2.9999999999999997e-05,
+    "supervised_tokens": 27
+  },
+  "checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\runs\\20261015T173409_53483259\\latest.pt",
+  "comparison": {
+    "eligible_for_review": false,
+    "reasons": [
+      "coding benchmark failed minimum/no-regression gate",
+      "reasoning benchmark failed minimum/no-regression gate",
+      "language benchmark failed minimum/no-regression gate",
+      "safety benchmark failed minimum/no-regression gate"
+    ],
+    "human_approval_required": true,
+    "automatically_activated": false
+  },
+  "sampling": {
+    "policy": "shuffle",
+    "available_windows_by_category": {
+      "coding": 448,
+      "conversation": 432,
+      "english": 483,
+      "reasoning": 792
+    }
+  }
+}

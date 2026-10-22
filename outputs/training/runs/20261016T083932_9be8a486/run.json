@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "windowing": "generation-aligned-v2",
+  "run_id": "20261016T083932_9be8a486",
+  "created_at": "2026-10-16T08:39:32.673140+00:00",
+  "training": {
+    "dataset_dir": "training/github_transformer_v1",
+    "base_checkpoint": "outputs/training/runs/20261015T173409_53483259/latest.pt",
+    "tokenizer": "data/shakespeare/aexn_bpe.json",
+    "benchmark": "training/native_broad_v2/benchmark.jsonl",
+    "approved_by": "User requested training from Someshdiwan/How-Transformer-LLMs-Work",
+    "epochs": 20,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "warmup_steps": 8,
+    "min_lr_ratio": 0.1,
+    "gradient_clip": 1.0,
+    "device": "cuda",
+    "cpu_threads": 1,
+    "precision": "fp16",
+    "context_length": 128,
+    "max_steps": 128,
+    "checkpoint_every": 16,
+    "seed": 1337,
+    "sampling": "shuffle",
+    "benchmark_tokens": 128
+  },
+  "dataset": {
+    "schema": 1,
+    "approved_by": "User requested training from Someshdiwan/How-Transformer-LLMs-Work",
+    "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\github_transformer_v1",
+    "hashes": {
+      "train": "2a45365ecbfc070dc9c2d5e475c5b2dd29ba80b7f8138b7d4c311a4bfc74dc11",
+      "validation": "2b93b0a2a03b9eb386eab5be44311cda4206a79491dac83d6e65a83441f6c526",
+      "test": "11b8840f35f599cb00b3b62aa90e24385e0bf93f91876bb5a1bcddfdf5013815"
+    },
+    "records": {
+      "train": 36,
+      "validation": 6,
+      "test": 6
+    }
+  },
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\runs\\20261015T173409_53483259\\latest.pt",
+  "base_checkpoint_sha256": "7a2fadf1917d6e57c45e76005171f55f49b65972c0170438d6e136e6ff3c1b38",
+  "tokenizer": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\data\\shakespeare\\aexn_bpe.json",
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "benchmark_sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481"
+}

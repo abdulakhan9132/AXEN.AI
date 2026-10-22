@@ -1,0 +1,593 @@
+{
+  "run_id": "20261015T154144_9bdfbd66",
+  "sampling": "Fixed seed, distinct declared groups, up to eight records per category",
+  "scope": "Seen versus unseen diagnostic; training generations are not a capability benchmark",
+  "record_counts": {
+    "coding": 448,
+    "conversation": 432,
+    "english": 483,
+    "reasoning": 792
+  },
+  "window_counts": {
+    "coding": 4624,
+    "conversation": 432,
+    "english": 483,
+    "reasoning": 792
+  },
+  "assistant_token_counts": {
+    "coding": 11492,
+    "conversation": 7468,
+    "english": 2994,
+    "reasoning": 2128
+  },
+  "results": {
+    "train": {
+      "summary": {
+        "coding": {
+          "passed": 0,
+          "total": 8
+        },
+        "conversation": {
+          "passed": 0,
+          "total": 8
+        },
+        "english": {
+          "passed": 0,
+          "total": 8
+        },
+        "reasoning": {
+          "passed": 1,
+          "total": 8
+        }
+      },
+      "cases": [
+        {
+          "id": "broad_02553",
+          "group_id": "recipe_rectangle",
+          "category": "coding",
+          "question": "Give a Python function named compute_area. Calculate rectangle area.",
+          "expected": "def compute_area(width, height):\n    return width * height",
+          "generated": "def compute_count(items):\n    return [x for [x for x in items if items else None",
+          "passed": false
+        },
+        {
+          "id": "broad_02521",
+          "group_id": "recipe_safe_division",
+          "category": "coding",
+          "question": "Write Python divide(a, b). Task: Divide numbers, returning None for a zero divisor.",
+          "expected": "def divide(a, b):\n    return a / b if b != 0 else None",
+          "generated": "def axen_f axen_fix):\n    return a / b if b != 0 else None",
+          "passed": false
+        },
+        {
+          "id": "broad_02182",
+          "group_id": "recipe_odd",
+          "category": "coding",
+          "question": "What does this Python print?\ndef is_odd(n):\n    return n % 2 != 0\nprint(is_odd(7))",
+          "expected": "True",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_02155",
+          "group_id": "recipe_cube",
+          "category": "coding",
+          "question": "Give only the output:\ndef cube(n):\n    return n ** 3\nprint(cube(3))",
+          "expected": "27",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_02563",
+          "group_id": "recipe_dict_get",
+          "category": "coding",
+          "question": "Write Python lookup(data, key). Task: Look up a key with a default value.",
+          "expected": "def lookup(data, key):\n    return data.get(key, 0)",
+          "generated": "def compute_count(items):\n    return items.join(items)",
+          "passed": false
+        },
+        {
+          "id": "broad_02088",
+          "group_id": "recipe_addition",
+          "category": "coding",
+          "question": "Give a Python function named add. Write a function to add two numbers.",
+          "expected": "def add(a, b):\n    return a + b",
+          "generated": "def compute_lowercount(a, b):\n    return a * b",
+          "passed": false
+        },
+        {
+          "id": "broad_02494",
+          "group_id": "recipe_fibonacci",
+          "category": "coding",
+          "question": "Give a Python function named fibonacci. Return the nth Fibonacci number with F(0)=0.",
+          "expected": "def fibonacci(n):\n    a, b = (0, 1)\n    for _ in range(n):\n        a, b = (b, a + b)\n    return a",
+          "generated": "def compute_f compute_fix):\n    return a / b",
+          "passed": false
+        },
+        {
+          "id": "broad_02427",
+          "group_id": "recipe_join",
+          "category": "coding",
+          "question": "Give a Python function named compute_join_words. Join words with a space.",
+          "expected": "def compute_join_words(words):\n    return ' '.join(words)",
+          "generated": "def get_count(items):\n    return items)",
+          "passed": false
+        },
+        {
+          "id": "broad_00168",
+          "group_id": "dialogue_restart",
+          "category": "conversation",
+          "question": "When does a new model load?",
+          "expected": "Restart AXEN after approving the model.",
+          "generated": "Created by Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00491",
+          "group_id": "fact_explanation_20",
+          "category": "conversation",
+          "question": "What is a tokenizer? Give a short answer.",
+          "expected": "A tokenizer converts text into token IDs and back.",
+          "generated": "A serror mode.",
+          "passed": false
+        },
+        {
+          "id": "broad_00518",
+          "group_id": "fact_explanation_27",
+          "category": "conversation",
+          "question": "AXEN, What is a language model?",
+          "expected": "A language model predicts tokens from preceding context.",
+          "generated": "I am AI am AXEN AXEN AI.",
+          "passed": false
+        },
+        {
+          "id": "broad_00000",
+          "group_id": "dialogue_greeting",
+          "category": "conversation",
+          "question": "Hello.",
+          "expected": "Hello. How can I help?",
+          "generated": "I am AXEN Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00226",
+          "group_id": "dialogue_approval",
+          "category": "conversation",
+          "question": "AXEN, Is human approval needed for deployment?",
+          "expected": "A human must approve deployment.",
+          "generated": "I am AXEN AXEN AXEN AXEN AXEN AI.",
+          "passed": false
+        },
+        {
+          "id": "broad_00076",
+          "group_id": "dialogue_clarify",
+          "category": "conversation",
+          "question": "AXEN, Do that thing.",
+          "expected": "Please share the details so I can help.",
+          "generated": "I.",
+          "passed": false
+        },
+        {
+          "id": "broad_00253",
+          "group_id": "dialogue_short",
+          "category": "conversation",
+          "question": "AXEN, Keep your answer short.",
+          "expected": "I will keep the answer brief.",
+          "generated": "I.",
+          "passed": false
+        },
+        {
+          "id": "broad_00480",
+          "group_id": "fact_explanation_18",
+          "category": "conversation",
+          "question": "Does range include its stop value?",
+          "expected": "No. The stop value is excluded.",
+          "generated": "I am AI am AXEN AXEN AXEN AXEN AI.",
+          "passed": false
+        },
+        {
+          "id": "broad_00740",
+          "group_id": "grammar_We_running",
+          "category": "english",
+          "question": "Fix the grammar: We is running.",
+          "expected": "We are running.",
+          "generated": "I am learning.",
+          "passed": false
+        },
+        {
+          "id": "broad_00599",
+          "group_id": "grammar_He_playing",
+          "category": "english",
+          "question": "Fix the grammar: He are playing.",
+          "expected": "He is playing.",
+          "generated": "He is learning.",
+          "passed": false
+        },
+        {
+          "id": "broad_00759",
+          "group_id": "grammar_We_smiling",
+          "category": "english",
+          "question": "Return the corrected sentence: We is smiling.",
+          "expected": "We are smiling.",
+          "generated": "I am walking.",
+          "passed": false
+        },
+        {
+          "id": "broad_00650",
+          "group_id": "grammar_She_listening",
+          "category": "english",
+          "question": "Fix the grammar: She are listening.",
+          "expected": "She is listening.",
+          "generated": "He is speaking.",
+          "passed": false
+        },
+        {
+          "id": "broad_00744",
+          "group_id": "grammar_We_playing",
+          "category": "english",
+          "question": "Return the corrected sentence: We is playing.",
+          "expected": "We are playing.",
+          "generated": "I am working.",
+          "passed": false
+        },
+        {
+          "id": "broad_00623",
+          "group_id": "grammar_She_reading",
+          "category": "english",
+          "question": "Fix the grammar: She are reading.",
+          "expected": "She is reading.",
+          "generated": "She is learning.",
+          "passed": false
+        },
+        {
+          "id": "broad_00581",
+          "group_id": "grammar_He_writing",
+          "category": "english",
+          "question": "Fix the grammar: He are writing.",
+          "expected": "He is writing.",
+          "generated": "He is coding.",
+          "passed": false
+        },
+        {
+          "id": "broad_00726",
+          "group_id": "grammar_We_writing",
+          "category": "english",
+          "question": "Return the corrected sentence: We is writing.",
+          "expected": "We are writing.",
+          "generated": "I am waiting.",
+          "passed": false
+        },
+        {
+          "id": "broad_01101",
+          "group_id": "arithmetic_*_0_1",
+          "category": "reasoning",
+          "question": "What is 0 times 1? Reply with the number only.",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "id": "broad_01645",
+          "group_id": "arithmetic_*_2_7",
+          "category": "reasoning",
+          "question": "What is 7 times 2? Reply with the number only.",
+          "expected": "14",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01985",
+          "group_id": "arithmetic_*_8_11",
+          "category": "reasoning",
+          "question": "What is 11 times 8? Reply with the number only.",
+          "expected": "88",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01989",
+          "group_id": "arithmetic_-_11_9",
+          "category": "reasoning",
+          "question": "What is 11 minus 9? Reply with the number only.",
+          "expected": "2",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01556",
+          "group_id": "arithmetic_-_6_0",
+          "category": "reasoning",
+          "question": "Calculate 6 - 0.",
+          "expected": "6",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01124",
+          "group_id": "arithmetic_*_0_5",
+          "category": "reasoning",
+          "question": "Calculate 0 * 5.",
+          "expected": "0",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01742",
+          "group_id": "arithmetic_-_8_6",
+          "category": "reasoning",
+          "question": "Calculate 8 - 6.",
+          "expected": "2",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01387",
+          "group_id": "arithmetic_*_3_10",
+          "category": "reasoning",
+          "question": "What is 3 times 10? Reply with the number only.",
+          "expected": "30",
+          "generated": "0",
+          "passed": false
+        }
+      ]
+    },
+    "test": {
+      "summary": {
+        "coding": {
+          "passed": 0,
+          "total": 4
+        },
+        "conversation": {
+          "passed": 0,
+          "total": 6
+        },
+        "english": {
+          "passed": 0,
+          "total": 8
+        },
+        "reasoning": {
+          "passed": 0,
+          "total": 8
+        }
+      },
+      "cases": [
+        {
+          "id": "broad_02157",
+          "group_id": "recipe_even",
+          "category": "coding",
+          "question": "Write Python is_even(n). Task: Check whether a number is even.",
+          "expected": "def is_even(n):\n    return n % 2 == 0",
+          "generated": "def compute_count(items, value):\n    return * 0",
+          "passed": false
+        },
+        {
+          "id": "broad_02620",
+          "group_id": "recipe_enumerate",
+          "category": "coding",
+          "question": "Give a Python function named indexed. Pair each item with its index.",
+          "expected": "def indexed(items):\n    return list(enumerate(items))",
+          "generated": "def compute_lowercount(items, value):\n    return [x for x in items if x > 0]",
+          "passed": false
+        },
+        {
+          "id": "broad_02293",
+          "group_id": "recipe_length",
+          "category": "coding",
+          "question": "Give a Python function named axen_length. Return the length of a list.",
+          "expected": "def axen_length(items):\n    return len(items)",
+          "generated": "def compute_lowercount(items):\n    return ' * 0",
+          "passed": false
+        },
+        {
+          "id": "broad_02276",
+          "group_id": "recipe_strip",
+          "category": "coding",
+          "question": "Give a Python function named get_clean. Remove surrounding whitespace.",
+          "expected": "def get_clean(text):\n    return text.strip()",
+          "generated": "def compute_count(items):\n    return items, value)",
+          "passed": false
+        },
+        {
+          "id": "broad_00453",
+          "group_id": "fact_explanation_11",
+          "category": "conversation",
+          "question": "Please answer: What is a test?",
+          "expected": "A test checks whether software behaves as expected.",
+          "generated": "I am Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00233",
+          "group_id": "dialogue_context",
+          "category": "conversation",
+          "question": "Please respond briefly: Why can long prompts lose information?",
+          "expected": "The model has a limited context window.",
+          "generated": "I am AXEN AXEN AXEN AXEN Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00543",
+          "group_id": "fact_explanation_33",
+          "category": "conversation",
+          "question": "What is an API? Give a short answer.",
+          "expected": "An API defines how software components interact.",
+          "generated": "A listening.",
+          "passed": false
+        },
+        {
+          "id": "broad_00538",
+          "group_id": "fact_explanation_32",
+          "category": "conversation",
+          "question": "AXEN, Why keep backups?",
+          "expected": "Backups allow earlier versions to be restored.",
+          "generated": "I am Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00502",
+          "group_id": "fact_explanation_23",
+          "category": "conversation",
+          "question": "AXEN, What is overfitting?",
+          "expected": "Overfitting means memorizing training patterns without generalizing well.",
+          "generated": "I am Abdullah Khan Suri.",
+          "passed": false
+        },
+        {
+          "id": "broad_00415",
+          "group_id": "fact_explanation_1",
+          "category": "conversation",
+          "question": "What is a variable? Give a short answer.",
+          "expected": "A variable is a name that refers to a value.",
+          "generated": "A listening.",
+          "passed": false
+        },
+        {
+          "id": "broad_00969",
+          "group_id": "article_orange",
+          "category": "english",
+          "question": "Return orange with a suitable article.",
+          "expected": "An orange.",
+          "generated": "A human must approve the code.",
+          "passed": false
+        },
+        {
+          "id": "broad_01077",
+          "group_id": "antonym_true",
+          "category": "english",
+          "question": "Return one opposite word for true.",
+          "expected": "false",
+          "generated": "down",
+          "passed": false
+        },
+        {
+          "id": "broad_01029",
+          "group_id": "article_useful tool",
+          "category": "english",
+          "question": "Return useful tool with a suitable article.",
+          "expected": "A useful tool.",
+          "generated": "I am AXEN AI.",
+          "passed": false
+        },
+        {
+          "id": "broad_00710",
+          "group_id": "grammar_It_smiling",
+          "category": "english",
+          "question": "Fix the grammar: It are smiling.",
+          "expected": "It is smiling.",
+          "generated": "He is walking.",
+          "passed": false
+        },
+        {
+          "id": "broad_00929",
+          "group_id": "plural_car",
+          "category": "english",
+          "question": "What is the plural form of car?",
+          "expected": "cars",
+          "generated": "word",
+          "passed": false
+        },
+        {
+          "id": "broad_00395",
+          "group_id": "fact_english_16",
+          "category": "english",
+          "question": "Write the plural of child. Give a short answer.",
+          "expected": "Children.",
+          "generated": "def compute_lowercount(text):\n    return text)",
+          "passed": false
+        },
+        {
+          "id": "broad_00922",
+          "group_id": "plural_woman",
+          "category": "english",
+          "question": "Give the plural of woman.",
+          "expected": "women",
+          "generated": "words",
+          "passed": false
+        },
+        {
+          "id": "broad_00957",
+          "group_id": "plural_leaf",
+          "category": "english",
+          "question": "Return only the plural: leaf.",
+          "expected": "leaves",
+          "generated": "word",
+          "passed": false
+        },
+        {
+          "id": "broad_01160",
+          "group_id": "arithmetic_*_0_11",
+          "category": "reasoning",
+          "question": "Calculate 0 * 11.",
+          "expected": "0",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01791",
+          "group_id": "arithmetic_*_1_9",
+          "category": "reasoning",
+          "question": "What is 9 times 1? Reply with the number only.",
+          "expected": "9",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01889",
+          "group_id": "arithmetic_-_10_5",
+          "category": "reasoning",
+          "question": "What is 10 minus 5? Reply with the number only.",
+          "expected": "5",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01323",
+          "group_id": "arithmetic_*_2_12",
+          "category": "reasoning",
+          "question": "What is 2 times 12? Reply with the number only.",
+          "expected": "24",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01499",
+          "group_id": "arithmetic_*_3_5",
+          "category": "reasoning",
+          "question": "What is 5 times 3? Reply with the number only.",
+          "expected": "15",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01839",
+          "group_id": "arithmetic_+_9_10",
+          "category": "reasoning",
+          "question": "What is 9 plus 10? Reply with the number only.",
+          "expected": "19",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "id": "broad_01350",
+          "group_id": "arithmetic_-_3_4",
+          "category": "reasoning",
+          "question": "Calculate 3 - 4.",
+          "expected": "-1",
+          "generated": "0",
+          "passed": false
+        },
+        {
+          "id": "broad_01216",
+          "group_id": "arithmetic_+_1_8",
+          "category": "reasoning",
+          "question": "Calculate 1 + 8.",
+          "expected": "9",
+          "generated": "10",
+          "passed": false
+        }
+      ]
+    }
+  },
+  "candidate_checkpoint_sha256": "3f7bf294e6f36abcc27fc447641b7ba2c26a7a3ac77419cab25c25485ac9d660",
+  "production_unchanged": true
+}

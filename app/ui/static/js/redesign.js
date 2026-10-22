@@ -137,7 +137,7 @@
       if (!response.ok) return;
       const status = await response.json();
       const tools = (status.tools || []).map(tool => typeof tool === 'string' ? tool : tool.name || '');
-      const patterns = {math: /math/, calculator: /calculator/, code: /python|code/, memory: /memory/, image: /image/};
+      const patterns = {math: /math/, calculator: /calculator/, code: /python|code/, memory: /memory/, image: /image/, web: /^web\./};
       document.querySelectorAll('[data-capability]').forEach(node => {
         const available = tools.some(tool => patterns[node.dataset.capability].test(tool));
         node.textContent = available ? 'Available' : 'Not reported';

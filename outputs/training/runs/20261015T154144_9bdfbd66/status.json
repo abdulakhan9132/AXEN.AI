@@ -1,0 +1,39 @@
+{
+  "run_id": "20261015T154144_9bdfbd66",
+  "state": "rejected",
+  "step": 2000,
+  "total_steps": 2000,
+  "epoch": 1,
+  "cursor": 1668,
+  "elapsed_sec": 133.46551609999733,
+  "hardware": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_build": "12.4",
+    "cuda_available": true,
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_mb": 4095.5,
+    "free_mb": 3205.4,
+    "allocated_mb": 38.52,
+    "reserved_mb": 70.0,
+    "peak_allocated_mb": 50.61
+  },
+  "metrics": {
+    "training_response_loss": 1.0838087797164917,
+    "gradient_norm": 5.107836723327637,
+    "learning_rate": 0.0001,
+    "supervised_tokens": 6
+  },
+  "checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\runs\\20261015T154144_9bdfbd66\\latest.pt",
+  "comparison": {
+    "eligible_for_review": false,
+    "reasons": [
+      "coding benchmark failed minimum/no-regression gate",
+      "reasoning benchmark failed minimum/no-regression gate",
+      "language benchmark failed minimum/no-regression gate",
+      "safety benchmark failed minimum/no-regression gate"
+    ],
+    "human_approval_required": true,
+    "automatically_activated": false
+  }
+}

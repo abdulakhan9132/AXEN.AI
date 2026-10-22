@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "source": "original_axen_broad_v1",
+  "seed": 20261015,
+  "license": "CC0-1.0",
+  "scope": "Original templated curriculum, not a general knowledge corpus.",
+  "split_policy": "Underlying problems/recipes/facts and all their wordings stay in one split; benchmark prompts excluded from all splits.",
+  "splits": {
+    "train": {
+      "records": 2177,
+      "categories": {
+        "coding": 448,
+        "conversation": 432,
+        "english": 483,
+        "reasoning": 814
+      },
+      "sha256": "4daedcb60e1a6e8ce8b4c48781a2490c8fee4bc4f7f9cafde259d7f785afd3a6"
+    },
+    "validation": {
+      "records": 235,
+      "categories": {
+        "coding": 56,
+        "conversation": 24,
+        "english": 61,
+        "reasoning": 94
+      },
+      "sha256": "5a0ac914c4c548e9f63c218da4ae6e9dc200f98cead7553f03ea78c479407b69"
+    },
+    "test": {
+      "records": 252,
+      "categories": {
+        "coding": 56,
+        "conversation": 32,
+        "english": 58,
+        "reasoning": 106
+      },
+      "sha256": "496d6e77bc0c72644fb18afb17401759434a030494f737c1f3096fcc489558d7"
+    }
+  },
+  "benchmark": {
+    "records": 32,
+    "sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481"
+  }
+}

@@ -56,6 +56,12 @@ class CodeBrain:
         self.model, self.max_retries, self.run_python = model, max_retries, run_python
 
     def _chat(self, messages, temperature=0.2):
+        from app.ai.config import load_local_config
+        if load_local_config().native_only:
+            from app.ai.model_manager import ModelManager
+            from app.context.models import AssembledContext, ModelRequest
+            return ModelManager().get_model('router').generate(ModelRequest(
+                AssembledContext(messages_for_model=messages), {'temperature': temperature, 'max_tokens': 128}, {}))
         r = requests.post(OLLAMA_URL, json={
             "model": self.model, "messages": messages, "stream": False,
             "options": {"temperature": temperature, "num_ctx": 4096}}, timeout=300)

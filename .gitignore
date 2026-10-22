@@ -22,3 +22,13 @@ training/axen-coder-outputs/
 training/axen-coder-gguf/
 knowledge/chroma_db/
 axen-coder/
+
+# Large redundant chunks and scratch
+*_causal_chunks.jsonl
+*.vsix
+scratch/
+.backups/
+checkpoint_step_*.pt
+candidate_step_*.pt
+outputs/images/
+

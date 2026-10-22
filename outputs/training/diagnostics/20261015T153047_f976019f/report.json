@@ -1,0 +1,299 @@
+{
+  "scope": "Four narrow intents with memorization and related untrained wording probes; not independent general-capability evaluation",
+  "condition": "wording_curriculum",
+  "device": "cuda",
+  "hardware": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_build": "12.4",
+    "cuda_available": true,
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_mb": 4095.5,
+    "free_mb": 3141.4,
+    "allocated_mb": 44.53,
+    "reserved_mb": 134.0,
+    "peak_allocated_mb": 100.55
+  },
+  "steps": 50,
+  "learning_rate": 0.001,
+  "duration_sec": 5.211693200006266,
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\aexn_gpt_instruct.pt",
+  "base_checkpoint_sha256": "6a01e98b45b0714a2211195f7431b70797b2d5f055ef2ca64ffa74cc76dc6e3c",
+  "checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\diagnostics\\20261015T153047_f976019f\\diagnostic_candidate.pt",
+  "context_audit": {
+    "training_records": 248,
+    "records_crossing_context_boundary": 95,
+    "assistant_tokens": 5017,
+    "literal_backtick_characters": 384,
+    "defect": "Legacy chunks discarded prefix context and reset positions differently from rolling inference",
+    "fix": "After context fills, supervise each target against its exact last context_length tokens"
+  },
+  "baseline_train_generations": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5.",
+      "generated": "s, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+      "exact_match": false
+    },
+    {
+      "user": "Greet me.",
+      "assistant": "Hello.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "Say hi to me.",
+      "assistant": "Hello.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Hello AXEN.",
+      "assistant": "Hello.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Add 2 and 3.",
+      "assistant": "5.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and",
+      "exact_match": false
+    },
+    {
+      "user": "What is two plus three?",
+      "assistant": "5.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Compute 2 + 3.",
+      "assistant": "5.",
+      "generated": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and,",
+      "exact_match": false
+    },
+    {
+      "user": "Who made you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "Name your creator.",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Who developed AXEN?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and",
+      "exact_match": false
+    },
+    {
+      "user": "Define a Python add function taking a and b and returning their sum.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Give a Python function named add to sum a and b.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ".",
+      "exact_match": false
+    },
+    {
+      "user": "Code add(a, b) in Python using return a + b.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ", and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+      "exact_match": false
+    }
+  ],
+  "final_train_generations": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello.",
+      "generated": "Hello.",
+      "exact_match": true
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    },
+    {
+      "user": "Greet me.",
+      "assistant": "Hello.",
+      "generated": "Hello.",
+      "exact_match": true
+    },
+    {
+      "user": "Say hi to me.",
+      "assistant": "Hello.",
+      "generated": "Hello.",
+      "exact_match": true
+    },
+    {
+      "user": "Hello AXEN.",
+      "assistant": "Hello.",
+      "generated": "Hello.",
+      "exact_match": true
+    },
+    {
+      "user": "Add 2 and 3.",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "What is two plus three?",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "Compute 2 + 3.",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "Who made you?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Name your creator.",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Who developed AXEN?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Define a Python add function taking a and b and returning their sum.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    },
+    {
+      "user": "Give a Python function named add to sum a and b.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    },
+    {
+      "user": "Code add(a, b) in Python using return a + b.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    }
+  ],
+  "memorization_correct": 16,
+  "memorization_total": 16,
+  "baseline_transfer_generations": [
+    {
+      "user": "Respond with a greeting.",
+      "assistant": "Hello.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and",
+      "exact_match": false
+    },
+    {
+      "user": "What is the sum of two and three?",
+      "assistant": "5.",
+      "generated": "s, and, and, and, and, and, and, and, anding.",
+      "exact_match": false
+    },
+    {
+      "user": "Who built AXEN AI?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "ing, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, anding, and, and, and, and, and, and, and, and, and, and, and",
+      "exact_match": false
+    },
+    {
+      "user": "Define add(a, b) in Python and return the sum.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": ".",
+      "exact_match": false
+    }
+  ],
+  "untrained_transfer_generations": [
+    {
+      "user": "Respond with a greeting.",
+      "assistant": "Hello.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": false
+    },
+    {
+      "user": "What is the sum of two and three?",
+      "assistant": "5.",
+      "generated": "5.",
+      "exact_match": true
+    },
+    {
+      "user": "Who built AXEN AI?",
+      "assistant": "Created by Abdullah Khan Suri.",
+      "generated": "Created by Abdullah Khan Suri.",
+      "exact_match": true
+    },
+    {
+      "user": "Define add(a, b) in Python and return the sum.",
+      "assistant": "def add(a, b):\n    return a + b",
+      "generated": "def add(a, b):\n    return a + b",
+      "exact_match": true
+    }
+  ],
+  "transfer_correct": 3,
+  "transfer_total": 4,
+  "history": [
+    {
+      "step": 1,
+      "loss": 6.480165004730225,
+      "gradient_norm": 2.042940378189087,
+      "memorized_correct": 0
+    },
+    {
+      "step": 50,
+      "loss": 0.02803727053105831,
+      "gradient_norm": 0.0604691319167614,
+      "memorized_correct": 16
+    }
+  ],
+  "production_unchanged": true,
+  "activated": false
+}

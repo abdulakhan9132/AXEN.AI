@@ -27,15 +27,19 @@ class ModelManager:
     def __init__(self, preferred_model: Optional[str] = None, config_path: str = "configs/axen_local.yaml"):
         self.config: LocalAIConfig = load_local_config(config_path)
         self.preferred_model = preferred_model or os.getenv("LOCAL_MODEL_NAME", "router")
+        if self.config.native_only and self.preferred_model not in ('router','own_brain','axen_own_brain','aexn_gpt_1.0','aexn-gpt-1.0','aexn_gpt','custom_gpt'):
+            self.preferred_model = 'router'
         self.active_model_name = self.preferred_model
         self._models: Dict[str, AIModel] = {}
         self._health_cache: Dict[str, tuple[float, bool]] = {}
 
     def get_model(self, model_name: Optional[str] = None) -> AIModel:
         name = (model_name or self.active_model_name).lower()
+        if self.config.native_only and name not in ('router','own_brain','axen_own_brain','aexn_gpt_1.0','aexn-gpt-1.0','aexn_gpt','custom_gpt'):
+            raise ValueError('AXEN is configured for its own trained models only. External providers are disabled.')
         if name not in self._models:
             if name == "router":
-                self._models[name] = ModelRouter(provider_resolver=self.get_model)
+                self._models[name] = ModelRouter(provider_resolver=self.get_model, native_only=self.config.native_only)
             elif name in ("own_brain", "axen_own_brain"):
                 self._models[name] = AxenOwnBrainProvider()
             elif name in ("aexn_gpt_1.0", "aexn-gpt-1.0", "aexn_gpt", "custom_gpt"):
@@ -53,6 +57,7 @@ class ModelManager:
     def switch_model(self, model_name: str) -> bool:
         """Switch the active generation model."""
         clean_name = model_name.strip().lower()
+        _ = self.get_model(clean_name)
         self.active_model_name = clean_name
         self.preferred_model = clean_name
         # Pre-instantiate to warm up adapter
@@ -73,6 +78,12 @@ class ModelManager:
 
     def list_models(self) -> List[Dict[str, Any]]:
         """Return full catalog of detected and available models."""
+        if self.config.native_only:
+            return [{'id': identifier, 'name': title, 'provider': 'aexn_native_bpe', 'type': 'local',
+                'context_length': 64, 'status': 'active' if self.active_model_name == identifier else 'ready',
+                'available': self.health_check(identifier),
+                'description': 'Custom experimental AEXN GPT checkpoint. General reasoning and code quality are not established.'}
+                for identifier,title in [('router','AXEN Native Router'),('aexn_gpt_1.0','AEXN GPT 1.0')]]
         models = [
             {
                 "id": "router",
@@ -142,9 +153,25 @@ class ModelManager:
         return {m["id"]: m["name"] for m in catalog if m.get("available")}
 
     def unavailable_message(self) -> str:
+        if self.config.native_only:
+            return 'AXEN custom model is unavailable. Restore or train the AEXN GPT checkpoint and tokenizer.'
         if self.active_model_name in ("own_brain", "router"):
             return "AXEN Own Brain is unavailable. Start it with `node server.js` or switch to local Ollama."
         return (
             f"Model '{self.active_model_name}' is currently unavailable. "
             "Please ensure Ollama is running (`ollama serve`), or choose another local model."
         )
+
+    def get_diagnostic_info(self) -> Dict[str, Any]:
+        """Expose active provider and checkpoint info for diagnostics (hides internal paths)."""
+        model = self.get_model()
+        native = getattr(model, "_native", model)
+        ckpt_name = None
+        if hasattr(native, "resolved_checkpoint") and native.resolved_checkpoint:
+            ckpt_name = native.resolved_checkpoint.name
+        return {
+            "active_model": self.active_model_name,
+            "native_only": self.config.native_only,
+            "checkpoint_name": ckpt_name,
+            "health": self.health_check(),
+        }

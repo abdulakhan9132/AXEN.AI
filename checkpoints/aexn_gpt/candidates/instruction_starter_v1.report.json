@@ -1,0 +1,73 @@
+{
+  "epochs": 3,
+  "optimizer_updates": 237,
+  "seed": 1337,
+  "duration_sec": 12.28,
+  "device": "cpu",
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\aexn_gpt_instruct.pt",
+  "base_checkpoint_sha256": "6a01e98b45b0714a2211195f7431b70797b2d5f055ef2ca64ffa74cc76dc6e3c",
+  "candidate_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\checkpoints\\aexn_gpt\\candidates\\instruction_starter_v1.pt",
+  "candidate_checkpoint_sha256": "a4859dfe2558897309108ef9ce5538a366f26fa4cf5736e8ca920a6230e35a48",
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "dataset_hashes": {
+    "train": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+    "validation": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+    "test": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f"
+  },
+  "records": {
+    "train": 248,
+    "validation": 31,
+    "test": 31
+  },
+  "windows": {
+    "train": 314,
+    "validation": 39,
+    "test": 39
+  },
+  "baseline_response_loss": {
+    "validation": 7.500426421294341,
+    "test": 7.341195806838174
+  },
+  "candidate_response_loss": {
+    "validation": 5.231876334628543,
+    "test": 5.204239549709641
+  },
+  "loss_improved_on_both_splits": true,
+  "general_coding_ability_verified": false,
+  "activated": false,
+  "scope": "Teacher-forced assistant-token loss only; generated code was not executed.",
+  "history": [
+    {
+      "epoch": 1,
+      "updates": 79,
+      "mean_training_response_loss": 6.876970713651633
+    },
+    {
+      "epoch": 2,
+      "updates": 158,
+      "mean_training_response_loss": 5.943365730816805
+    },
+    {
+      "epoch": 3,
+      "updates": 237,
+      "mean_training_response_loss": 5.355861500848698
+    }
+  ],
+  "generation_samples": [
+    {
+      "user": "Return the smaller of two numbers.",
+      "expected": "```python\ndef smaller(a, b):\n    return min(a, b)\n\nprint(smaller(4, 9))\n```",
+      "generated": ""
+    },
+    {
+      "user": "Correct: she are learning",
+      "expected": "She is learning.",
+      "generated": "`````"
+    },
+    {
+      "user": "What is a commit?",
+      "expected": "A commit records a snapshot of tracked changes.",
+      "generated": "````````"
+    }
+  ]
+}

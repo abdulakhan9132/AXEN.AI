@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="/static/css/evolution.css?v=1" />
   <link rel="stylesheet" href="/static/css/autonomy.css?v=3" />
   <link rel="stylesheet" href="/static/vendor/katex/katex.min.css" />
-  <link rel="stylesheet" href="/static/css/redesign.css?v=4" />
+  <link rel="stylesheet" href="/static/css/redesign.css?v=5" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'><rect x='0' y='14' width='14' height='14' rx='3' fill='%23F05A28'/><rect x='12' y='0' width='20' height='20' rx='4' fill='%23000000'/><rect x='12' y='20' width='8' height='8' rx='2' fill='%23000000'/></svg>" />
 <script>document.documentElement.dataset.theme = localStorage.getItem('aexn_theme') || 'light';</script>
 </head>
@@ -419,7 +419,7 @@
           
           <div class="welcome-kicker">LOCAL INTELLIGENCE. LIMITLESS IDEAS.</div>
           <h1 class="welcome-heading">What would you like to work on today?</h1>
-          <p class="welcome-subtitle">A space to think, create, and make things happen.</p>
+          <p class="welcome-subtitle">A space to think, create, and make things happen. Created by Abdullah Khan Suri.</p>
           <div id="welcome-composer-slot"></div>
           <div class="suggestion-chips" aria-label="Quick prompts">
             <button data-prompt="Generate an image of "><svg class="i" width="18" height="18" aria-hidden="true"><use href="#aexn-icon-img"/></svg>Create image</button>
@@ -528,7 +528,7 @@
 
     <aside class="info-panel" aria-label="Workspace information">
       <section class="info-card"><h3>Local model</h3><p id="info-model-name">Local runtime</p><p id="info-runtime-status">Checking local runtime…</p></section>
-      <section class="info-card"><h3>Capabilities</h3><div class="capability-row">Math Solver <span data-capability="math">Checking…</span></div><div class="capability-row">Calculator <span data-capability="calculator">Checking…</span></div><div class="capability-row">Code runner <span data-capability="code">Checking…</span></div><div class="capability-row">Memory <span data-capability="memory">Checking…</span></div><div class="capability-row">Image generation <span data-capability="image">Checking…</span></div></section>
+      <section class="info-card"><h3>Capabilities</h3><div class="capability-row">Math Solver <span data-capability="math">Checking…</span></div><div class="capability-row">Calculator <span data-capability="calculator">Checking…</span></div><div class="capability-row">Code runner <span data-capability="code">Checking…</span></div><div class="capability-row">Memory <span data-capability="memory">Checking…</span></div><div class="capability-row">Web browsing <span data-capability="web">Checking…</span></div><div class="capability-row">Image generation <span data-capability="image">Checking…</span></div></section>
       <section class="info-card"><h3>Your activity</h3><div class="info-stat">Conversations <b id="info-chat-count">—</b></div><div class="info-stat">Messages <b id="info-message-count">—</b></div><div class="info-stat">Verified answers <b id="info-verified-count">—</b></div></section>
     </aside>
 
@@ -602,10 +602,12 @@
   <!-- Scripts: 100% offline Markdown parser + App Logic -->
   <script src="/static/vendor/katex/katex.min.js"></script>
   <script src="/static/js/math-renderer.js?v=2"></script>
-  <script src="/static/js/markdown.js?v=9"></script>
+  <script src="/static/js/markdown.js?v=11"></script>
+  <script src="/static/js/code-runner.js?v=2"></script>
   <script src="/static/js/evolution.js?v=1"></script>
-  <script src="/static/js/autonomy.js?v=4"></script>
-  <script src="/static/js/app.js?v=12"></script>
+  <script src="/static/js/autonomy.js?v=5"></script>
+    <script src="/static/js/training.js?v=2"></script>
+  <script src="/static/js/app.js?v=13"></script>
   <script src="/static/js/redesign.js?v=3"></script>
 </body>
 </html>

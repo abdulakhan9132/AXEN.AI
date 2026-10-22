@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "repository": "https://github.com/Someshdiwan/How-Transformer-LLMs-Work",
+  "commit": "888a2e2c9c10a5ae0bdf3c0fba9647f1e8eebf0e",
+  "license": "Apache-2.0",
+  "split_counts": {
+    "train": 36,
+    "validation": 6,
+    "test": 6
+  },
+  "split_sha256": {
+    "train.jsonl": "93fcafd63923f0541e4a47e4a82f67b2b4dd5cc9ecbd4e6a5edf85b516a3abc8",
+    "validation.jsonl": "1d7a8a71cdcab2571a7415a76fa68fe6da3c3c0bd9d3a77bf5f376636ed5a080",
+    "test.jsonl": "92c3553b75d2b5ca1c1bde55fd0e26b6ccf07dc33cd29d0fc55436fafeba845c"
+  },
+  "snapshots": {
+    "README.md": {
+      "upstream_path": "README.md",
+      "sha256": "fee761e06025343f60ef01dba48c4166bafad48bfef2db00151b6db64bc67de9"
+    },
+    "attention_interview.txt": {
+      "upstream_path": "self-attention/Interview.txt",
+      "sha256": "385b62b6466d2419ee295a14ac5fce3701b2bc06ccefa910ec0c5474b89071f4"
+    },
+    "attention_demo.py": {
+      "upstream_path": "self-attention/self_attention_demo.py",
+      "sha256": "b1a806f59f389de5c32b02c40f474cf0deafffbcbee887c58aaf1ff7949b1f4b"
+    },
+    "tokenizer_overview.md": {
+      "upstream_path": "tokenizer/Tokenizer.md",
+      "sha256": "0f96e3799a81bea119fc99eee03d6203a9d132e701f59a99ef7d88b5b2014e2d"
+    },
+    "architecture.txt": {
+      "upstream_path": "tokenizer/Transformer Model Architecture.txt",
+      "sha256": "6c8d4282f71821d8917c2ba82de36a1f4bd3d470ab245f194e796fabb108aded"
+    },
+    "training_example.py": {
+      "upstream_path": "encoder–decoder transformer in PyTorch/train.py",
+      "sha256": "141fe44e7568e55f54a5db87b7262df283055ecd3d617538fbc89962698eb4ed"
+    },
+    "toy_translation.json": {
+      "upstream_path": "encoder–decoder transformer in PyTorch/data/en_hi_tiny.json",
+      "sha256": "ff902021b8868b1a0d85f3e2ce955de54487e48f0e65f8f42b34b9edbd410219"
+    },
+    "LICENSE": {
+      "upstream_path": "LICENSE",
+      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+    }
+  },
+  "review_notes": [
+    "Educational examples, not a general conversation corpus. No pretrained model was imported.",
+    "Excluded all four tiny translation pairs; the final pair does not faithfully translate its English input.",
+    "No upstream code, notebook, dependency installer or checkpoint was executed/loaded.",
+    "The attention demo is unmasked and uses an unstabilized NumPy softmax; do not treat it as a causal production attention implementation.",
+    "Sinusoidal position encodings were not described as inherently relative; the source wording was simplified/corrected.",
+    "Model-specific Phi-3 token IDs/dimensions and broad intelligence claims were not used as labels.",
+    "QA lessons are assistant adaptations, not independently human-verified labels. Related concepts share background knowledge across splits.",
+    "Existing 32-case benchmark remains separate and unchanged. Passing it is not guaranteed."
+  ]
+}

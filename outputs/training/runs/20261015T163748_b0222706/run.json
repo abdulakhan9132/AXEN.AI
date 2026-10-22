@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "windowing": "generation-aligned-v2",
+  "run_id": "20261015T163748_b0222706",
+  "created_at": "2026-10-15T16:37:48.378515+00:00",
+  "training": {
+    "dataset_dir": "training/teacher_lessons_v1",
+    "base_checkpoint": "outputs/training/runs/20261015T161830_e009bd20/latest.pt",
+    "tokenizer": "data/shakespeare/aexn_bpe.json",
+    "benchmark": "training/native_broad_v2/benchmark.jsonl",
+    "approved_by": "User instruction: okay train with LLM",
+    "epochs": 200,
+    "batch_size": 4,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "warmup_steps": 30,
+    "min_lr_ratio": 0.1,
+    "gradient_clip": 1.0,
+    "device": "auto",
+    "cpu_threads": 2,
+    "precision": "fp32",
+    "context_length": 64,
+    "max_steps": 1500,
+    "checkpoint_every": 100,
+    "seed": 1337,
+    "sampling": "shuffle",
+    "benchmark_tokens": 128
+  },
+  "dataset": {
+    "schema": 1,
+    "approved_by": "User instruction: okay train with LLM",
+    "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\teacher_lessons_v1",
+    "hashes": {
+      "train": "e06413b7381cf7d132916540351c0608e3872dd4fce07d522f6b2a29386571aa",
+      "validation": "72ece66394c1335023a93cf32cfb5414625d1d0e86fba722ff3a25439927bf2a",
+      "test": "40c7533a4eb2240b34ea10e34913084944daf964c4f35e52fbf32f68da1d4af6"
+    },
+    "records": {
+      "train": 54,
+      "validation": 9,
+      "test": 9
+    }
+  },
+  "base_checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\runs\\20261015T161830_e009bd20\\latest.pt",
+  "base_checkpoint_sha256": "265088a8750a38aac1921d78a703e3c8064077250edd01345fd7042ebdf91d13",
+  "tokenizer": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\data\\shakespeare\\aexn_bpe.json",
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "benchmark_sha256": "7924d046fd4fbbe42e608660c2c4c423dad3092986d56e81609a851225819481"
+}

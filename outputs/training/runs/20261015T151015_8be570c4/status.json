@@ -1,0 +1,28 @@
+{
+  "run_id": "20261015T151015_8be570c4",
+  "state": "running",
+  "step": 5,
+  "total_steps": 8,
+  "epoch": 0,
+  "cursor": 20,
+  "elapsed_sec": 19.052885900004185,
+  "hardware": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_build": "12.4",
+    "cuda_available": true,
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_mb": 4095.5,
+    "free_mb": 3221.4,
+    "allocated_mb": 36.76,
+    "reserved_mb": 48.0,
+    "peak_allocated_mb": 41.98
+  },
+  "metrics": {
+    "training_response_loss": 6.6666259765625,
+    "gradient_norm": 3.1442818641662598,
+    "learning_rate": 0.0002571428571428571,
+    "supervised_tokens": 32
+  },
+  "checkpoint": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\outputs\\training\\runs\\20261015T151015_8be570c4\\latest.pt"
+}

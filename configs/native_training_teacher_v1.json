@@ -1,0 +1,31 @@
+{
+  "dataset_dir": "training/teacher_lessons_v1",
+  "base_checkpoint": "outputs/training/runs/20261015T161830_e009bd20/latest.pt",
+  "tokenizer": "data/shakespeare/aexn_bpe.json",
+  "benchmark": "training/native_broad_v2/benchmark.jsonl",
+  "approved_by": "User instruction: okay train with LLM",
+  "epochs": 200,
+  "batch_size": 4,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0003,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.01,
+  "optimizer": "adamw",
+  "scheduler": "cosine",
+  "warmup_steps": 30,
+  "min_lr_ratio": 0.1,
+  "gradient_clip": 1.0,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "precision": "fp32",
+  "context_length": 64,
+  "max_steps": 1500,
+  "checkpoint_every": 100,
+  "seed": 1337,
+  "sampling": "shuffle",
+  "benchmark_tokens": 128
+}

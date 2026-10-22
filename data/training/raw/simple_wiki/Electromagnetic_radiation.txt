@@ -1,0 +1,291 @@
+Electromagnetic waves are waves that contain an electric field and a magnetic field and carry energy. They travel at the speed of light (299,792,458 meters per second).
+Quantum mechanics developed from the study of electromagnetic waves. This field includes the study of both visible and invisible light. Visible light is the light one can see with normal eyesight in the colours of the rainbow. Invisible light is light one can't see with normal eyesight and includes more energetic and higher frequency waves, such as ultraviolet, x-rays and gamma rays. Waves with longer lengths, such as infrared, micro and radio waves, are also explored in the field of Quantum mechanics.
+Some types of electromagnetic radiation, such as X-rays, are ionizing radiation and can be harmful to your body. Ultraviolet rays are near the violet end of the light spectrum and infrared are near the red end. Infrared rays are used as heat rays and ultraviolet rays cause sunburn.
+The various parts of the electromagnetic spectrum differ in wavelength, frequency and quantum energy. A trend in the EM (electromagnetic) spectrum is when the wave has a shorter wavelength, it has a greater frequency and energy.
+Sound waves are not electromagnetic waves but waves of pressure in air, water or any other substance.
+
+
+== Mathematical formulation ==
+In physics, it is well known that the wave equation for a typical wave is
+
+  
+    
+      
+        
+          ∇
+          
+            2
+          
+        
+        f
+        =
+        
+          
+            1
+            
+              c
+              
+                2
+              
+            
+          
+        
+        
+          
+            
+              
+                ∂
+                
+                  2
+                
+              
+              f
+            
+            
+              ∂
+              
+                t
+                
+                  2
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle \nabla ^{2}f={\frac {1}{c^{2}}}{\frac {\partial ^{2}f}{\partial t^{2}}}}
+  
+
+The problem now is to prove that Maxwell's equations explicitly prove that the electric and magnetic fields create electromagnetic radiation. Recall that two of Maxwell's equations are given by
+
+  
+    
+      
+        ∇
+        ×
+        
+          E
+        
+        =
+        −
+        
+          
+            
+              ∂
+              
+                B
+              
+            
+            
+              ∂
+              t
+            
+          
+        
+      
+    
+    {\displaystyle \nabla \times \mathbf {E} =-{\frac {\partial \mathbf {B} }{\partial t}}}
+  
+
+  
+    
+      
+        ∇
+        ×
+        
+          B
+        
+        =
+        
+          μ
+          
+            o
+          
+        
+        
+          j
+        
+        +
+        
+          μ
+          
+            o
+          
+        
+        
+          ε
+          
+            o
+          
+        
+        
+          
+            
+              ∂
+              
+                E
+              
+            
+            
+              ∂
+              t
+            
+          
+        
+      
+    
+    {\displaystyle \nabla \times \mathbf {B} =\mu _{o}\mathbf {j} +\mu _{o}\varepsilon _{o}{\frac {\partial \mathbf {E} }{\partial t}}}
+  
+
+By  evaluating the curl of the above equations and vector calculus one can prove the following equations
+
+  
+    
+      
+        
+          ∇
+          
+            2
+          
+        
+        
+          E
+        
+        =
+        
+          
+            1
+            
+              c
+              
+                2
+              
+            
+          
+        
+        
+          
+            
+              
+                ∂
+                
+                  2
+                
+              
+              
+                E
+              
+            
+            
+              ∂
+              t
+            
+          
+        
+      
+    
+    {\displaystyle \nabla ^{2}\mathbf {E} ={\frac {1}{c^{2}}}{\frac {\partial ^{2}\mathbf {E} }{\partial t}}}
+  
+
+  
+    
+      
+        
+          ∇
+          
+            2
+          
+        
+        
+          B
+        
+        =
+        
+          
+            1
+            
+              c
+              
+                2
+              
+            
+          
+        
+        
+          
+            
+              
+                ∂
+                
+                  2
+                
+              
+              
+                B
+              
+            
+            
+              ∂
+              t
+            
+          
+        
+      
+    
+    {\displaystyle \nabla ^{2}\mathbf {B} ={\frac {1}{c^{2}}}{\frac {\partial ^{2}\mathbf {B} }{\partial t}}}
+  
+
+Note: the proof involves making the substitution
+
+  
+    
+      
+        c
+        =
+        
+          
+            1
+            
+              
+                μ
+                
+                  o
+                
+              
+              
+                ε
+                
+                  o
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle c={\frac {1}{\sqrt {\mu _{o}\varepsilon _{o}}}}}
+  
+
+The equations above are analogous to the wave equation, by replacing f with E and B. The above equations mean that propagations through the magnetic (B) and electric (E) fields will produce waves.
+
+
+== Related pages ==
+Photon
+
+
+== References ==
+
+Hecht, Eugene (2001). Optics (4th ed.). Pearson Education. ISBN 0-8053-8566-5.
+Serway, Raymond A.; Jewett, John W. (2004). Physics for Scientists and Engineers (6th ed.). Brooks/Cole. ISBN 0-534-40842-7.
+Tipler, Paul (2004). Physics for Scientists and Engineers: Electricity, Magnetism, Light, and Elementary Modern Physics (5th ed.). W. H. Freeman. ISBN 0-7167-0810-8.
+Reitz, John; Milford, Frederick and Christy, Robert (1992). Foundations of Electromagnetic Theory (4th ed.). Addison Wesley. ISBN 0-201-52624-7.{{cite book}}:  CS1 maint: multiple names: authors list (link)
+Jackson, John David (1975). Classical Electrodynamics (2nd ed.). John Wiley & Sons. ISBN 0-471-43132-X.
+Allen Taflove and Susan C. Hagness (2005). Computational Electrodynamics: The Finite-Difference Time-Domain Method, 3rd ed. Artech House Publishers. ISBN 1-58053-832-0.
+
+
+== Other websites ==
+ Electromagnetic Waves from Maxwell's Equations  Archived 2007-07-10 at the Wayback Machine on Project PHYSNET.
+Conversion of frequency to wavelength and back - electromagnetic, radio and sound waves Archived 2012-03-11 at the Wayback Machine
+eBooks on Electromagnetic radiation and RF Archived 2007-12-18 at the Wayback Machine
+The Science of Spectroscopy Archived 2019-03-23 at the Wayback Machine - supported by NASA. Spectroscopy education wiki and films - introduction to light, its uses in NASA, space science, astronomy, medicine & health, environmental research, and consumer products.

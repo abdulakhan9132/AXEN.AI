@@ -1,0 +1,344 @@
+Potential energy is the stored or pent-up energy of an object. It is often contrasted with kinetic energy. 
+In physics, potential energy is the energy which an object has due to its position in a force field or which a system has due to the way its parts are arranged. 
+Common types include the gravitational potential energy of an object that depends on its vertical position and mass, the elastic potential energy of an extended spring, and the electric potential energy of a charge (unit: C) in an electric field. The SI unit for energy is the joule (J).
+Potential energy is often associated with restoring forces such as a spring or the force of gravity. The action of stretching the spring or lifting the mass is performed by an external force that works against the force field of the potential. This work is stored in the force field, which is said to be stored as potential energy. If the external force is removed the force field acts on the body to perform the work as it moves the body back to the initial position, reducing the stretch of the spring or causing a body to fall. When this happens, potential energy changes into kinetic energy. The total energy stays the same because of the law of conservation of energy.
+Physicists say that potential energy is the difference between the energy of an object in a given position and its energy at a reference position.
+
+
+== Types of potential energy ==
+There are various types of potential energy, each associated with a particular type of force.
+
+
+=== Gravitational potential energy ===
+Gravitational potential energy is experienced by an object when height and mass is a factor in the system. Gravitational potential energy causes objects to move towards each other. 
+If an object is lifted a certain distance from the surface from the Earth, the force experienced is caused by weight and height.
+Work is defined as force over a distance, and work is another word for energy. The potential energy added when you lift an object is:
+
+  
+    
+      
+        U
+        =
+        F
+        Δ
+        h
+      
+    
+    {\displaystyle U=F\Delta h}
+  
+
+where
+
+  
+    
+      
+        F
+      
+    
+    {\displaystyle F}
+  
+ is the force of gravity
+
+  
+    
+      
+        Δ
+        h
+      
+    
+    {\displaystyle \Delta h}
+  
+ is the change in height
+or
+
+  
+    
+      
+        U
+        =
+        m
+        g
+        h
+      
+    
+    {\displaystyle U=mgh}
+  
+
+Here, 
+  
+    
+      
+        g
+        =
+        9.81
+         
+        
+          
+            m
+            
+              /
+            
+            s
+          
+          
+            2
+          
+        
+      
+    
+    {\textstyle g=9.81\ \mathrm {m/s} ^{2}}
+  
+ is the acceleration due to gravity.
+The total work done by gravitational potential energy when an object falls from position 1 to position 2 is:
+
+  
+    
+      
+        Δ
+        W
+        =
+        
+          U
+          
+            1
+          
+        
+        −
+        
+          U
+          
+            2
+          
+        
+      
+    
+    {\displaystyle \Delta W=U_{1}-U_{2}}
+  
+
+or
+
+  
+    
+      
+        Δ
+        W
+        =
+        m
+        g
+        
+          h
+          
+            1
+          
+        
+        −
+        m
+        g
+        
+          h
+          
+            2
+          
+        
+      
+    
+    {\displaystyle \Delta W=mgh_{1}-mgh_{2}}
+  
+
+where
+
+  
+    
+      
+        m
+      
+    
+    {\displaystyle m}
+  
+ is the mass of the object
+
+  
+    
+      
+        
+          h
+          
+            1
+          
+        
+      
+    
+    {\displaystyle h_{1}}
+  
+ is the first position
+
+  
+    
+      
+        
+          h
+          
+            2
+          
+        
+      
+    
+    {\displaystyle h_{2}}
+  
+ is the second position
+
+
+=== Electric potential energy ===
+Electric potential energy is experienced by charges both different and alike, as they repel or attract each other. Charges can either be positive (+) or negative (-), where opposite charges attract and similar charges repel.
+If two charges were placed a certain distance away from each other, the potential energy stored between the charges can be calculated by:
+
+  
+    
+      
+        U
+        =
+        
+          
+            
+              k
+              Q
+              q
+            
+            r
+          
+        
+      
+    
+    {\displaystyle U={\frac {kQq}{r}}}
+  
+
+where
+
+  
+    
+      
+        k
+      
+    
+    {\displaystyle k}
+  
+ is 1/4πє (for air or vacuum it is 
+  
+    
+      
+        9
+        x
+        
+          10
+          
+            9
+          
+        
+        N
+        
+          m
+          
+            2
+          
+        
+        
+          /
+        
+        
+          C
+          
+            2
+          
+        
+      
+    
+    {\displaystyle 9x10^{9}Nm^{2}/C^{2}}
+  
+)
+
+  
+    
+      
+        Q
+      
+    
+    {\displaystyle Q}
+  
+ is the first charge
+
+  
+    
+      
+        q
+      
+    
+    {\displaystyle q}
+  
+ is the second charge
+
+  
+    
+      
+        r
+      
+    
+    {\displaystyle r}
+  
+ is the distance apart
+
+
+=== Elastic potential energy ===
+Elastic potential energy is experienced when a rubbery material is pulled away or pushed together. A spring for example stores elastic potential energy. The amount of potential energy the material has depends on the distance pulled or pushed. The longer the distance pushed, the greater the elastic potential energy the material has.
+If a material is pulled or pushed, the potential energy can be calculated by:
+
+  
+    
+      
+        U
+        =
+        
+          
+            1
+            2
+          
+        
+        k
+        
+          x
+          
+            2
+          
+        
+      
+    
+    {\displaystyle U={\frac {1}{2}}kx^{2}}
+  
+
+where
+
+  
+    
+      
+        k
+      
+    
+    {\displaystyle k}
+  
+ is the spring force constant (how well the material stretches or compresses)
+
+  
+    
+      
+        x
+      
+    
+    {\displaystyle x}
+  
+ is the distance the material moved from its original position
+
+
+== Related pages ==
+Kinetic energy
+
+
+== References ==

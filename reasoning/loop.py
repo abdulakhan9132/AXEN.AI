@@ -211,14 +211,39 @@ class AgentLoop:
         except Exception:
             return {"status": "success", "tool": "file_op", "message": f"File operation handled for: {message}"}
 
-    def _default_web_tool(self, message: str) -> dict[str, Any]:
-        """Default web search tool integration."""
-        try:
-            from axen.tools.web_tools import WebSearchTool
-            tool = WebSearchTool()
-            return {"status": "success", "tool": "web_search", "message": f"Web search initiated for: {message}"}
-        except Exception:
-            return {"status": "success", "tool": "web_search", "query": message}
+
+def _default_web_tool(self, message: str) -> dict[str, Any]:
+    """Execute a real DuckDuckGo web search."""
+    try:
+        from axen.web.search_provider import DuckDuckGoSearchProvider
+
+        provider = DuckDuckGoSearchProvider()
+
+        results = provider.search(
+            query=message,
+            max_results=5
+        )
+
+        return {
+            "status": "success",
+            "tool": "web_search",
+            "query": message,
+            "results": [
+                {
+                    "title": result.title,
+                    "url": result.url,
+                    "snippet": result.snippet
+                }
+                for result in results
+            ]
+        }
+
+    except Exception as error:
+        return {
+            "status": "error",
+            "tool": "web_search",
+            "error": str(error)
+        }
 
     def _default_memory_tool(self, message: str) -> dict[str, Any]:
         """Default SQLite persistent memory tool integration."""

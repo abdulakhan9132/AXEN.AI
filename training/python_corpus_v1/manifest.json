@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "repository": "https://github.com/python/cpython",
+  "tag": "v3.13.0",
+  "license": "PSF License Version 2; documentation code examples additionally 0BSD",
+  "copyright": "Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+  "license_files": [
+    "raw\\LICENSE",
+    "raw\\Doc__copyright.rst",
+    "raw\\Doc__license.rst"
+  ],
+  "changes": "RST roles/directives partly stripped; exact long paragraphs deduplicated; tokenized with existing AXEN BPE",
+  "sources": {
+    "train": [
+      {
+        "path": "Doc/tutorial/introduction.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/introduction.rst",
+        "raw_sha256": "63064d9dbec912a6d0e89089b16544e5488fbdc06293be4fa8df3c64d37739f0"
+      },
+      {
+        "path": "Doc/tutorial/controlflow.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/controlflow.rst",
+        "raw_sha256": "e5da06f2db7559a6539f9a8f48f3ceaa4395f82800160f48f8c4208f4be57c27"
+      },
+      {
+        "path": "Doc/tutorial/datastructures.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/datastructures.rst",
+        "raw_sha256": "3c2b7a87519b3e7b1513f5fbb12c9d37ba715c402a6bf032f1b584d555eb979b"
+      },
+      {
+        "path": "Doc/tutorial/modules.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/modules.rst",
+        "raw_sha256": "b391a3d94b7dd61785cb7749ba36837735404693eed3172248f5be2101eda16b"
+      },
+      {
+        "path": "Doc/tutorial/inputoutput.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/inputoutput.rst",
+        "raw_sha256": "13e550fdc65948d88196eda0985221df240a1dce40dc456e858ef3a55611a606"
+      },
+      {
+        "path": "Doc/tutorial/stdlib.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/stdlib.rst",
+        "raw_sha256": "f0f425a1346f45d5510b531295ac54c5f3c46e560712a51df7e7fafa833d0947"
+      },
+      {
+        "path": "Doc/tutorial/stdlib2.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/stdlib2.rst",
+        "raw_sha256": "b38c38bd657b4f74b3a1d4168cd93dbbc233a78c9d8d4971cbfbec4a2143e183"
+      },
+      {
+        "path": "Doc/tutorial/venv.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/venv.rst",
+        "raw_sha256": "f9dac36833979e1e2885ea9bdb1975548b6ff6fca7f57bb3ba6a77810c93d7ac"
+      },
+      {
+        "path": "Doc/tutorial/floatingpoint.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/floatingpoint.rst",
+        "raw_sha256": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55"
+      },
+      {
+        "path": "Doc/tutorial/appetite.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/appetite.rst",
+        "raw_sha256": "c5766ddd864601b50b54a1882f2fbec67945d421339ddea67cd545d3b0ffad55"
+      },
+      {
+        "path": "Doc/library/functions.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/functions.rst",
+        "raw_sha256": "88e8415ec08dad5a20354ab5a024a950c0b35b9f49ca86865ccebc69bc64881e"
+      },
+      {
+        "path": "Doc/library/itertools.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/itertools.rst",
+        "raw_sha256": "4daebb6755c23ae2a6791f508028836f2b5c2589287cc954c17dc498a9dc2eeb"
+      },
+      {
+        "path": "Doc/library/functools.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/functools.rst",
+        "raw_sha256": "a3f0dffd4973d3c0902107dbb67ead54af934a1d43ba5552e590c69f233f817a"
+      },
+      {
+        "path": "Doc/library/math.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/math.rst",
+        "raw_sha256": "4c58053ce718e9719cc5f20b062dcb068735ed526ccfaeb88843b891e129fb3b"
+      },
+      {
+        "path": "Doc/library/statistics.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/statistics.rst",
+        "raw_sha256": "97a7ce318597d6cb9a7f8bfc1f123cd70077249bef13e21e58e1334a72902bbb"
+      },
+      {
+        "path": "Doc/library/pathlib.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/pathlib.rst",
+        "raw_sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c"
+      },
+      {
+        "path": "Doc/library/datetime.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/datetime.rst",
+        "raw_sha256": "103a22b937ed58f7014520da483b0910bbb735edded65a1926e17704b4e7fb4a"
+      },
+      {
+        "path": "Doc/library/re.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/re.rst",
+        "raw_sha256": "b078d803d7c50ffde3013c3adf8eb59935cfa71b2a80e08db08f0dd81bfd31d1"
+      },
+      {
+        "path": "Doc/library/sqlite3.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/sqlite3.rst",
+        "raw_sha256": "47ad881a6484d4eb0dd1cc8231f68675edbfe4d31c65596221113c3bc1060520"
+      },
+      {
+        "path": "Doc/library/csv.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/csv.rst",
+        "raw_sha256": "855994acbf3d91832e7e9206ef1d37f5dbaa8e7a2a30237e737e58071098dd8b"
+      },
+      {
+        "path": "Doc/library/argparse.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/argparse.rst",
+        "raw_sha256": "22eb1672835ccebdac1088f1a3ff6da60386a80ea2bf228586cec598bbca6f02"
+      },
+      {
+        "path": "Doc/library/unittest.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/unittest.rst",
+        "raw_sha256": "c582c777f4605bf749cd3cddd21a24cdbeab592c8995135d0cc38b7c51f106bf"
+      }
+    ],
+    "validation": [
+      {
+        "path": "Doc/tutorial/errors.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/errors.rst",
+        "raw_sha256": "c1d8deb184bce4aa005a03407d62312a774e38dd62ba73802e5e8ace030ae34e"
+      },
+      {
+        "path": "Doc/library/json.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/json.rst",
+        "raw_sha256": "6533f6d5be67f903194ba4b92335d079552edb69c4c8fd45d6215de60358dd8e"
+      }
+    ],
+    "test": [
+      {
+        "path": "Doc/tutorial/classes.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/tutorial/classes.rst",
+        "raw_sha256": "fd28b82a81acda33c4997dc931ab63d5a4fea4ef65d820b579dcf2d4bf7304a4"
+      },
+      {
+        "path": "Doc/library/collections.rst",
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/collections.rst",
+        "raw_sha256": "cce0d2738e494bd96d046392e5524a63f615405c7768cbc1bd1700bc178a454b"
+      }
+    ]
+  },
+  "splits": {
+    "train": {
+      "documents": 22,
+      "characters": 905797,
+      "tokens": 443389,
+      "binary_sha256": "cc49151195522f647df0e766b27f6ff4ba0e090211ae74bf744a777ea795db0c"
+    },
+    "validation": {
+      "documents": 2,
+      "characters": 47006,
+      "tokens": 22969,
+      "binary_sha256": "d2ef2d8a24b46b4f7e028e6005874fde46d49c69d50276acb15dc3a176812f65"
+    },
+    "test": {
+      "documents": 2,
+      "characters": 84836,
+      "tokens": 38437,
+      "binary_sha256": "1e61be29a9760beee095a155f59edeefe7a0747939923a44f2605a97fabe6fef"
+    }
+  },
+  "duplicate_paragraphs_removed": {
+    "train": 34,
+    "validation": 10,
+    "test": 0
+  },
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "scope": "Small English technical/Python corpus, not broad general-world pretraining. Whole source documents held out; semantic topic overlap remains possible."
+}

@@ -1,0 +1,104 @@
+{
+  "version": "causal_modern_v3",
+  "created_at": "2026-10-21T15:46:20Z",
+  "context_length": 256,
+  "vocab_size": 4096,
+  "metrics": {
+    "raw_documents_read": 126553,
+    "v1_v2_duplicates_removed": 0,
+    "clean_documents_retained": 125907,
+    "train_documents": 119611,
+    "dev_documents": 6296,
+    "truly_new_tokens_total": 20000134,
+    "repeated_exposure_tokens": 0,
+    "train_tokens_total": 19000050,
+    "dev_tokens_total": 1000084,
+    "total_tokens": 20000134,
+    "unique_tokens_covered": 3812,
+    "vocab_coverage_ratio": 0.9307,
+    "train_sequences_256": 74218,
+    "dev_sequences_256": 3906,
+    "exact_duplicates_removed": 359,
+    "near_duplicates_removed": 199,
+    "quality_filtered": 79,
+    "test_leakage_detected": 0
+  },
+  "artifacts": {
+    "train_tokens_bin": {
+      "file": "train_tokens.bin",
+      "sha256": "93d5809c24d4dfa806ec76c50e6fdfeec2dcb94aad5694dd5b488d824d37b810",
+      "bytes": 38000100
+    },
+    "val_tokens_bin": {
+      "file": "val_tokens.bin",
+      "sha256": "870c4506c14e695d26a8031144c585392fc4af14e36d94bf7bf7142423462209",
+      "bytes": 2000168
+    },
+    "train_chunks_jsonl": {
+      "file": "train_causal_chunks.jsonl",
+      "sha256": "36c9d7d54b52cf674ccc7d619acd7c14623ee4e8a865e55f512b88cf63044c91",
+      "count": 74218
+    },
+    "val_chunks_jsonl": {
+      "file": "val_causal_chunks.jsonl",
+      "sha256": "9471c04d5a3e1ac5eda5111856eac65412760d7837d7786c96266f3832e12f42",
+      "count": 3906
+    }
+  },
+  "sources": [
+    {
+      "name": "wikitext_103_prose",
+      "path": "C:\\Users\\HN089WS\\.cache\\huggingface\\hub\\datasets--wikitext\\snapshots\\b08601e04326c79dfdd32d625aee71d232d685c3\\wikitext-103-raw-v1\\train-00000-of-00002.parquet",
+      "type": "parquet",
+      "license": "CC-BY-SA 4.0 / Wikimedia Foundation & Salesforce Research"
+    },
+    {
+      "name": "general_english_scale_prose",
+      "path": "training/general_english_scale_20261019/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY-4.0 / The Turing Way / Open Source Guides / Educational"
+    },
+    {
+      "name": "general_english_expanded_prose",
+      "path": "training/general_english_expanded_20261019/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY-4.0 / Software Carpentry / Educational"
+    },
+    {
+      "name": "modern_english_phase3_v3",
+      "path": "training/modern_english_phase3_20261020_v3/reviewed/documents.reviewed.jsonl",
+      "type": "jsonl",
+      "license": "CC-BY-4.0 / OpenStax / Educational"
+    },
+    {
+      "name": "general_english_phase2_prose",
+      "path": "training/general_english_phase2_20261020/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY / Software Carpentry / Educational"
+    },
+    {
+      "name": "basic_english_v1_prose",
+      "path": "training/basic_english_20261020_v1/reviewed/prose",
+      "type": "dir_txt",
+      "license": "CC-BY / Open Educational Resources"
+    },
+    {
+      "name": "extended_english_verified",
+      "path": "training/extended_english_verification_20261020/native_resume_probe_verified/dataset/train.jsonl",
+      "type": "jsonl",
+      "license": "CC-BY-4.0 / Technical & Educational Prose"
+    },
+    {
+      "name": "python_tutorials_prose",
+      "path": "training/python_corpus_v1/train.txt",
+      "type": "single_txt",
+      "license": "PSF License / Python Documentation / Educational"
+    },
+    {
+      "name": "simple_wiki_educational",
+      "path": "data/training/raw/simple_wiki",
+      "type": "dir_txt",
+      "license": "CC-BY-SA 4.0 / Wikimedia Foundation / Educational"
+    }
+  ]
+}

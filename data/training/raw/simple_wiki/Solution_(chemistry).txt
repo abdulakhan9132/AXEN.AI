@@ -1,0 +1,12 @@
+In chemistry, a solution is a homogeneous mixture  of two or more substances.  The substances that are dissolved are called solutes. The substance the solutes are dissolved in is called the solvent. An example from everyday experience is a solid like salt or sugar (which are crystalline solids), dissolved in a liquid (like water).  Gases can dissolve in liquids.  An example is carbon dioxide or oxygen in water. Liquids may dissolve in other liquids and gases in other gases.
+The amount of solute added to the solvent determines the concentration of the solution. The solution with the large amount of solute is called a concentrated solution; the solution with less solute is called a dilute solution.
+Examples of solid solutions are alloys and some minerals. For example, brass is an alloy of copper and zinc.
+An aqueous solution is one that contains water as the solvent. An unsaturated solution has less solute than it can dissolve, while a saturated solution contains the maximum amount of solute it can hold. A supersaturated solution holds more solute than is typically possible under normal conditions.
+
+
+== Related pages ==
+Hypertonic
+Hypotonic
+
+
+== References ==

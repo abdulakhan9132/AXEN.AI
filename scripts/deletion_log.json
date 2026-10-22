@@ -1,0 +1,2526 @@
+{
+  "deleted_count": 504,
+  "skipped_count": 0,
+  "log": [
+    {
+      "path": "axen.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen_brain.pt",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen_brain.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen_chat.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "code_brain.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "download_shakespeare.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "neural_network.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "neural_network_weights.pt",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "run_ui.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "server.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "test_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": ".axen_experiments/exp-20261021-cb98ce8f/scripts/stage_aligned_english_sft.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": ".axen_experiments/exp-20261021-cb98ce8f/scripts/stage_two_stage_english_curriculum.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": ".axen_experiments/test/scratch/dummy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": ".axen_experiments/test_stage/scratch/demo_pkg.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/identity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/classifier.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/complexity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/context_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/intent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/loop.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/planner.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/profiler.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/reflection.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/state.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/think_config.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/think_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/think_metrics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/tool_intent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/agent/verifier.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/assistant/controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/assistant/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/change_journal.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/code_context.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/code_search.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/coding_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/coding_service.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/command_runner.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/git_tracker.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/patch_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/permissions.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/project_inspector.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/test_runner.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/workspace.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/coding/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/context_assembler.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/context_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/context_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/context_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/relevance.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/context/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/access_status.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/approval.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/background_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/baseline_runner.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/benchmark_suite.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/candidate_generator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/candidate_selector.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/code_search.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/connectors.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/curriculum_pipeline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/dataset_curator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/evaluator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/history.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/knowledge_acquisition.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/learning_api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/learning_store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/learning_worker.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/meta_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/neural_trainer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/permissions.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/practice.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/public_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/research_safety.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/resource_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/sandbox.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/sandbox_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/self_development.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/task_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/trusted_sources.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/weakness_detector.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/evolution/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/hardware/device.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/hardware/resource_monitor.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/hardware/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/document_chunker.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/document_loader.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/document_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/embedding_provider.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/grounding_verifier.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/knowledge_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/knowledge_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/knowledge_retriever.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/vector_store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/knowledge/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/conversation_memory.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/long_term_memory.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_extractor.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_retriever.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/memory_validator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/memory/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/alphabet_tokenizer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/bpe_tokenizer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/character_tokenizer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/chat_format.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/foundation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/hf_model.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/instruction_data.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/streaming_inference.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/model/trainer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/projects/project_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/projects/project_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/projects/project_store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/projects/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/benchmark.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/code_analyzer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/memory.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/prompt_defense.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/target_gate.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/security/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/storage/file_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/storage/file_processor.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/storage/file_storage.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/storage/storage_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/storage/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/base.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/coding_tools.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/command_tool.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/file_tool.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/knowledge_tool.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/learning_tools.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/python_tool.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/tool_registry.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/verifier.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/web_tools.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/ascii_tool.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/assembly.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/binary.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/bitwise.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/computer_controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/hexadecimal.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/integer_representation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/memory.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/number_systems.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/tools/computer/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/answer_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/checkpoint.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/cli.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/config.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/dialogue_recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/english_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/english_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/evaluator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/foundational_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/generalization.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/modern_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/response_quality.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/results.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/sampling_state.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/service.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/training/shakespeare_research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/citation_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/page_reader.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/search_provider.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/source_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/web_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/web_cache.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/web_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/web_policy.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "axen/web/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/calculator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/README.md",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/backend/image_routes.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/backend/image_service.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/backend/main.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/dataset_records/quarantined_records.jsonl",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "quarantine/test_agent/test_agent_notes.txt",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/.gitignore_updates",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/audit_computer_systems.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/benchmark_phase1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/demo_pkg.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/evaluate_three_categories.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/measure_baseline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/phase2_step1_direct_test.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/reproduce_hi.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/run_final_verification.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/run_live_prompts.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/stage_aligned_experiment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/stage_experiment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/test_interactive_assistant.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/test_live_4_prompts.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/test_live_phase3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/test_prose_relax.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/test_turing_yield.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scratch/three_category_eval_results.json",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/assess_basic_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_alphabet_v4_dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_continuation_v1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_corpus_comprehensive.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_generalization_stage1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_native_candidate.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_targeted_v6_dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_tokenizer_comprehensive.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_transition_balance.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/audit_v6_dataset_integrity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/basic_english_followup.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/basic_english_review.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/basic_english_review_offline.html",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/benchmark_rag.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v4.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v6.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_aexn_alphabet_dataset_v6_targeted.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_answer_basics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_axen_broad_data.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_axen_instruction_data.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_english_readiness_artifacts.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_expanded_english_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_github_transformer_lessons.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_native_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_phase2_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_rebalanced_english_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_shakespeare_dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/build_tokenizer_v3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/check_english_review_ui.cjs",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/compare_alphabet_checkpoints.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/compare_followup_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/compare_native_sampling.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/compare_shakespeare_starting_checkpoints.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/connector_credentials.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/demonstrate_secure_self_improvement.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_aexn_embeddings.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_and_improve_alphabet.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_basic_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_english_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_incoherent_generation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_native_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_native_model.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_post_v5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_prompt_conditioning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_shakespeare_generation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_stage2_repetition.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_stage3_semantic_repair.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_v6_failures.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_v6_targeted_analysis.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/diagnose_v6_targeted_results.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_aexn_alphabet_v3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_aexn_alphabet_v4.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_aexn_alphabet_v5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_aexn_alphabet_v6.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_basic_english_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_candidate_initializations.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_dialogue_recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_english_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_expanded_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_modern_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_native_pretraining.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_phase2_comparison.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_rebalanced_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/evaluate_shakespeare_step300.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/finalize_phase2_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/finetune_aexn_gpt.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/generate_aexn_text.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/generate_image.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/hardware_check.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/inspect_shakespeare_passages.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/inspect_shakespeare_training_setup.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/learning_demo.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/measure_continuation_baseline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_answer_english_v1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_answer_english_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_basic_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_basic_english_research_exception.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_dialogue_recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_english_batch1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_english_batch2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_english_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_english_readiness.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_english_scale.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_general_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_modern_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_shakespeare_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/prepare_shakespeare_coverage.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/pretrain_native_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/profile_aexn_pipeline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/record_basic_english_training_approval.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/review_phase3_dialogue.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v4.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v6.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v6_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_alphabet_v6_targeted.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_foundational_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_phase5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_smoke.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_stage2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_stage2_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_stage3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_stage3_clean.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_aexn_gpt_v2_stage3_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_basic_english_research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_canonical_alignment_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/run_shakespeare_training.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_english_continuation_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_expanded_english_continuation_v1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_expanded_english_continuation_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_expanded_english_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_extended_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_phase2_balanced_experiment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_phase2_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/stage_rebalanced_continuation_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/test_alphabet_overfit.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/test_generalization_gate.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/test_node_brain.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_aexn_gpt.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_alphabet_shakespeare.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_answer_basics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_answer_english_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_bpe.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_character_language.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/train_teacher_lessons.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/tune_aexn_gpt.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_aexn_runtime.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_english_assessment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_expanded_english_preflight.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_pytorch_training.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_section_34.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_shakespeare_conditioning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/verify_v3_alignment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "scripts/watch_basic_english_research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/application-identity.test.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/bench_phase7.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/code-runner.test.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/manual_acceptance_projects.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/reverse-engineering.test.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_adamw.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v4.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v6.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v6_continuation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_alphabet_v6_targeted.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_gpt_training.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_gpt_v2_experiment.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_gpt_v2_phase5.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_gpt_v2_stage2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_gpt_v2_stage3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_aexn_training_lock_regression.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_agent_core.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_alphabet_shakespeare.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_answer_basics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_answer_english_pipeline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_application_identity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_approval_gate.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_autonomous_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_autonomy_dashboard_browser.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_autonomy_governance.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_axen_phase2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_axen_phase3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_axen_ui.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_background_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_basic_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_basic_english_review_workflow.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_bpe_tokenizer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_brain_matrix.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_brain_router.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_broad_instruction_data.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_browser.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_character_tokenizer.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_code_agent_tools.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_code_search.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_coding_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_coding_agent_recovery_opt.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_coding_workspace_api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_computer_systems.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_context_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_continuous_public_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_conversation_pipeline_regression.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_curated_study_handoff.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_cybersecurity_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_dialogue_recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_batch1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_batch2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_continuation_v2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_learning_diagnostics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_pilot_readiness.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_readiness.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_english_scale.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_evolution_api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_evolution_controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_evolution_models.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_evolution_observation_loop.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_evolution_store.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_existing_regression.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_expanded_continuation_v1_staging.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_expanded_continuation_v2_staging.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_expanded_english_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_extended_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_file_upload.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_general_assistant.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_general_english_preparation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_github_only_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_github_transformer_dataset.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_image_brain.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_import_safety.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_instruction_data.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_knowledge.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_language_research_pipeline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_local_recovery.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_low_memory_research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_main_learning_entrypoints.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_memory_2.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_memory_connection_regression.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_memory_system.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_meta_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_milestone1.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_model_manager.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_modern_english.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_native_chat_quality.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_native_only.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_native_pretraining_pilot.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_neural_model_diagnostics.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_neural_trainer_evolution.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase1_reliability.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase2_balanced_experiment_staging.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase2_corpus_integrity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase2_pilot_staging.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase3_research_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase4_dataset_and_training.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase4_runtime.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase5_generalization.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase5_tool_runtime.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase6_agent_loop.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase7_native_intelligence.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_phase8_foundation_model.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_projects.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_public_learning.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_pytorch_integration.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_rag_system.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_rebalanced_english_corpus.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_repository_page_reader.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_research_answer_generation.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_research_url_routing.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_resource_monitor.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_response_contamination.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_routing.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_sandbox.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_secure_self_improvement.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_shakespeare_beyond500.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_shakespeare_conditioning_research.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_shakespeare_epoch_finish.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_shakespeare_language_training.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_shakespeare_window_continuity.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_task_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_teacher_lessons.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_thinking_state_integration.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_think_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_training_api.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_training_results.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_training_sampling.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_ui_browser.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_ui_model_wiring.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_unified_aexn.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/test_web_agent.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/ui-markdown.test.js",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_cli_coding.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_code_translator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_coding_controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_language_detector.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_language_registry.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_safe_runner.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_security_checker.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/coding/test_syntax_validator.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/live/test_live_providers.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/live/test_phase3.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/live/test_rag_offline.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/test_math_engine.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/test_math_integration.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/test_phase4_controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/test_reasoning_controller.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/test_structured_adapter.py",
+      "status": "deleted",
+      "in_backup": true
+    },
+    {
+      "path": "tests/math/__init__.py",
+      "status": "deleted",
+      "in_backup": true
+    }
+  ]
+}

@@ -9,8 +9,9 @@ import yaml
 
 @dataclass(frozen=True)
 class LocalAIConfig:
-    backend: str = "ollama"
-    model: str = "qwen2.5:1.5b"
+    native_only: bool = True
+    backend: str = "native"
+    model: str = "aexn_gpt_1.0"
     temperature: float = 0.2
     context_length: int = 4096
     max_output_tokens: int = 512
@@ -32,6 +33,7 @@ def load_local_config(path: str | Path = "configs/axen_local.yaml") -> LocalAICo
     if not isinstance(llm, dict) or not isinstance(reasoning, dict):
         raise ValueError("AXEN local configuration sections must be mappings.")
     return LocalAIConfig(
+        native_only=bool(llm.get('native_only', True)),
         backend=str(llm.get("backend", LocalAIConfig.backend)),
         model=str(llm.get("model", LocalAIConfig.model)),
         temperature=float(llm.get("temperature", LocalAIConfig.temperature)),

@@ -80,6 +80,19 @@ def write_file(args: dict) -> dict:
             resolved = file_path.resolve()
             if not resolved.is_relative_to(cwd) and "storage" not in str(resolved).lower():
                 return {"success": False, "error": "Refusing to write outside the workspace root."}
+
+        # Enforce protection boundary for protected files, checkpoints and security modules
+        try:
+            from app.security.self_improvement_policy import SelfImprovementSecurityPolicy
+            policy = SelfImprovementSecurityPolicy(Path.cwd().resolve())
+            if policy.is_protected(file_path):
+                return {
+                    "success": False,
+                    "error": f"Security Violation: Target path '{path}' is a protected file or security control."
+                }
+        except Exception:
+            pass
+
         file_path.parent.mkdir(parents=True, exist_ok=True)
         file_path.write_text(content, encoding="utf-8")
         return {"success": True, "path": str(file_path), "bytes": len(content.encode("utf-8"))}

@@ -1,0 +1,13 @@
+{
+  "run_id": "20261015T170031_cbe1c1b5",
+  "pretrain_steps": 1000,
+  "sft_steps": 1500,
+  "device": "cpu",
+  "corpus_manifest_sha256": "ba95030a2254da34ad3e284e59bd67cc75f7626ab2a83f8ca9235aed931ad4cb",
+  "tokenizer_sha256": "5a97c431a150c138644d9a6c56b3f5149fb38c5aef951c858026df0b3e461f29",
+  "production_sha256": "6a01e98b45b0714a2211195f7431b70797b2d5f055ef2ca64ffa74cc76dc6e3c",
+  "seed": 1337,
+  "batch_size": 2,
+  "learning_rate": 0.0003,
+  "scope": "Fresh initialization; one short pilot, no matched architecture control"
+}

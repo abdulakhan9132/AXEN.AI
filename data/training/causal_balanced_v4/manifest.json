@@ -1,0 +1,184 @@
+{
+  "version": "causal_balanced_v4",
+  "created_at": "2026-10-22T07:17:42Z",
+  "context_length": 256,
+  "vocab_size": 4096,
+  "metrics": {
+    "raw_documents_read": 183978,
+    "v1_v2_duplicates_removed": 17,
+    "clean_documents_retained": 162215,
+    "train_documents": 154104,
+    "dev_documents": 8111,
+    "truly_new_tokens_total": 41768778,
+    "repeated_exposure_tokens": 0,
+    "train_tokens_total": 39712063,
+    "dev_tokens_total": 2056715,
+    "total_tokens": 41768778,
+    "unique_tokens_covered": 3912,
+    "vocab_coverage_ratio": 0.9551,
+    "train_sequences_256": 155125,
+    "dev_sequences_256": 8034,
+    "exact_duplicates_removed": 14031,
+    "near_duplicates_removed": 2591,
+    "quality_filtered": 494,
+    "pop_culture_filtered": 10339,
+    "test_leakage_detected": 0
+  },
+  "domain_distribution": {
+    "world_history_geography": {
+      "clean_docs": 85000,
+      "percentage_of_docs": 52.4,
+      "exact_tokens": 22022639,
+      "percentage_of_tokens": 52.73
+    },
+    "everyday_objects_stories": {
+      "clean_docs": 32925,
+      "percentage_of_docs": 20.3,
+      "exact_tokens": 8809353,
+      "percentage_of_tokens": 21.09
+    },
+    "computing_programming": {
+      "clean_docs": 24487,
+      "percentage_of_docs": 15.1,
+      "exact_tokens": 5301452,
+      "percentage_of_tokens": 12.69
+    },
+    "elementary_science": {
+      "clean_docs": 17808,
+      "percentage_of_docs": 10.98,
+      "exact_tokens": 2858471,
+      "percentage_of_tokens": 6.84
+    },
+    "language_and_education": {
+      "clean_docs": 1995,
+      "percentage_of_docs": 1.23,
+      "exact_tokens": 2776863,
+      "percentage_of_tokens": 6.65
+    }
+  },
+  "entity_and_attractor_audit": {
+    "entity": "United States",
+    "v3_corpus_us_docs_count": 3641,
+    "v3_corpus_us_rate": "4.91%",
+    "v4_corpus_us_docs_retained": 350,
+    "v4_corpus_us_docs_filtered": 4630,
+    "v4_corpus_us_rate": "0.22%",
+    "max_us_doc_cap": 350,
+    "diagnosis": "Strict document-frequency cap (<=0.20%) eliminates determiners -> 'United States' argmax attractor loop."
+  },
+  "artifacts": {
+    "train_tokens_bin": {
+      "file": "train_tokens.bin",
+      "sha256": "52156590ac6c52783983a2e9e796c45578ee87aaf4e06815c7b7de16952f3585",
+      "bytes": 79424126
+    },
+    "val_tokens_bin": {
+      "file": "val_tokens.bin",
+      "sha256": "3f09adf57d720dcaba59bcd73457c887bbcf2693dd079b54e62376642a2d17d4",
+      "bytes": 4113430
+    },
+    "train_chunks_jsonl": {
+      "file": "train_causal_chunks.jsonl",
+      "sha256": "8e3e842766bef518a65a9667b01ec4806a01b602b2ee43e30c38fb84bbbfccbd",
+      "count": 155125
+    },
+    "val_chunks_jsonl": {
+      "file": "val_causal_chunks.jsonl",
+      "sha256": "4382b43ad3528ba23efa68ba44c584401004641c2c968d8cfbb4c0c3162b5ff4",
+      "count": 8034
+    }
+  },
+  "sources": [
+    {
+      "name": "simple_wiki_educational",
+      "domain": "elementary_science",
+      "path": "data/training/raw/simple_wiki",
+      "type": "dir_txt",
+      "license": "CC-BY-SA 4.0 / Wikimedia Foundation / Educational"
+    },
+    {
+      "name": "tinystories_educational",
+      "domain": "everyday_objects_stories",
+      "path": "data/training/raw/tinystories/TinyStories-valid.txt",
+      "type": "single_txt",
+      "license": "CDLA-Permissive-2.0 / Microsoft Research & Eldan et al."
+    },
+    {
+      "name": "tinystories_v2_educational",
+      "domain": "everyday_objects_stories",
+      "path": "data/training/raw/tinystories/TinyStoriesV2-GPT4-valid.txt",
+      "type": "single_txt",
+      "license": "CDLA-Permissive-2.0 / Microsoft Research & Eldan et al."
+    },
+    {
+      "name": "python_tutorials_prose",
+      "domain": "computing_programming",
+      "path": "training/python_corpus_v1/train.txt",
+      "type": "single_txt",
+      "license": "PSF License / Python Documentation / Educational"
+    },
+    {
+      "name": "general_english_phase2_prose",
+      "domain": "computing_programming",
+      "path": "training/general_english_phase2_20261020/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY / Software Carpentry / Educational"
+    },
+    {
+      "name": "general_english_scale_prose",
+      "domain": "computing_programming",
+      "path": "training/general_english_scale_20261019/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY-4.0 / The Turing Way / Open Source Guides / Educational"
+    },
+    {
+      "name": "general_english_expanded_prose",
+      "domain": "computing_programming",
+      "path": "training/general_english_expanded_20261019/reviewed_final/prose",
+      "type": "dir_txt",
+      "license": "CC-BY-4.0 / Software Carpentry / Educational"
+    },
+    {
+      "name": "sciq_science_explanations",
+      "domain": "elementary_science",
+      "path": "data/training/raw/science/sciq_train.parquet",
+      "type": "sciq_parquet",
+      "license": "CC-BY-NC 3.0 / Allen Institute for AI"
+    },
+    {
+      "name": "openbookqa_science_facts",
+      "domain": "elementary_science",
+      "path": "data/training/raw/science/openbookqa_train.parquet",
+      "type": "openbookqa_parquet",
+      "license": "Apache 2.0 / Allen Institute for AI"
+    },
+    {
+      "name": "basic_english_v1_prose",
+      "domain": "everyday_objects_stories",
+      "path": "training/basic_english_20261020_v1/reviewed/prose",
+      "type": "dir_txt",
+      "license": "CC-BY / Open Educational Resources"
+    },
+    {
+      "name": "modern_english_phase3_v3",
+      "domain": "language_and_education",
+      "path": "training/modern_english_phase3_20261020_v3/reviewed/documents.reviewed.jsonl",
+      "type": "jsonl",
+      "license": "CC-BY-4.0 / OpenStax / Educational"
+    },
+    {
+      "name": "extended_english_verified",
+      "domain": "language_and_education",
+      "path": "training/extended_english_verification_20261020/native_resume_probe_verified/dataset/train.jsonl",
+      "type": "jsonl",
+      "license": "CC-BY-4.0 / Technical & Educational Prose"
+    },
+    {
+      "name": "wikitext_103_prose",
+      "domain": "world_history_geography",
+      "path": "C:\\Users\\HN089WS\\.cache\\huggingface\\hub\\datasets--wikitext\\snapshots\\b08601e04326c79dfdd32d625aee71d232d685c3\\wikitext-103-raw-v1\\train-00000-of-00002.parquet",
+      "type": "parquet",
+      "license": "CC-BY-SA 4.0 / Wikimedia Foundation & Salesforce Research"
+    }
+  ]
+}

@@ -1,5 +1,62 @@
 # AXEN bounded autonomous learning — operating guide
 
+## Current operator configuration
+
+Automatic sessions are enabled at application startup. The existing worker now
+schedules public reference studies across the topics in `configs/autonomy.json`,
+plus source-repair checks. Public HTTPS pages and anonymous GitHub repository
+search, README files and individual source files can be read. GitHub provenance
+includes a blob identifier, source URL and available license metadata. Retrieved
+references are indexed in the `public-learning` knowledge collection as
+unverified material, not certified skills or neural weight updates.
+
+YouTube study is enabled. Search uses the existing official metadata connector;
+provision its API key with `python scripts/connector_credentials.py youtube`.
+The configured policy authorizes metadata reads when that credential is present.
+Metadata alone cannot supply arbitrary video captions: place available authorized
+transcripts under `knowledge/learning/videos/` and map video IDs to those paths in
+`video_learning.licensed_transcripts`. Supplied YouTube URLs can then be studied.
+Missing credentials/transcripts produce visible limitations, never a success claim.
+
+Self-development uses the existing CodingService. It measures fixed test failures,
+generates a source-only repair, tests a separate source copy, runs a distinct
+held-out suite, checks for concurrent user edits, writes a backup manifest under
+`.backups/self-development/`, and applies only a passing improvement. Tests and
+evaluation cannot be changed by the proposal. Docker and an existing test image
+with the project's dependencies (`AEXN_SANDBOX_IMAGE`) are required. No image is
+downloaded automatically. Loaded Python modules change on restart.
+
+After Docker Desktop is installed and running, build the provided CPU test image
+once from the repository root (this downloads the image and Python packages):
+
+```powershell
+docker build -f docker/learning.Dockerfile -t axen-learning:local .
+$env:AEXN_SANDBOX_IMAGE = 'axen-learning:local'
+npm start
+```
+
+The build context excludes project data, secrets, model weights and source; only
+the dependency list and Dockerfile are sent to the builder. Runtime source copies
+are supplied by the existing isolated test runner.
+
+Candidate training is enabled for `checkpoints/foundation/brain_v004_best.pt`
+using verified exercise records. This does not fine-tune the Ollama models or
+prove general language improvement. Activation still requires independent
+evaluation and replay evidence. Raw web/GitHub/video text is not admitted as
+verified training truth.
+
+Use `python main.py autonomy access` for enabled/ready capability state and
+`python main.py autonomy model-status` for actual configured local model health.
+The agent can also call `learning.status`, and chat accepts `model status`.
+`POST /api/autonomy/study` accepts `topic` and optional `urls` to queue a study;
+send the same local operator header used by other autonomy controls. The worker
+processes the queue during an active session. Daily topic fingerprints avoid
+repeating identical study requests on each hourly cycle.
+
+The remaining sections describe the original bounded Python debugging
+curriculum and its validation contracts. Their earlier default-OFF description
+is superseded by the current operator configuration above.
+
 The first complete curriculum is **Python debugging: inclusive range boundaries**.
 Enabling a session automatically selects an authorized measured weakness,
 retrieves approved documentation, analyzes and cross-checks a supported concept,

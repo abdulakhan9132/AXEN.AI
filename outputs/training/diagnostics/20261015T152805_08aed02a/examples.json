@@ -1,0 +1,38 @@
+{
+  "memorization_train": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5."
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b"
+    }
+  ],
+  "untrained_transfer_probes": [
+    {
+      "user": "Please greet me.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "Calculate 2 + 3.",
+      "assistant": "5."
+    },
+    {
+      "user": "Who is your creator?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Give Python code for a function called add with arguments a and b that returns their sum.",
+      "assistant": "def add(a, b):\n    return a + b"
+    }
+  ]
+}

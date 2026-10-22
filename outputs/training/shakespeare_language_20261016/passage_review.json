@@ -1,0 +1,117 @@
+{
+  "device": "cuda",
+  "evaluation": "128 fixed windows per split, 64 targets each; same windows for every checkpoint. Validation is not a new independent test set.",
+  "generation": {
+    "max_new_tokens": 128,
+    "temperature": 0.7,
+    "top_k": 30,
+    "top_p": 0.9,
+    "prompt_encoding": "Raw BPE tokens without BOS, matching continuous-text pretraining"
+  },
+  "checkpoints": [
+    {
+      "file": "checkpoint_step_1000.pt",
+      "step": 1000,
+      "sha256": "1f5e40c0b7935bafb347e98e00259f5a7fbed494bd0f039ee23b47b43141cbf0",
+      "loss": {
+        "train": 5.345918923616409,
+        "validation": 5.54579071700573
+      },
+      "passages": []
+    },
+    {
+      "file": "best_model.pt",
+      "step": 1650,
+      "sha256": "1640707c7b14fd6efb6feca851a2634f879208634c75e31d37e76aba5028af70",
+      "loss": {
+        "train": 5.147492662072182,
+        "validation": 5.36318176984787
+      },
+      "passages": [
+        {
+          "prompt": "To be, or not to be",
+          "seed": 17,
+          "continuation": "\nTo the do’ll bent,\nS.\nBGOL.\n\nCON.\nSSUR.\nCR.\nTo c, my lord, and lar, and the gay and fior,\n\nI will not.\n\nBATARExeunt,\nThat I have a dent.\nA.\nAnd I,\nAnd with the bit.\n[_GMANSI’d\n\nFor the ten.\nTEN.\n\nPUROL.\nTIUS.\n\nBRAR.\n\n\nI do",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "To be, or not to be",
+          "seed": 42,
+          "continuation": "\nThat d.\n\nA.\nSENAN.\nAnd.\n\nC.\n\nO.\nBAL.\nGA.\n\n\nT.\n[_A.\n\nH.\n\nA.\nWhat, my lord, I have the bir the Duke.\nBut me, that, a man, and, a mited, you, for the tal, and be so.\n\nI am a very;\nAnd not,\nThe bot, but my bs, the dads and a\nI am your do.\nF.\nWhat",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "ROMEO:\n",
+          "seed": 17,
+          "continuation": "BUS.\nO.\nI will I, and a a st the dipen!\n\nI will I’s of my do.\n\n\nTOL.\nAnd, and he.\n\n\nI know’s, a morgar of my lord.\nThe wes, he; and a dark\n\nA.\nAnd so,\nAnd with the bit.\n[_GMANSI’d\n\nFor the ten.\nTEN.\n\nPUROL.\nTIUS.\n\nBRAR.\n\n\nI do",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "ROMEO:\n",
+          "seed": 42,
+          "continuation": "I am I will he,\nAnd to the biain, and my lord\nAnd to be\nFor I am the bd,\nA.\n\n\nTAL.\nA.\n\nH.\n\nA.\n\n\nCILARONA.\nBIAN.\nEnter the lord, that, a man, and, a mited, you, you,\n\nA.\nSwed, and that thou with my lord.\nF, and he of for, sir,\n\nI’s and a King!\nFis.\nF.\nWhat",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The king said to his friend,",
+          "seed": 17,
+          "continuation": "\nTo the do’ll bent,\nS.\nBER.\n[_Exeunt.\nAnd.\n\nThe I will.\nI am not,\nI am the this._]\nAnd that I will have it, for this my mo, and fit;\n\nCw,\n\nThat I have a dent.\nA.\nAnd I am no bal,\nI’ll fie,\nI’d\n\nFor the ten.\nTEN.\n\nPUROL.\nTIUS.\n\nBRAR.\n\n\nI do",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The king said to his friend,",
+          "seed": 42,
+          "continuation": "\nThat d.\n\nA.\nSENAN.\nAnd.\n\nC.\n\nO.\nBAL.\nGA.\n\n\nT.\n[_A.\n\nH.\n\nA.\nWhat, my lord, I have the bir the Duke.\nBut me, that, a man, and, a mited, you, for the tal, and be so.\n\nI am a very;\nAnd not,\nThe bot, but my bs, the dads and a\nI am your do.\nF.\nWhat",
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "file": "checkpoint_latest.pt",
+      "step": 2000,
+      "sha256": "30444b66d7cf234a490a9a064c95d5cd1449119db938e1e7475b608da4beac5e",
+      "loss": {
+        "train": 5.112060979008675,
+        "validation": 5.334788233041763
+      },
+      "passages": [
+        {
+          "prompt": "To be, or not to be",
+          "seed": 17,
+          "continuation": "\nTo the do’llly,\n\nS.\nBER.\nEnter st.\nAnd.\nSUR.\nCR.\nTo c, my lord, and the very, and the gay and fior,\nTo is cir of my lord.\nThe wes,\nSL.\n\n\nSA.\nAnd so,\nAnd with the bit.\nBUCMANSI’s, a bit of my lord,\nThe mp and boted and dad.\n\n\nBs, and tiy,\n",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "To be, or not to be",
+          "seed": 42,
+          "continuation": "\nThat d.\n\nA.\nSENAN.\nAnd.\n\nC.\n\nO.\nBAL.\nGA.\nI am the do, you,\nS.\nF.\nA.\nWhat, and the b’s.\nBT.\nEnter the lord, that,\nAnd, and, a mited, you, for the tal, and be so.\nI am that thou with my lord.\nFs.\n\nCOLE,\nHfed, and so,\nI am your do.\nF.\nEnter",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "ROMEO:\n",
+          "seed": 17,
+          "continuation": "BUS.\nO.\nI will I, and her, I cans,\nI’s my lord,\nThe broary.\nTo good, my lord, and bast, and the gay and fior,\nTo it.\nThe very to the wb,\n\nThat I have a dark\nSA.\nAnd so,\nAnd with the bit.\nBUCMANSI’s\nA.\nAnd, for a ced the surs,\nCATTIUS.\n\nBs, and tear’ll f",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "ROMEO:\n",
+          "seed": 42,
+          "continuation": "KING HENRY.\n\nBut, and to the biain, and the wound,\nThe don\n\nBAL.\nBut is bas;\nTT.\nA.\n\nH.\n\nA.\nWhat, the King, I have the bd the Duke,\nSENO.\nI have I do, a mited, you, for the tal, and be so.\n\nI am a wam.\n\nF, and he of for, sir,\nLANCOLI will.\nAARExeunt the wa.\nWhat",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The king said to his friend,",
+          "seed": 17,
+          "continuation": "\nTo fbo’ll bent,\nA.\nBER.\nEnter st.\nAnd.\nSUR.\nCR.\nTo c, my lord, and the very, and the gay and fior,\nTo is cir of my lord.\nThe wes,\nSLO.\n\nSA.\nAnd so,\nAnd with the bit.\n[_Exit not,\nI’s, a bit of my lord,\nThe mp and boted and dad.\nAnd, and a dy,\n\nI’",
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The king said to his friend,",
+          "seed": 42,
+          "continuation": "\nThat d.\n\nA.\nSENAN.\nAnd.\n\nC.\n\nO.\nBAL.\nGA.\nI am the do, you,\nS.\nF.\nA.\nWhat, the King, I have the bir the Duke,\nA.\n[_SEN.\nO, a mited, you, for the tal, and be so.\nI am that thou with my lord.\nF, and he of for, sir,\n\nI’s, for a ble of my lord, and tard to",
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    }
+  ]
+}

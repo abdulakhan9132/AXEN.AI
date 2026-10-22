@@ -40,6 +40,7 @@
       `Goal: ${data.current_goal || 'None'}\nSession started: ${data.session_started_at || 'Not started'}\n` +
       `Remaining session budget: ${data.remaining_seconds}s\nEmergency stop: ${data.emergency_latched ? 'Latched' : 'Clear'}\n` +
       `Resources: ${JSON.stringify(data.resources)}`;
+    if (data.access) nodes.current.textContent += '\nLearning access: ' + JSON.stringify(data.access, null, 2);
     nodes.queue.textContent = JSON.stringify(data.goals.map(g => ({
       objective: g.objective, reason: g.reason, status: g.status, step: g.step,
       improvement_demonstrated: g.improvement_demonstrated, error: g.error,
@@ -65,9 +66,9 @@
     nodes.step.textContent = `${event.at}: ${event.kind}` +
       (event.kind === 'activity' ? ` / ${event.data.step} / ${event.data.objective}` : '');
     let group = null;
-    if (['source', 'findings', 'cross_check', 'research_limitation', 'video', 'connector_read'].includes(event.kind)) group = 'research';
+    if (['source', 'findings', 'cross_check', 'research_limitation', 'video', 'connector_read', 'public_study_completed'].includes(event.kind)) group = 'research';
     if (['baseline', 'practice', 'evaluation', 'answer_evaluation', 'improvement_needed', 'knowledge_stored', 'completed', 'failed', 'background_error'].includes(event.kind)) group = 'skill';
-    if (['code_evolution', 'approval_requested', 'automatic_change_applied', 'automatic_change_deferred'].includes(event.kind)) group = 'code';
+    if (['code_evolution', 'self_development', 'approval_requested', 'automatic_change_applied', 'automatic_change_deferred'].includes(event.kind)) group = 'code';
     if (event.kind.startsWith('training_')) group = 'training';
     if (group) {
       logs[group].push(event);

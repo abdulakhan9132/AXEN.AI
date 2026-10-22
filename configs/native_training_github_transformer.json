@@ -1,0 +1,19 @@
+{
+  "dataset_dir": "training/github_transformer_v1",
+  "benchmark": "training/native_broad_v2/benchmark.jsonl",
+  "base_checkpoint": "outputs/training/runs/20261015T173409_53483259/latest.pt",
+  "approved_by": "User requested training from Someshdiwan/How-Transformer-LLMs-Work",
+  "epochs": 20,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.0001,
+  "warmup_steps": 8,
+  "device": "cuda",
+  "precision": "fp16",
+  "context_length": 128,
+  "max_steps": 128,
+  "checkpoint_every": 16,
+  "benchmark_tokens": 128,
+  "cpu_threads": 1,
+  "seed": 1337
+}

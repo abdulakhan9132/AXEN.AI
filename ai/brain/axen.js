@@ -6,6 +6,7 @@ const { WEIGHTS } = require("./train");
 const memory = require("./memory");
 const reasoner = require("./reasoner");
 const personality = require("./personality");
+const {identityResponse} = require('../identity');
 
 let model = null;
 function getModel() {
@@ -26,57 +27,10 @@ function status() {
   };
 }
 
-async function queryOllama(userText, emit) {
-  const url = "http://localhost:11434/api/generate";
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 60000);
-  try {
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: "qwen2.5:1.5b",
-        prompt: userText,
-        system: "You are AXEN, a local AI assistant. Answer the user's current request directly and naturally in simple words.",
-        stream: true,
-      }),
-      signal: controller.signal,
-    });
-    clearTimeout(timer);
-    if (!res.ok) return null;
-
-    emit("stage", "Language brain thinking (Qwen 2.5 local)");
-    let fullText = "";
-    const reader = res.body.getReader();
-    const decoder = new TextDecoder();
-    let buffer = "";
-    while (true) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
-      const lines = buffer.split("\n");
-      buffer = lines.pop();
-      for (const line of lines) {
-        if (!line.trim()) continue;
-        try {
-          const json = JSON.parse(line);
-          if (json.response) {
-            fullText += json.response;
-            emit("token", json.response);
-          }
-        } catch {}
-      }
-    }
-    const finalAnswer = fullText.trim();
-    return finalAnswer || null;
-  } catch (err) {
-    clearTimeout(timer);
-    return null;
-  }
-}
-
 // emit(type, data) types: "stage" (thinking trace), "token" (answer text), "done"
 async function respond(userText, emit = () => {}) {
+  const identity = identityResponse(userText);
+  if (identity !== null) { emit('token', identity); return identity; }
   emit("stage", "Perceiving your message");
 
   const cmd = memory.handleCommand(userText);
@@ -91,13 +45,6 @@ async function respond(userText, emit = () => {}) {
     emit("token", recalled[0].axen);
     memory.addExchange(userText, recalled[0].axen, true);
     return recalled[0].axen;
-  }
-
-  // Try local Ollama language brain first for high-quality answers
-  const ollamaText = await queryOllama(userText, emit);
-  if (ollamaText) {
-    memory.addExchange(userText, ollamaText);
-    return ollamaText;
   }
 
   const m = getModel();
@@ -126,6 +73,8 @@ function feedback(userText, axenText, up) {
 }
 
 async function providerRespond(userText, emit = () => {}) {
+  const identity = identityResponse(userText);
+  if (identity !== null) { emit('token', identity); return identity; }
   const m = getModel();
   if (!m) {
     const msg = "My brain has not been trained yet. In the project folder run: node ai/brain/train.js 2000";

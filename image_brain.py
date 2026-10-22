@@ -115,12 +115,20 @@ class ImageBrain:
                     self.cfg["id"],
                     torch_dtype=dtype,
                     variant="fp16" if cuda else None,
+                    local_files_only=True,
                 )
             except Exception:
-                pipe = AutoPipelineForText2Image.from_pretrained(
-                    self.cfg["id"],
-                    torch_dtype=dtype,
-                )
+                try:
+                    pipe = AutoPipelineForText2Image.from_pretrained(
+                        self.cfg["id"],
+                        torch_dtype=dtype,
+                        variant="fp16" if cuda else None,
+                    )
+                except Exception:
+                    pipe = AutoPipelineForText2Image.from_pretrained(
+                        self.cfg["id"],
+                        torch_dtype=dtype,
+                    )
         except Exception as e:
             msg = f"Failed to load image model '{self.cfg['id']}': {e}"
             logger.error(msg)

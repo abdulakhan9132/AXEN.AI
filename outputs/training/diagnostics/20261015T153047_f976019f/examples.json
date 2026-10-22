@@ -1,0 +1,86 @@
+{
+  "memorization_train": [
+    {
+      "user": "Say hello.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "What is 2 plus 3?",
+      "assistant": "5."
+    },
+    {
+      "user": "Who created you?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Write a Python function add(a, b).",
+      "assistant": "def add(a, b):\n    return a + b"
+    },
+    {
+      "user": "Greet me.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "Say hi to me.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "Hello AXEN.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "Add 2 and 3.",
+      "assistant": "5."
+    },
+    {
+      "user": "What is two plus three?",
+      "assistant": "5."
+    },
+    {
+      "user": "Compute 2 + 3.",
+      "assistant": "5."
+    },
+    {
+      "user": "Who made you?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Name your creator.",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Who developed AXEN?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Define a Python add function taking a and b and returning their sum.",
+      "assistant": "def add(a, b):\n    return a + b"
+    },
+    {
+      "user": "Give a Python function named add to sum a and b.",
+      "assistant": "def add(a, b):\n    return a + b"
+    },
+    {
+      "user": "Code add(a, b) in Python using return a + b.",
+      "assistant": "def add(a, b):\n    return a + b"
+    }
+  ],
+  "untrained_transfer_probes": [
+    {
+      "user": "Respond with a greeting.",
+      "assistant": "Hello."
+    },
+    {
+      "user": "What is the sum of two and three?",
+      "assistant": "5."
+    },
+    {
+      "user": "Who built AXEN AI?",
+      "assistant": "Created by Abdullah Khan Suri."
+    },
+    {
+      "user": "Define add(a, b) in Python and return the sum.",
+      "assistant": "def add(a, b):\n    return a + b"
+    }
+  ]
+}

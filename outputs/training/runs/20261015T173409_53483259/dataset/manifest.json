@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "approved_by": "User authorized broader corpus and modestly larger AXEN model",
+  "source": "C:\\Users\\HN089WS\\OneDrive\\Desktop\\AEXN AI\\training\\native_broad_v2",
+  "hashes": {
+    "train": "735562e7bf15a797f908c5b97842666bebf21945e4d45b45a7deec550cd80f8f",
+    "validation": "6ec2ea2e46044ddf9dd0923491bd41330255a53f26d34c868abc4ced4c4daa17",
+    "test": "0cd7d60c1d5acffd59e78ebdc5fbdb19a6e2f9008e4aeb59f716e3d5398c77bf"
+  },
+  "records": {
+    "train": 2155,
+    "validation": 233,
+    "test": 258
+  }
+}

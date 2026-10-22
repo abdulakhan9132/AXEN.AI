@@ -191,10 +191,15 @@
     codeBlocks.forEach((item, index) => {
       const escapedCode = highlightCode(item.code, item.lang);
       const copyId = `code-btn-${Math.random().toString(36).substring(2, 9)}`;
+      const runnable = /^(python|py|python3|html|htm|css|javascript|js)$/i.test(item.lang);
       const blockHtml = `
         <div class="code-block-container">
           <div class="code-block-header">
             <span class="code-block-lang">${escapeHtml(item.lang)}</span>
+            <div class="code-block-actions">
+            ${runnable ? `<button type="button" class="code-copy-btn code-run-btn" data-language="${escapeHtml(item.lang)}" onclick="window.AxenCodeRunner.run(this)" aria-label="Run code and view output" title="Run code and view output">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l14-8z"></path></svg><span>Run code</span>
+            </button>` : ''}
             <button class="code-copy-btn" id="${copyId}" onclick="window.AxenUI.copyCode(this)">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
@@ -202,6 +207,7 @@
               </svg>
               <span>Copy</span>
             </button>
+            </div>
           </div>
           <pre class="code-block-pre"><code class="code-block-content language-${escapeHtml(item.lang)}">${escapedCode}</code></pre>
         </div>

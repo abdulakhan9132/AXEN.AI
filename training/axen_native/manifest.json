@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "seed": 20261015,
+  "source": "original_axen_starter_v1",
+  "license": "CC0-1.0",
+  "warning": "Small starter curriculum, not sufficient evidence of general language or coding ability.",
+  "split_policy": "Grouped by recipe or question; paraphrases and code/output pairs never cross splits.",
+  "splits": {
+    "train": {
+      "records": 248,
+      "sha256": "06dc707d15bc7892652664b29a656d95dec337e28e1d151de7415a7884d2164f",
+      "categories": {
+        "arithmetic": 96,
+        "code_output": 32,
+        "english": 16,
+        "explanation": 32,
+        "identity": 8,
+        "python": 64
+      }
+    },
+    "validation": {
+      "records": 31,
+      "sha256": "db234a6e8f9897b080ad8798e766d9a99796e3eee22cb34c3cb71e2799dc55cb",
+      "categories": {
+        "arithmetic": 12,
+        "code_output": 4,
+        "english": 2,
+        "explanation": 4,
+        "identity": 1,
+        "python": 8
+      }
+    },
+    "test": {
+      "records": 31,
+      "sha256": "6aa30dc362c1b5a71d784e2cf1d87660a773cd57e32a8a210e9dd1ccb693851f",
+      "categories": {
+        "arithmetic": 12,
+        "code_output": 4,
+        "english": 2,
+        "explanation": 4,
+        "identity": 1,
+        "python": 8
+      }
+    }
+  }
+}
